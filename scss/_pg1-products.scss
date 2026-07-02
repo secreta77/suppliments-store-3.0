@@ -86,16 +86,348 @@
 
 
             button {
-                background-color: transparent;
-                border: 2px solid config.$primary-color;
-                color: config.$primary-color;
+
                 margin: 4rem auto;
                 padding: 1.5rem 15rem;
-                cursor: pointer;
                 border-radius: 2.2rem;
-                transition: background-color 0.3s ease, color 0.3s ease;
                 @include config.button-hover;
             }
         }
     }
+}
+
+
+// responsive
+
+
+
+@media screen and (max-width:1660px) {
+
+
+
+    .products {
+    h1 {
+ 
+        font-size: 3.5rem;
+        margin-bottom: 3.5rem;
+        margin-top: 4rem;
+
+    }
+
+    .products-container {
+                  
+
+
+
+
+        .cards3 {
+            margin: 4rem 4rem;
+            max-width: 34rem;
+
+
+
+            .seller {
+                font-size: 1.5rem;
+
+
+
+            }
+
+
+            .bca-img {
+                max-width: 33rem;
+                max-height: 37rem;
+                margin: 0 auto;
+                padding: 0.1rem 0.1rem;
+
+
+     
+
+
+                .main-img {
+
+                    width: 100%;
+                    height: 100%;
+ 
+                }
+
+
+
+
+
+            }
+
+
+            button {          
+                margin: 4rem auto;
+                padding: 1.5rem 10rem;
+            }
+        }
+    }
+}
+
+    
+}
+
+
+@media screen and (max-width:1400px) {
+
+        .products {
+    h1 {
+ 
+        font-size: 3.5rem;
+        margin-bottom: 3.5rem;
+        margin-top: 4rem;
+
+    }
+
+    .products-container {
+                  
+
+
+
+
+        .cards3 {
+            margin: 3rem 1.8rem;
+            max-width: 25rem;
+
+
+
+            .seller {
+                font-size: 1.5rem;
+
+
+
+            }
+
+
+            .bca-img {
+                max-width: 30rem;
+                max-height: 37rem;
+                margin: 0 auto;
+                padding: 0.1rem 0.1rem;
+
+
+     
+
+
+                .main-img {
+
+                    width: 100%;
+                    height: 100%;
+ 
+                }
+
+
+
+
+
+            }
+
+
+            button {          
+                margin: 4rem auto;
+                padding: 1.5rem 6rem;
+            }
+        }
+    }
+}
+
+    
+}
+
+
+
+@media screen and (max-width:998px) {
+
+
+         .products {
+
+    h1 {
+
+        font-size: 3.5rem;
+        margin-bottom: 3.5rem;
+        margin-top: 4rem;
+
+    }
+
+    .products-container {
+            display: flex;
+            flex-direction: column;
+            padding: 2rem 2rem;
+
+                  
+
+
+
+
+        .cards3 {
+            margin: 3rem 1.8rem;
+            max-width: 47rem;
+            margin: 0 auto;
+            margin-bottom: 2rem;
+            padding: 2rem 2rem;
+            position: relative;
+
+
+
+            .seller {
+                position: absolute; 
+                top: 0;         
+                left: 0; 
+                z-index: 10;    
+                color: black;
+                font-size: 1.6rem;
+                background-color: config.$primary-color;
+                width: 10rem;
+                padding: 4px 12px;
+
+
+
+
+            }
+
+
+            .bca-img {
+                max-width: 47rem;
+                max-height: 50rem;
+                margin: 0 auto;
+                padding: 0.1rem 0.1rem;
+
+
+     
+
+
+                .main-img {
+
+                    width: 100%;
+                    height: 100%;
+ 
+                }
+
+
+
+
+
+            }
+
+
+            button {          
+                margin: 4rem auto;
+                padding: 1.7em 13rem;
+            }
+        }
+    }
+}
+    
+    
+}
+
+
+
+@media screen and (max-width: 768px) {
+
+
+
+        .products {
+
+    h1 {
+ 
+        font-size: 2.8rem;
+        margin-bottom: 3.5rem;
+        margin-top: 4rem;
+
+    }
+
+    .products-container {
+            padding: 2rem 2rem;
+
+                  
+
+
+        .cards3 {
+            max-width: 35rem;
+            margin: 0 auto;
+            margin-bottom: 2rem;
+            padding: 2rem 2rem;
+
+
+
+            .seller {
+                font-size: 1.5rem;
+                width: 10rem;
+                padding: 4px 12px;
+                display: flex;
+                margin-top: 0; 
+                align-self: flex-start;
+
+
+
+
+            }
+
+
+            .bca-img {
+                max-width: 35rem;
+                max-height: 40rem;
+                margin: 0 auto;
+                padding: 0.1rem 0.1rem;
+
+
+     
+
+
+                .main-img {
+
+                    width: 100%;
+                    height: 100%;
+ 
+                }
+
+
+
+
+
+            }
+
+
+            button {          
+                margin: 4rem auto;
+                padding: 1.5rem 6rem;
+            }
+        }
+    }
+    }   
+
+    
+}
+
+
+
+@media screen and (max-width:400px) {
+
+.products {
+
+    h1 {
+ 
+        font-size: 2.3rem;
+        margin-bottom: 3.5rem;
+        margin-top: 4rem;
+
+    }
+
+    .products-container {
+
+
+                  
+
+
+        .cards3 {
+            max-width: 27rem;
+
+        }
+    }
+}  
+
+    
 }

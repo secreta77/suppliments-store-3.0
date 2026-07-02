@@ -72,15 +72,16 @@
   opacity: 1;
 }
 .products .products-container .cards3 button {
-  background-color: transparent;
-  border: 2px solid rgb(140, 218, 63);
-  color: rgb(140, 218, 63);
   margin: 4rem auto;
   padding: 1.5rem 15rem;
-  cursor: pointer;
   border-radius: 2.2rem;
-  transition: background-color 0.3s ease, color 0.3s ease;
   transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
+  border: 1px solid rgb(140, 218, 63);
+  color: rgb(140, 218, 63);
+  border-radius: 3rem;
+  background: transparent;
+  cursor: pointer;
+  border: 2px solid rgb(140, 218, 63);
 }
 .products .products-container .cards3 button:hover {
   background-color: rgb(140, 218, 63);
@@ -90,6 +91,155 @@
   transform: scale(0.95);
 }
 
+@media screen and (max-width: 1660px) {
+  .products h1 {
+    font-size: 3.5rem;
+    margin-bottom: 3.5rem;
+    margin-top: 4rem;
+  }
+  .products .products-container .cards3 {
+    margin: 4rem 4rem;
+    max-width: 34rem;
+  }
+  .products .products-container .cards3 .seller {
+    font-size: 1.5rem;
+  }
+  .products .products-container .cards3 .bca-img {
+    max-width: 33rem;
+    max-height: 37rem;
+    margin: 0 auto;
+    padding: 0.1rem 0.1rem;
+  }
+  .products .products-container .cards3 .bca-img .main-img {
+    width: 100%;
+    height: 100%;
+  }
+  .products .products-container .cards3 button {
+    margin: 4rem auto;
+    padding: 1.5rem 10rem;
+  }
+}
+@media screen and (max-width: 1400px) {
+  .products h1 {
+    font-size: 3.5rem;
+    margin-bottom: 3.5rem;
+    margin-top: 4rem;
+  }
+  .products .products-container .cards3 {
+    margin: 3rem 1.8rem;
+    max-width: 25rem;
+  }
+  .products .products-container .cards3 .seller {
+    font-size: 1.5rem;
+  }
+  .products .products-container .cards3 .bca-img {
+    max-width: 30rem;
+    max-height: 37rem;
+    margin: 0 auto;
+    padding: 0.1rem 0.1rem;
+  }
+  .products .products-container .cards3 .bca-img .main-img {
+    width: 100%;
+    height: 100%;
+  }
+  .products .products-container .cards3 button {
+    margin: 4rem auto;
+    padding: 1.5rem 6rem;
+  }
+}
+@media screen and (max-width: 998px) {
+  .products h1 {
+    font-size: 3.5rem;
+    margin-bottom: 3.5rem;
+    margin-top: 4rem;
+  }
+  .products .products-container {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem 2rem;
+  }
+  .products .products-container .cards3 {
+    margin: 3rem 1.8rem;
+    max-width: 47rem;
+    margin: 0 auto;
+    margin-bottom: 2rem;
+    padding: 2rem 2rem;
+    position: relative;
+  }
+  .products .products-container .cards3 .seller {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    color: black;
+    font-size: 1.6rem;
+    background-color: rgb(140, 218, 63);
+    width: 10rem;
+    padding: 4px 12px;
+  }
+  .products .products-container .cards3 .bca-img {
+    max-width: 47rem;
+    max-height: 50rem;
+    margin: 0 auto;
+    padding: 0.1rem 0.1rem;
+  }
+  .products .products-container .cards3 .bca-img .main-img {
+    width: 100%;
+    height: 100%;
+  }
+  .products .products-container .cards3 button {
+    margin: 4rem auto;
+    padding: 1.7em 13rem;
+  }
+}
+@media screen and (max-width: 768px) {
+  .products h1 {
+    font-size: 2.8rem;
+    margin-bottom: 3.5rem;
+    margin-top: 4rem;
+  }
+  .products .products-container {
+    padding: 2rem 2rem;
+  }
+  .products .products-container .cards3 {
+    max-width: 35rem;
+    margin: 0 auto;
+    margin-bottom: 2rem;
+    padding: 2rem 2rem;
+  }
+  .products .products-container .cards3 .seller {
+    font-size: 1.5rem;
+    width: 10rem;
+    padding: 4px 12px;
+    display: flex;
+    margin-top: 0;
+    align-self: flex-start;
+  }
+  .products .products-container .cards3 .bca-img {
+    max-width: 35rem;
+    max-height: 40rem;
+    margin: 0 auto;
+    padding: 0.1rem 0.1rem;
+  }
+  .products .products-container .cards3 .bca-img .main-img {
+    width: 100%;
+    height: 100%;
+  }
+  .products .products-container .cards3 button {
+    margin: 4rem auto;
+    padding: 1.5rem 6rem;
+  }
+}
+@media screen and (max-width: 400px) {
+  .products h1 {
+    font-size: 2.3rem;
+    margin-bottom: 3.5rem;
+    margin-top: 4rem;
+  }
+  .products .products-container .cards3 {
+    max-width: 27rem;
+  }
+}
 .fixed-socials {
   position: fixed;
   right: 4rem;
@@ -123,8 +273,8 @@
   width: 6rem;
   height: 6rem;
   border-radius: 50%;
-  background-color: transparent;
   border: 1px solid rgba(255, 255, 255, 0.082);
+  background: transparent;
   color: rgb(140, 218, 63);
   font-size: 2.5rem;
   cursor: pointer;
@@ -142,17 +292,90 @@
   color: #ffffff;
 }
 
-html {
-  font-size: 62.5%;
+@media screen and (max-width: 998px) {
+  .fixed-socials {
+    display: none;
+  }
+  .fixed-chat {
+    display: none;
+  }
+}
+.learn-more {
+  align-items: center;
+}
+.learn-more .right-side {
+  margin-right: -4rem;
+}
+.learn-more .right-side .photo4 {
+  position: relative;
+}
+.learn-more .right-side img {
+  width: 83rem;
+  height: 75.7rem;
+  position: relative;
+  z-index: 1;
+}
+.learn-more .right-side .blank {
+  position: absolute;
+  top: 3rem;
+  left: -3.75rem;
+  width: 50.7rem;
+  height: 59.6rem;
+  background: transparent;
+  border: 2px solid rgb(140, 218, 63);
+  z-index: 2;
+}
+.learn-more .left-side {
+  display: flex;
+  margin: 0rem auto;
+  justify-content: center;
+  gap: 2rem;
+}
+.learn-more .left-side h2 {
+  font-size: 4rem;
+  font-weight: 400;
+  width: 39.5rem;
+  font-family: "Oswald", sans-serif;
+  color: rgb(140, 218, 63);
+  line-height: 6rem;
+}
+.learn-more .left-side p {
+  font-family: "Urbanist", sans-serif;
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 3rem;
+  color: rgb(217, 215, 215);
+  width: 31.6rem;
+}
+.learn-more .left-side button {
+  width: 24.4rem;
+  height: 6.2rem;
+  transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
+  border: 1px solid rgb(140, 218, 63);
+  color: rgb(140, 218, 63);
+  border-radius: 3rem;
+  background: transparent;
+  cursor: pointer;
+  border: 2px solid rgb(140, 218, 63);
+}
+.learn-more .left-side button:hover {
+  background-color: rgb(140, 218, 63);
+  color: black;
+}
+.learn-more .left-side button:active {
+  transform: scale(0.95);
+}
+.learn-more .left-side button {
+  margin-top: 4rem;
 }
 
 html, body {
   max-width: 100%;
-  max-width: 100%;
-  background-image: url("../images/background-suppliments.avif");
-  background-repeat: no-repeat;
-  background-size: 100% auto;
-  background-position: top center;
+}
+
+html {
+  font-size: 62.5%;
+  overflow-x: hidden;
   background-color: #0e1829;
 }
 
@@ -163,16 +386,39 @@ html, body {
   animation-duration: 1s;
 }
 
-header {
-  position: sticky;
-  top: 0;
-}
-
 .wrapper {
   min-height: 100vh;
   overflow-x: hidden;
 }
 
+body {
+  position: relative;
+}
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-image: url("../images/background-suppliments.avif");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top center;
+  z-index: -1;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+@media screen and (min-width: 999px) {
+  .hero-bg {
+    display: contents;
+  }
+}
 .container {
   display: flex;
   justify-content: space-between;
@@ -317,13 +563,14 @@ header {
   width: 24rem;
   height: 6rem;
   font-size: 2rem;
+  margin-top: 3rem;
+  transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
+  border: 1px solid rgb(140, 218, 63);
+  color: rgb(140, 218, 63);
   border-radius: 3rem;
   background: transparent;
-  color: rgb(140, 218, 63);
-  border: 1px solid rgb(140, 218, 63);
-  margin-top: 3rem;
   cursor: pointer;
-  transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
+  border: 2px solid rgb(140, 218, 63);
 }
 .container2 .left-side2 button:hover {
   background-color: rgb(140, 218, 63);
@@ -599,9 +846,6 @@ header {
     height: 5rem;
     font-size: 1.6rem;
     justify-self: center;
-  }
-  .container2 .left-side2 button:hover {
-    background-color: rgb(140, 218, 63);
   }
   .container2 .right-side2 {
     width: 20rem;

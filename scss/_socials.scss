@@ -31,8 +31,8 @@ button{
         width: 6rem;
         height: 6rem;
         border-radius: 50%; 
-        background-color:transparent; 
         border: 1px solid rgba(255, 255, 255, 0.082);
+        background: transparent;
         color: config.$primary-color; 
         font-size: 2.5rem;
         cursor: pointer;
@@ -43,4 +43,22 @@ button{
 
 
 }
+}
+
+
+
+@media screen and (max-width:998px) {
+
+
+    .fixed-socials{
+        display: none;
+
+
+
+}
+
+    .fixed-chat{
+        display: none;
+    }
+
 }
