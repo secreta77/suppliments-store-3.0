@@ -202,7 +202,7 @@
     padding: 2rem 2rem;
   }
   .products .products-container .cards3 {
-    max-width: 35rem;
+    max-width: 40rem;
     margin: 0 auto;
     margin-bottom: 2rem;
     padding: 2rem 2rem;
@@ -369,6 +369,149 @@
   margin-top: 4rem;
 }
 
+@media screen and (max-width: 1400px) {
+  .learn-more .right-side img {
+    width: 55rem;
+    height: 65rem;
+  }
+  .learn-more .right-side .blank {
+    width: 45rem;
+    height: 50rem;
+  }
+  .learn-more .left-side h2 {
+    font-size: 3rem;
+    width: 28rem;
+    line-height: 5rem;
+  }
+  .learn-more .left-side p {
+    font-size: 1.5rem;
+    line-height: 3rem;
+    width: 29.6rem;
+  }
+  .learn-more .left-side button {
+    width: 23.4rem;
+    height: 6rem;
+  }
+}
+@media screen and (max-width: 998px) {
+  .learn-more .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+  }
+  .learn-more .right-side {
+    margin-right: 0;
+  }
+  .learn-more .right-side .photo4 {
+    margin: 0 auto;
+  }
+  .learn-more .right-side img {
+    width: 50rem;
+    height: 55rem;
+  }
+  .learn-more .right-side .blank {
+    top: 2.5rem;
+    left: -2.5rem;
+    width: 38rem;
+    height: 48rem;
+  }
+  .learn-more .left-side {
+    text-align: center;
+    margin: 0 auto;
+  }
+  .learn-more .left-side h2 {
+    font-size: 4.6rem;
+    width: 54rem;
+    line-height: 5.6rem;
+  }
+  .learn-more .left-side p {
+    font-size: 2.4rem;
+    line-height: 3.6rem;
+    width: 54rem;
+  }
+  .learn-more .left-side button {
+    width: 32rem;
+    height: 6.4rem;
+    margin: 3rem auto 0;
+  }
+}
+@media screen and (max-width: 786px) {
+  .learn-more .container {
+    gap: 3rem;
+  }
+  .learn-more .right-side img {
+    width: 35rem;
+    height: 40rem;
+  }
+  .learn-more .right-side .blank {
+    top: 2rem;
+    left: -2rem;
+    width: 28rem;
+    height: 32rem;
+  }
+  .learn-more .left-side h2 {
+    font-size: 3rem;
+    width: 36rem;
+    line-height: 5rem;
+  }
+  .learn-more .left-side p {
+    font-size: 2rem;
+    line-height: 3.3rem;
+    width: 39rem;
+  }
+  .learn-more .left-side button {
+    width: 25rem;
+    height: 5rem;
+  }
+}
+@media screen and (max-width: 450px) {
+  .learn-more .container {
+    padding: 0 2rem;
+    gap: 2.5rem;
+    overflow-x: hidden;
+  }
+  .learn-more .right-side {
+    width: 100%;
+  }
+  .learn-more .right-side .photo4 {
+    width: 100%;
+    margin: 0;
+  }
+  .learn-more .right-side img {
+    width: 100vw;
+    height: 30rem;
+    margin-left: calc(50% - 50vw);
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  .learn-more .right-side .blank {
+    top: -4rem;
+    left: 0;
+    width: 100%;
+    height: 12rem;
+  }
+  .learn-more .left-side {
+    width: 100%;
+  }
+  .learn-more .left-side h2 {
+    font-size: 1.9rem;
+    width: 100%;
+    line-height: 2.6rem;
+    margin: 0;
+  }
+  .learn-more .left-side p {
+    font-size: 1.2rem;
+    line-height: 2.1rem;
+    width: 100%;
+    margin: 0;
+  }
+  .learn-more .left-side button {
+    width: 100%;
+    max-width: 20rem;
+    height: 4.8rem;
+  }
+}
 html, body {
   max-width: 100%;
 }
