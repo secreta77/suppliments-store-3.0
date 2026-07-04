@@ -1380,32 +1380,34 @@ header {
 }
 
 .main-nav {
-  width: 100%;
-  margin-top: 4rem;
-  display: inline-block;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 2rem;
 }
 .main-nav ul {
   display: flex;
-  justify-content: flex-end;
-  gap: 30px;
-  margin: 2rem 4rem;
+  gap: 3.5rem;
+  list-style: none;
 }
-.main-nav a {
-  text-decoration: none;
+.main-nav ul li {
+  display: inline-block;
 }
-.main-nav a li {
+.main-nav ul li a {
   font-family: "Urbanist", sans-serif;
-  font-size: 1.5rem;
-  font-weight: 500;
+  font-size: 1.6rem;
   color: white;
+  text-decoration: none;
+  text-transform: capitalize;
+  letter-spacing: 0.1rem;
+  padding: 0.5rem 0;
   transition: color 0.3s ease;
-  padding: 5px 0;
 }
-.main-nav a li.active {
+.main-nav ul li a:hover {
   color: rgb(140, 218, 63);
 }
-.main-nav a li:hover {
+.main-nav ul li a.active {
   color: rgb(140, 218, 63);
+  font-weight: bold;
 }
 
 .container2 {

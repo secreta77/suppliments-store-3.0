@@ -1,0 +1,283 @@
+@use '_config';
+@use 'style';
+@use '_pg1-footer';
+
+.about-intro {
+    background-color: #0b172b;
+    padding: 10rem 2.5rem 8rem;
+}
+
+.about-intro-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 5rem;
+    max-width: 100rem;
+    margin: 0 auto;
+}
+
+.about-intro-box {
+    flex: 0 0 auto;
+    width: 22rem;
+    box-sizing: border-box;
+    border: 2px solid config.$primary-color;
+    padding: 3rem 2.5rem;
+
+    h1 {
+        font-family: config.$font-oswald;
+        font-weight: 700;
+        text-transform: uppercase;
+        color: config.$primary-color;
+        font-size: 4.25rem;
+        line-height: 2.1;
+        margin: 0;
+    }
+}
+
+.about-intro-text {
+
+    max-width: 60rem;
+    font-size: 1.4rem;
+
+    p {
+        font-family: config.$font-avenir;
+        color: rgba(255, 255, 255, 0.85);
+        font-size: 1.15rem;
+        line-height: 1.7;
+        margin: 0 0 2rem;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+}
+
+.innovator {
+    display: flex;
+    background-color: #0b172b;
+    justify-content: flex-end;
+}
+
+.innovator-box {
+    max-width: 55rem;
+    max-height: 60rem;
+    box-sizing: border-box;
+    margin: 6rem 0 6rem 8rem;
+    padding: 4rem;
+    border: 2px solid config.$primary-color;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+
+    h2 {
+        font-family: config.$font-oswald;
+        font-weight: 700;
+        text-transform: uppercase;
+        color: config.$primary-color;
+        font-size: 4rem;
+        line-height: 1.4;
+        margin: 0 0 2.5rem;
+    }
+
+    p {
+        font-family: config.$font-avenir;
+        color: rgba(255, 255, 255, 0.85);
+        font-size: 1.4rem;
+        line-height: 1.7;
+        margin: 0 0 1.75rem;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+}
+
+.innovator-image {
+    flex: 1 1 30rem;
+
+    img {
+        display: block;
+        max-width: 59rem;
+        max-height: 81rem;
+        object-fit: cover;
+    }
+}
+
+
+
+.testimonials {
+    background-color: #0b172b;
+    border-top: 1px solid config.$primary-color;
+    text-align: center;
+    padding: 6rem 2.5rem 7rem;
+    margin-top: 4rem;
+
+    h2 {
+        font-family: config.$font-oswald;
+        font-weight: 700;
+        text-transform: uppercase;
+        color: config.$primary-color;
+        font-size: 3rem;
+        margin: 0 0 4rem;
+    }
+}
+
+.testimonials-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2.5rem;
+    max-width: 100rem;
+    margin: 0 auto;
+}
+
+.testimonial-card {
+    flex: 1 1 20rem;
+    max-width: 31rem;
+    height: 24rem;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(140, 218, 63, 0.25);
+    border-radius: 0.75rem;
+    padding: 2.5rem 2rem;
+    text-align: left;
+
+    i {
+        display: block;
+        color: config.$primary-color;
+        font-size: 1.5rem;
+        margin-bottom: 1.25rem;
+    }
+
+    .quote {
+        font-family: config.$font-avenir;
+        color: rgba(255, 255, 255, 0.85);
+        font-size: 1.7rem;
+        line-height: 1.6;
+        margin: 0 0 1.75rem;
+    }
+
+    h4 {
+        font-family: config.$font-oswald;
+        font-weight: 600;
+        color: #fff;
+        font-size: 1.15rem;
+        margin: 0 0 0.25rem;
+    }
+
+    span {
+        font-family: config.$font-avenir;
+        color: config.$primary-color;
+        font-size: 0.9rem;
+    }
+}
+
+
+@media screen and (max-width: 998px) {
+    .about-intro {
+        padding: 9rem 2rem 5rem;
+    }
+
+    .about-intro-container {
+        flex-direction: column;
+        gap: 3rem;
+    }
+
+    .about-intro-box {
+        width: 100%;
+        max-width: 22rem;
+
+        h1 {
+            font-size: 3.25rem;
+            line-height: 1.9;
+        }
+    }
+
+    .innovator {
+        flex-direction: column;
+    }
+
+    .innovator-box {
+        max-width: none;
+        margin: 3rem 1.5rem 0;
+        padding: 3rem;
+
+        h2 {
+            font-size: 2.75rem;
+            line-height: 1.7;
+        }
+    }
+
+    .innovator-image {
+        margin-top: 3rem;
+
+        img {
+            height: auto;
+            aspect-ratio: 4 / 3;
+        }
+    }
+
+    .testimonials {
+        padding: 5rem 2rem 6rem;
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 3rem;
+        }
+    }
+
+    .testimonial-card {
+        flex: 1 1 100%;
+        max-width: 32rem;
+    }
+}
+
+
+@media screen and (max-width: 450px) {
+    .about-intro {
+        padding: 7rem 1.25rem 4rem;
+    }
+
+    .about-intro-box {
+        max-width: 100%;
+        padding: 2rem 1.75rem;
+
+        h1 {
+            font-size: 2.5rem;
+            line-height: 1.7;
+        }
+    }
+
+    .about-intro-text p {
+        font-size: 1rem;
+    }
+
+    .innovator-box {
+        margin: 2.5rem 1rem 0;
+        padding: 2rem 1.5rem;
+
+        h2 {
+            font-size: 2rem;
+            line-height: 1.6;
+            margin-bottom: 1.75rem;
+        }
+
+        p {
+            font-size: 1rem;
+        }
+    }
+
+    .innovator-image {
+        margin-top: 2.5rem;
+    }
+
+    .testimonials {
+        padding: 4rem 1.25rem 5rem;
+
+        h2 {
+            font-size: 1.5rem;
+        }
+    }
+
+    .testimonial-card {
+        padding: 2rem 1.5rem;
+    }
+}

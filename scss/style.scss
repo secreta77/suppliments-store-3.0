@@ -228,44 +228,45 @@ header {
     }
 
 
-    .main-nav {
-        width: 100%;
-        margin-top: 4rem;
-        display: inline-block;
 
 
 
-        ul {
-            display: flex;
-            justify-content: flex-end;
-            gap: 30px;
-            margin: 2rem 4rem;
+.main-nav {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 2rem;
 
-            
-        }
+    ul {
+        display: flex;
+        gap: 3.5rem;
+        list-style: none; 
 
-        a {
-            text-decoration: none;
-            
-            li {
+        li {
+            display: inline-block;
+
+            a {
                 font-family: config.$font-avenir;
-                font-size: 1.5rem;
-                font-weight: 500;
+                font-size: 1.6rem;
                 color: white;
+                text-decoration: none;
+                text-transform: capitalize;
+                letter-spacing: 0.1rem;
+                padding: 0.5rem 0;
                 transition: color 0.3s ease;
-                padding: 5px 0;
+
+                &:hover {
+                    color: config.$primary-color; 
+                }
+
 
                 &.active {
                     color: config.$primary-color;
-                }
-
-                &:hover {
-                    color: config.$primary-color;
+                    font-weight: bold;
                 }
             }
         }
     }
-
+}
     
 
 
