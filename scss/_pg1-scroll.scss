@@ -1,0 +1,278 @@
+
+
+@use '_config' ;
+
+.purpose {
+    margin: 6rem auto;
+    display: flex;
+    flex-direction: column; 
+    width: 100%;
+    max-width: 160rem; 
+    padding: 0 5rem; 
+    box-sizing: border-box;
+
+    .header6 {
+        margin-bottom: 4rem; 
+        text-align: center; 
+
+        h1 {
+            font-size: 4rem;
+            color: config.$primary-color;
+            font-family: config.$font-oswald;
+        }
+    }
+
+    .purpose-content {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+
+        .left-side6 {
+            border: 1px solid config.$primary-color;
+            flex: 1;
+            overflow: hidden; 
+
+            .scroll-photo {
+                width: 100%;
+                
+                img {
+                    width: 100%;
+                    height: auto;
+                    display: block;
+                    position: sticky;
+                    top: 4rem;
+                }
+            }
+        }
+
+        .right-side6 {
+            border: 1px solid config.$primary-color;
+            flex: 1;
+            width: 100%;
+
+            background-image: url('https://static.wixstatic.com/media/913019_8f603dfde7054663a40189f5bb7bcafa~mv2_d_3000_3000_s_4_2.jpg/v1/fill/w_1546,h_1476,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/913019_8f603dfde7054663a40189f5bb7bcafa~mv2_d_3000_3000_s_4_2.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-around; 
+            padding: 4rem 2rem;
+            box-sizing: border-box;
+
+            .top, .bottom {
+                display: flex;
+                flex-direction: column;
+                align-items: center; 
+                text-align: center;
+
+                h2 {
+                    color: #fff;
+                    font-size: 3rem;
+                    font-family: config.$font-oswald;
+                    margin-bottom: 1.5rem;
+                    text-shadow: 1px 1px 10px rgba(0, 0, 0, 0.7); // ტექსტი უკეთესად რომ იკითხებოდეს ფონზე
+                }
+
+                button {
+                    padding: 1rem 4rem;
+                    font-size: 1.6rem;
+                    @include config.button-hover;
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+}
+
+
+
+
+
+@media screen and (max-width: 1200px) {
+    .purpose {
+        padding: 0 3rem; 
+        
+
+
+        .right-side6 .top h2, 
+        .right-side6 .bottom h2 {
+            font-size: 2.5rem; 
+        }
+    }
+}
+
+@media screen and (max-width: 998px) {
+    .purpose {
+        padding: 0 2rem;
+        max-width: 60%;
+
+        .header6{
+            h1{
+                font-size: 3.4rem;
+            }
+        }
+
+
+        .purpose-content {
+            flex-direction: column;
+
+
+
+        .left-side6{
+            border: none;
+
+
+            
+        }
+
+
+        .right-side6 {
+            aspect-ratio: auto; 
+            padding: 2rem 2rem;
+            gap: 2rem;
+            border: none;
+            
+
+
+            .top, .bottom {
+
+
+                h2 {
+
+                    font-size: 2rem;
+                    margin-bottom: 1.5rem;
+                }
+
+                button {
+                    padding: 0.8rem 4rem;
+                    font-size: 1.5rem;
+
+                }
+            }
+        }
+        }
+
+
+    }
+}
+
+
+
+@media screen and (max-width: 768px) {
+    .purpose {
+        padding: 0 2rem;
+        max-width: 40rem;
+
+
+
+
+    }
+}
+
+
+
+
+
+
+
+@media screen and (max-width: 450px) {
+    .purpose {
+        padding: 0;
+        margin: 4rem 0;
+        max-width: none;
+ 
+        .header6 {
+            margin-bottom: 2rem;
+            padding: 0 2rem;
+ 
+            h1 {
+                font-size: 2.2rem;
+            }
+        }
+ 
+        .purpose-content {
+            flex-direction: column;
+            align-items: center;
+            gap: 3rem;
+            padding: 0;
+ 
+            .left-side6,
+            .right-side6 {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                border: none;
+            }
+ 
+            .right-side6 {
+                aspect-ratio: 74 / 72.5;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-around;
+                align-items: center;
+                padding: 4rem 0;
+                background-size: 100% auto;
+                background-position: center top;
+                background-repeat: no-repeat;
+ 
+                .top,
+                .bottom {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    text-align: center;
+ 
+                    h2 {
+                        font-size: 2.2rem;
+                        margin-bottom: 1rem;
+                    }
+ 
+                    button {
+                        padding: 1rem 4rem;
+                        font-size: 1.4rem;
+                        width: auto;
+                    }
+                }
+            }
+        }
+    }
+}
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+

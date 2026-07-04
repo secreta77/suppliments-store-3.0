@@ -2,7 +2,7 @@
 @use '_pg1-products';
 @use '_socials';
 @use '_pg1-learn-more';
-
+@use '_pg1-scroll' ;
 
 
 
@@ -263,6 +263,8 @@ header {
             }
         }
     }
+
+    
 
 
 
