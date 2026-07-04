@@ -1,66 +1,234 @@
-@use 'config';
+// @use 'config';
 
-.fixed-socials{
-    position: fixed;
-    right: 4rem;       
-    top: 50%;        
+// .fixed-socials{
+//     position: fixed;
+//     right: 4rem;       
+//     top: 50%;        
+//     display: flex;
+//     flex-direction: column;
+//     gap: 2.5rem;       
+//     z-index: 5;
+
+// a{
+//     color: white;
+//     font-size: 2rem;
+//     @include config.logo-txt-hover;
+  
+// }
+
+
+// }
+
+
+// .fixed-chat{
+//     position: fixed;
+//     bottom: 4rem;     
+//     right: 4rem;       
+//     z-index: 1000;
+
+
+// button{
+//         width: 6rem;
+//         height: 6rem;
+//         border-radius: 50%; 
+//         border: 1px solid rgba(255, 255, 255, 0.082);
+//         background: transparent;
+//         color: config.$primary-color; 
+//         font-size: 2.5rem;
+//         cursor: pointer;
+//         display: flex;
+//         justify-content: center;
+//         align-items: center;
+//         @include config.logo-txt-hover;
+
+
+// }
+// }
+
+
+
+// @media screen and (max-width:998px) {
+
+
+//     .fixed-socials{
+//         display: none;
+
+
+
+// }
+
+// .fixed-chat{
+//     bottom: 2rem;     
+//     right: 2rem;   
+
+
+// }
+
+
+
+// }
+
+
+
+@use '_config';
+
+.blog {
+    background-color: #0b172b;
+    background-image: url('https://static.wixstatic.com/media/913019_f56865726c2e4dedb42e6c4e1f15474e~mv2.jpg/v1/fill/w_1487,h_1080,al_tr,q_85,enc_avif,quality_auto/913019_f56865726c2e4dedb42e6c4e1f15474e~mv2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 6rem 2.5rem;
+    text-align: center;
+
+    h1 {
+        font-family: config.$font-oswald;
+        font-weight: 600;
+        text-transform: uppercase;
+        color: config.$primary-color;
+        font-size: 3.75rem;
+        margin: 0 0 4rem;
+    }
+}
+
+.blog-container {
     display: flex;
-    flex-direction: column;
-    gap: 2.5rem;       
-    z-index: 5;
+    justify-content: center;
+    gap: 2rem;
+    max-width: 100rem;
+    margin: 0 auto 3rem;
+}
+
+.blog-card {
+    position: relative;
+    display: block;
+    flex: 1;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    text-decoration: none;
+    border-radius: 0.25rem;
+
+    img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+
+    &::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+            to top,
+            rgba(0, 0, 0, 0.75) 0%,
+            rgba(0, 0, 0, 0) 45%
+        );
+    }
+
+    .description {
+        position: absolute;
+        top: 1.5rem;
+        left: 1.5rem;
+        z-index: 2;
+        text-align: left;
+        color: #fff;
+        font-family: config.$font-avenir;
+        font-size: 0.875rem;
+        line-height: 1.5;
+    }
+
+    h3 {
+        position: absolute;
+        bottom: 3.5rem;
+        left: 1.5rem;
+        right: 1.5rem;
+        z-index: 2;
+        text-align: left;
+        font-family: config.$font-oswald;
+        font-weight: 600;
+        color: config.$primary-color;
+        font-size: 2.5rem;
+        line-height: 1.3;
+        margin: 0;
+        max-width: 23rem;
+    }
+
+
+
+}
 
 a{
-    color: white;
-    font-size: 2rem;
-    @include config.logo-txt-hover;
-  
+    text-decoration: none;
 }
 
-
-}
-
-
-.fixed-chat{
-    position: fixed;
-    bottom: 4rem;     
-    right: 4rem;       
-    z-index: 1000;
-
-
-button{
-        width: 6rem;
-        height: 6rem;
-        border-radius: 50%; 
-        border: 1px solid rgba(255, 255, 255, 0.082);
-        background: transparent;
-        color: config.$primary-color; 
-        font-size: 2.5rem;
-        cursor: pointer;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        @include config.logo-txt-hover;
-
-
-}
-}
-
-
-
-@media screen and (max-width:998px) {
-
-
-    .fixed-socials{
-        display: none;
+.blog-more {
+    display: block;
+    max-width: 30rem;
+    margin: 0 auto;
+    @include config.button-hover;
+    font-family: config.$font-oswald;
+    font-weight: 100;
+    font-size: 1.875rem;
+    letter-spacing: 0.125rem;
+    padding: 2rem 2rem;
 
 
 
 }
 
-    // .fixed-chat{
-    //     display: none;
-    // }
 
+@media screen and (max-width: 998px) {
+    .blog-container {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .blog-card {
+        aspect-ratio: 16 / 5;
+
+
+
+
+    }
+
+
+    .blog-more{
+            max-width: 28rem;
+    }
 }
+
+
+@media screen and (max-width: 450px) {
+    .blog {
+        padding: 4rem 1.25rem;
+
+        h1 {
+            font-size: 1.75rem;
+            margin-bottom: 2.5rem;
+        }
+    }
+
+    .blog-card {
+        aspect-ratio: 4 / 3;
+
+        h3 {
+            font-size: 1.25rem;
+        }
+    }
+
+
+        .blog-more{
+            max-width: 20rem;
+            font-size: 1.875rem;
+            padding: 1rem 2rem;
+    }
+}
+
+
+
 
 

@@ -2,7 +2,8 @@
 @use '_pg1-products';
 @use '_socials';
 @use '_pg1-learn-more';
-@use '_pg1-scroll' ;
+@use '_pg1-scroll';
+@use 'pg1-blog';
 
 
 
@@ -919,31 +920,7 @@ header {
 
     .right-side{
 
-        // .cart-link {
-         
-        //     font-size: 2.5rem;
 
-
-        // }
-
-         
-
-        // .burger-menu{
-        //     font-size: 2.5rem;
-
-        // }
-
-
-
-
-
-        //  .search-btn {
-
-        //     font-size:2rem;
-        //     margin-top: 2rem;
-
-     
-        // }
 
 
     .wrapper{
@@ -982,35 +959,7 @@ header {
 
 @media screen and (max-width:360px) {
     
-    // .right-side{
 
-    //     .cart-link{
-    //         font-size: 2.5rem;
-    //     }
-
-
-    //     .burger-menu{
-    //         font-size: 2.5rem;
-    //     }
-
-
-    //     .search-btn{
-    //         font-size: 2.5rem;
-    //         margin-top: 1rem;
-    //     }
-
-
-    // }
-
-    // .left-side{
-    //     span{
-    //         font-size: 4rem;
-    //     }
-
-    //     p{
-    //         font-size: 2rem;
-    //     }
-    // }
 
 
 
