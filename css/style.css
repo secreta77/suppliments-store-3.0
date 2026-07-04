@@ -927,6 +927,324 @@ a {
     padding: 1rem 2rem;
   }
 }
+.newsletter {
+  position: relative;
+  overflow: hidden;
+  background-repeat: no-repeat;
+  padding: 9rem 2.5rem 8rem;
+}
+
+.newsletter-heading {
+  text-align: center;
+  margin: 0 0 4rem;
+}
+.newsletter-heading h2 {
+  font-family: "Oswald", sans-serif;
+  font-weight: 700;
+  color: white;
+  font-size: 2.75rem;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.newsletter-form {
+  max-width: 50rem;
+  margin: 0 auto;
+}
+
+.form-label {
+  display: block;
+  font-family: "Urbanist", sans-serif;
+  color: rgb(140, 218, 63);
+  font-size: 1.5rem;
+  letter-spacing: 0.03rem;
+  margin: 0 0 1.75rem;
+  text-align: left;
+}
+
+.email-input {
+  display: block;
+  width: 100%;
+  background: transparent;
+  border: 2px solid rgb(140, 218, 63);
+  border-radius: 3rem;
+  padding: 1.15rem 2rem;
+  color: white;
+  font-family: "Urbanist", sans-serif;
+  font-size: 1rem;
+  outline: none;
+  margin: 0 0 2.5rem;
+  transition: border-color 0.3s ease;
+}
+.email-input::-moz-placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+.email-input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+.email-input:focus {
+  border-color: #fff;
+}
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.checkbox-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+}
+.checkbox-wrapper .checkbox-input {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  width: 1.5rem;
+  height: 1.5rem;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.checkbox-wrapper .checkbox-input:checked ~ .checkbox-box {
+  background-color: rgb(140, 218, 63);
+}
+.checkbox-wrapper .checkbox-input:checked ~ .checkbox-box i {
+  opacity: 1;
+  transform: scale(1);
+}
+.checkbox-wrapper .checkbox-input:focus-visible ~ .checkbox-box {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+.checkbox-wrapper .checkbox-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  flex-shrink: 0;
+  border: 2px solid rgb(140, 218, 63);
+  border-radius: 0.25rem;
+  transition: background-color 0.2s ease;
+}
+.checkbox-wrapper .checkbox-box i {
+  font-size: 0.7rem;
+  color: #0b172b;
+  opacity: 0;
+  transform: scale(0.5);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.checkbox-wrapper .checkbox-text {
+  font-family: "Urbanist", sans-serif;
+  color: #fff;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.submit-btn {
+  transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
+  border: 1px solid rgb(140, 218, 63);
+  color: rgb(140, 218, 63);
+  border-radius: 3rem;
+  background: transparent;
+  cursor: pointer;
+  border: 2px solid rgb(140, 218, 63);
+}
+.submit-btn:hover {
+  background-color: rgb(140, 218, 63);
+  color: black;
+}
+.submit-btn:active {
+  transform: scale(0.95);
+}
+.submit-btn {
+  flex-shrink: 0;
+  font-family: "Oswald", sans-serif;
+  font-weight: 100;
+  font-size: 1.5rem;
+  letter-spacing: 0.125rem;
+  padding: 1rem 3rem;
+}
+.submit-btn:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+@media screen and (max-width: 998px) {
+  .newsletter {
+    padding: 6rem 2rem;
+  }
+  .newsletter-heading {
+    margin-bottom: 5rem;
+  }
+  .newsletter-heading h2 {
+    font-size: 2.1rem;
+  }
+  .newsletter-form {
+    max-width: 38rem;
+  }
+}
+@media screen and (max-width: 450px) {
+  .newsletter {
+    padding: 4rem 1.25rem 5rem;
+  }
+  .newsletter-heading {
+    margin-bottom: 3.5rem;
+  }
+  .newsletter-heading h2 {
+    font-size: 1.5rem;
+  }
+  .email-input {
+    margin-bottom: 2rem;
+  }
+  .form-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .submit-btn {
+    width: 100%;
+    text-align: center;
+    font-size: 1.25rem;
+    padding: 0.9rem 2rem;
+  }
+}
+.footer {
+  position: relative;
+  background-color: #0b172b;
+  border-top: 1px solid rgb(140, 218, 63);
+  padding-top: 5rem;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 3rem;
+  max-width: 100rem;
+  margin: 0 auto;
+  padding: 0 2.5rem 4rem;
+}
+
+.footer-brand span {
+  display: block;
+  font-family: "Oswald", sans-serif;
+  font-weight: 700;
+  font-size: 3.75rem;
+  color: rgb(140, 218, 63);
+}
+.footer-brand p {
+  margin: 0.4rem 0 0;
+  font-family: "Urbanist", sans-serif;
+  font-size: 1.5rem;
+  color: rgb(140, 218, 63);
+}
+
+.footer-col {
+  min-width: 9rem;
+}
+.footer-col h3 {
+  font-family: "Oswald", sans-serif;
+  font-weight: 600;
+  font-size: 2rem;
+  letter-spacing: 0.03rem;
+  color: rgb(140, 218, 63);
+  margin: 0 0 1.5rem;
+}
+.footer-col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+.footer-col p {
+  margin: 0 0 0.85rem;
+  font-family: "Urbanist", sans-serif;
+  font-size: 1.7rem;
+  color: #fff;
+}
+.footer-col a {
+  font-family: "Urbanist", sans-serif;
+  font-size: 1.6rem;
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.25s ease;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+.footer-col a:hover {
+  color: rgb(140, 218, 63);
+  transform: scale(1.1);
+}
+.footer-col a:active {
+  transform: scale(0.85);
+  color: #ffffff;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+.footer-socials a {
+  display: inline-flex;
+  color: #fff;
+  font-size: 1.8rem;
+  transition: color 0.25s ease, transform 0.25s ease;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+.footer-socials a:hover {
+  color: rgb(140, 218, 63);
+  transform: scale(1.1);
+}
+.footer-socials a:active {
+  transform: scale(0.85);
+  color: #ffffff;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 1.75rem 2.5rem;
+  border-top: 1px solid rgb(140, 218, 63);
+}
+.footer-bottom p {
+  margin: 0;
+  font-family: "Urbanist", sans-serif;
+  font-size: 0.95rem;
+  color: rgb(140, 218, 63);
+}
+.footer-bottom a {
+  text-decoration: underline;
+  transition: color 0.25s ease;
+  color: rgb(140, 218, 63);
+}
+
+@media screen and (max-width: 450px) {
+  .footer {
+    padding-top: 3.5rem;
+  }
+  .footer-container {
+    gap: 2.25rem;
+    padding: 0 1.25rem 3rem;
+  }
+  .footer-brand span {
+    font-size: 2.25rem;
+  }
+  .footer-bottom {
+    padding: 1.5rem 1.25rem;
+  }
+  .footer-bottom p {
+    font-size: 0.85rem;
+  }
+}
 html, body {
   max-width: 100%;
 }
