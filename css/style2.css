@@ -1900,7 +1900,9 @@ body {
   box-sizing: border-box;
   max-width: 50rem;
   margin-right: 4rem;
-  padding: 2rem 2rem;
+  padding: 0;
+  position: relative;
+  z-index: 1;
 }
 .innovator-image img {
   display: block;
@@ -2031,7 +2033,7 @@ body {
   .innovator-image {
     max-width: 38rem;
     margin-right: 2rem;
-    padding: 1.5rem;
+    padding: 0;
   }
 }
 @media screen and (max-width: 998px) {
@@ -2051,14 +2053,6 @@ body {
   .about-intro-box h1 {
     font-size: 2.75rem;
     line-height: 1.7;
-  }
-  .about-intro-text {
-    max-width: 70rem;
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    align-items: center;
-    margin: 0px auto;
   }
   .about-intro-text p {
     font-size: 1.2rem;
