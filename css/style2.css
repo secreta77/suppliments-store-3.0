@@ -1288,6 +1288,11 @@ header {
   position: sticky;
   top: 0;
   z-index: 10;
+  background-color: rgba(14, 24, 41, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.25);
+  transition: background-color 0.3s ease;
 }
 
 @media screen and (min-width: 999px) {
@@ -1377,6 +1382,28 @@ header {
   cursor: pointer;
   font-size: 3rem;
   display: none;
+  position: relative;
+  width: 3rem;
+  height: 3rem;
+}
+.right-side .burger-menu i {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(0deg);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.right-side .burger-menu .icon-close {
+  opacity: 0;
+  transform: translate(-50%, -50%) rotate(-90deg);
+}
+.right-side .burger-menu.is-open .icon-bars {
+  opacity: 0;
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+.right-side .burger-menu.is-open .icon-close {
+  opacity: 1;
+  transform: translate(-50%, -50%) rotate(0deg);
 }
 
 .main-nav {
@@ -1480,10 +1507,10 @@ header {
      object-fit: contain;
 }
 .container2 .right-side2 .image .protein {
-  animation: firstImageFade 12s infinite ease-in-out;
+  animation: firstImageFade 9s infinite ease-in-out;
 }
 .container2 .right-side2 .image .pre-workout {
-  animation: secondImageFade 12s infinite ease-in-out;
+  animation: secondImageFade 9s infinite ease-in-out;
 }
 @keyframes firstImageFade {
   0%, 40% {
@@ -1616,15 +1643,43 @@ header {
     font-size: 3rem;
   }
   .right-side .main-nav {
-    display: none;
+    position: absolute;
+    top: 5rem;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    pointer-events: none;
+    background-color: rgba(14, 24, 41, 0.96);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-top: 1px solid rgba(140, 218, 63, 0.35);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    transition: max-height 0.45s ease, opacity 0.3s ease;
+    margin-top: 1rem;
   }
   .right-side .main-nav.active {
+    max-height: 40rem;
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .right-side .main-nav ul {
+    flex-direction: column;
+    gap: 0;
+    margin: 0;
+    padding: 1rem 4rem 2rem;
+  }
+  .right-side .main-nav li {
+    border-bottom: 1px solid rgba(140, 218, 63, 0.15);
+  }
+  .right-side .main-nav li:last-child {
+    border-bottom: none;
+  }
+  .right-side .main-nav a {
     display: block;
-    position: absolute;
-    top: 70px;
-    right: 4rem;
-    width: 200px;
-    z-index: 2;
+    padding: 1.4rem 0;
   }
   .container2 .left-side2 .headers {
     font-size: 4.5rem;
@@ -1754,14 +1809,17 @@ header {
     grid-template-columns: 10rem 17rem;
   }
 }
-.about-intro {
+body {
   background-color: #0b172b;
-  padding: 10rem 2.5rem 8rem;
+}
+
+.about-intro {
+  margin-bottom: 4rem;
+  margin-top: 4rem;
 }
 
 .about-intro-container {
   display: flex;
-  align-items: flex-start;
   gap: 5rem;
   max-width: 100rem;
   margin: 0 auto;
@@ -1773,25 +1831,25 @@ header {
   box-sizing: border-box;
   border: 2px solid rgb(140, 218, 63);
   padding: 3rem 2.5rem;
+  height: 37rem;
 }
 .about-intro-box h1 {
   font-family: "Oswald", sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   color: rgb(140, 218, 63);
-  font-size: 4.25rem;
+  font-size: 5.25rem;
   line-height: 2.1;
   margin: 0;
 }
 
 .about-intro-text {
-  max-width: 60rem;
-  font-size: 1.4rem;
+  max-width: 52rem;
 }
 .about-intro-text p {
   font-family: "Urbanist", sans-serif;
   color: rgba(255, 255, 255, 0.85);
-  font-size: 1.15rem;
+  font-size: 1.4rem;
   line-height: 1.7;
   margin: 0 0 2rem;
 }
@@ -1801,12 +1859,11 @@ header {
 
 .innovator {
   display: flex;
-  background-color: #0b172b;
   justify-content: flex-end;
 }
 
 .innovator-box {
-  max-width: 55rem;
+  max-width: 64rem;
   max-height: 60rem;
   box-sizing: border-box;
   margin: 6rem 0 6rem 8rem;
@@ -1828,21 +1885,27 @@ header {
 .innovator-box p {
   font-family: "Urbanist", sans-serif;
   color: rgba(255, 255, 255, 0.85);
-  font-size: 1.4rem;
+  font-size: 1.6rem;
   line-height: 1.7;
   margin: 0 0 1.75rem;
+  width: 50rem;
 }
 .innovator-box p:last-child {
   margin-bottom: 0;
 }
 
 .innovator-image {
-  flex: 1 1 30rem;
+  display: flex;
+  justify-content: flex-end;
+  box-sizing: border-box;
+  max-width: 50rem;
+  margin-right: 4rem;
+  padding: 2rem 2rem;
 }
 .innovator-image img {
   display: block;
-  max-width: 59rem;
-  max-height: 81rem;
+  width: 100%;
+  height: 100%;
   -o-object-fit: cover;
      object-fit: cover;
 }
@@ -1863,19 +1926,32 @@ header {
   margin: 0 0 4rem;
 }
 
-.testimonials-container {
+.testimonial-slider {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
   gap: 2.5rem;
-  max-width: 100rem;
+  max-width: 60rem;
   margin: 0 auto;
 }
 
+.slider-track-wrapper {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.slider-track {
+  display: flex;
+  width: 100%;
+  transition: transform 0.5s ease;
+}
+
 .testimonial-card {
-  flex: 1 1 20rem;
-  max-width: 31rem;
-  height: 24rem;
+  flex: 0 0 100%;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
   background: rgba(255, 255, 255, 0.03);
   border: 1px solid rgba(140, 218, 63, 0.25);
   border-radius: 0.75rem;
@@ -1908,6 +1984,56 @@ header {
   font-size: 0.9rem;
 }
 
+.slider-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+}
+
+.slider-dots {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.slider-dot {
+  width: 0.85rem;
+  height: 0.85rem;
+  flex-shrink: 0;
+  border-radius: 50%;
+  border: 2px solid rgb(140, 218, 63);
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+.slider-dot.active {
+  background-color: rgb(140, 218, 63);
+}
+.slider-dot:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+@media screen and (max-width: 1200px) {
+  .innovator-box {
+    max-width: 46rem;
+    margin: 4rem 0 4rem 4rem;
+    padding: 3rem;
+  }
+  .innovator-box h2 {
+    font-size: 3.25rem;
+  }
+  .innovator-box p {
+    width: 100%;
+  }
+  .innovator-image {
+    max-width: 38rem;
+    margin-right: 2rem;
+    padding: 1.5rem;
+  }
+}
 @media screen and (max-width: 998px) {
   .about-intro {
     padding: 9rem 2rem 5rem;
@@ -1918,30 +2044,53 @@ header {
   }
   .about-intro-box {
     width: 100%;
-    max-width: 22rem;
+    max-width: 100%;
+    height: auto;
+    padding: 2.5rem 2rem;
   }
   .about-intro-box h1 {
-    font-size: 3.25rem;
-    line-height: 1.9;
-  }
-  .innovator {
-    flex-direction: column;
-  }
-  .innovator-box {
-    max-width: none;
-    margin: 3rem 1.5rem 0;
-    padding: 3rem;
-  }
-  .innovator-box h2 {
     font-size: 2.75rem;
     line-height: 1.7;
   }
+  .about-intro-text {
+    max-width: 70rem;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin: 0px auto;
+  }
+  .about-intro-text p {
+    font-size: 1.2rem;
+  }
+  .innovator {
+    flex-direction: column;
+    width: 100%;
+  }
+  .innovator-box {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 2.5rem 1.25rem 0;
+    padding: 2.5rem;
+  }
+  .innovator-box h2 {
+    font-size: 2.25rem;
+    line-height: 1.5;
+  }
+  .innovator-box p {
+    font-size: 1.3rem;
+  }
   .innovator-image {
-    margin-top: 3rem;
+    max-width: 100%;
+    margin: 3rem 0 0;
+    padding: 0;
   }
   .innovator-image img {
     height: auto;
     aspect-ratio: 4/3;
+    -o-object-position: top;
+       object-position: top;
   }
   .testimonials {
     padding: 5rem 2rem 6rem;
@@ -1950,9 +2099,53 @@ header {
     font-size: 2rem;
     margin-bottom: 3rem;
   }
+  .testimonial-slider {
+    max-width: 48rem;
+  }
   .testimonial-card {
-    flex: 1 1 100%;
-    max-width: 32rem;
+    padding: 2.25rem 1.75rem;
+  }
+  .testimonial-card .quote {
+    font-size: 1.4rem;
+  }
+}
+@media screen and (max-width: 768px) {
+  .about-intro {
+    padding: 8rem 1.5rem 4rem;
+  }
+  .about-intro-container {
+    gap: 2rem;
+  }
+  .about-intro-box {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    padding: 2rem 1.75rem;
+  }
+  .about-intro-box h1 {
+    font-size: 2.5rem;
+    line-height: 1.6;
+  }
+  .about-intro-text p {
+    font-size: 1.1rem;
+  }
+  .innovator-box {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 2rem 1.5rem 0;
+    padding: 2rem 1.75rem;
+  }
+  .innovator-box h2 {
+    font-size: 2.1rem;
+    line-height: 1.5;
+  }
+  .innovator-box p {
+    font-size: 1.1rem;
+  }
+  .innovator-image {
+    margin: 2rem 1.5rem 0;
+    padding: 0;
   }
 }
 @media screen and (max-width: 450px) {
@@ -1960,7 +2153,8 @@ header {
     padding: 7rem 1.25rem 4rem;
   }
   .about-intro-box {
-    max-width: 100%;
+    width: auto;
+    max-width: 18rem;
     padding: 2rem 1.75rem;
   }
   .about-intro-box h1 {
@@ -1971,8 +2165,10 @@ header {
     font-size: 1rem;
   }
   .innovator-box {
-    margin: 2.5rem 1rem 0;
-    padding: 2rem 1.5rem;
+    width: auto;
+    max-width: 31rem;
+    margin: 0 auto;
+    padding: 2rem 2rem;
   }
   .innovator-box h2 {
     font-size: 2rem;
@@ -1980,7 +2176,7 @@ header {
     margin-bottom: 1.75rem;
   }
   .innovator-box p {
-    font-size: 1rem;
+    font-size: 1.4rem;
   }
   .innovator-image {
     margin-top: 2.5rem;
@@ -1993,5 +2189,18 @@ header {
   }
   .testimonial-card {
     padding: 2rem 1.5rem;
+  }
+  .testimonial-card .quote {
+    font-size: 1.15rem;
+  }
+  .testimonial-slider {
+    gap: 1.75rem;
+  }
+  .slider-dots {
+    gap: 0.6rem;
+  }
+  .slider-dot {
+    width: 0.7rem;
+    height: 0.7rem;
   }
 }/*# sourceMappingURL=style2.css.map */

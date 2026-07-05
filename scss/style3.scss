@@ -1,0 +1,12 @@
+@use '_config';
+@use 'style';
+@use '_pg1-footer';
+@use '_socials';
+
+
+
+    body::before {
+    content: "";
+    background-image: none;
+}
+

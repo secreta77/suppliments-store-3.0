@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="../css/reset.css" />
     <link rel="stylesheet" href="../css/style2.css" />
 
+
     <title>About Us - CapacityX</title>
   </head>
   <body>
@@ -154,37 +155,51 @@
     <section class="testimonials">
       <h2>WHAT PEOPLE ARE SAYING</h2>
 
-      <div class="testimonials-container">
-        <div class="testimonial-card">
-    
-          <p class="quote">
-            “I'm a testimonial. Click to edit me and add text that says
-            something nice about you and your services. Let your customers
-            review you and tell their friends how great you are.”
-          </p>
-          <h4>Nate L.</h4>
-          <span>Professional Weight Lifter</span>
+      <div class="testimonial-slider">
+        <div class="slider-track-wrapper">
+          <div class="slider-track" id="testimonial-track">
+            <div class="testimonial-card">
+              <i class="fa-solid fa-quote-left"></i>
+              <p class="quote">
+                "I'm a testimonial. Click to edit me and add text that says
+                something nice about you and your services. Let your
+                customers review you and tell their friends how great you
+                are."
+              </p>
+              <h4>Nate L.</h4>
+              <span>Professional Weight Lifter</span>
+            </div>
+
+            <div class="testimonial-card">
+              <i class="fa-solid fa-quote-left"></i>
+              <p class="quote">
+                "I'm a testimonial. Click to edit me and add text that says
+                something nice about you and your services. Let your
+                customers review you and tell their friends how great you
+                are."
+              </p>
+              <h4>Josh M.</h4>
+              <span>Professional Cyclist</span>
+            </div>
+
+            <div class="testimonial-card">
+              <i class="fa-solid fa-quote-left"></i>
+              <p class="quote">
+                My clients always ask what I put them on, and CapacityX is
+                the only brand I recommend without a second thought.
+              </p>
+              <h4>Tori P.</h4>
+              <span>Professional Bodybuilder</span>
+            </div>
+          </div>
         </div>
 
-        <div class="testimonial-card">
-   
-          <p class="quote">
-            “I'm a testimonial. Click to edit me and add text that says
-            something nice about you and your services. Let your customers
-            review you and tell their friends how great you are.”
-          </p>
-          <h4>Josh M.</h4>
-          <span>Professional Cyclist</span>
-        </div>
-
-        <div class="testimonial-card">
-    
-          <p class="quote">
-            My clients always ask what I put them on, and CapacityX is the only
-            brand I recommend without a second thought.
-          </p>
-          <h4>Tori P.</h4>
-          <span>Professional Bodybuilder</span>
+        <div class="slider-controls">
+          <div class="slider-dots" id="testimonial-dots">
+            <button class="slider-dot active" data-index="0"></button>
+            <button class="slider-dot" data-index="1"></button>
+            <button class="slider-dot" data-index="2"></button>
+          </div>
         </div>
       </div>
     </section>
@@ -202,7 +217,7 @@
           <ul>
             <li><a href="/index.html">Home</a></li>
             <li><a href="/about.html">About</a></li>
-            <li><a href="#">Shop</a></li>
+            <li><a href="./shop.html">Shop</a></li>
             <li><a href="#">Blog</a></li>
             <li><a href="#">Contact</a></li>
           </ul>
@@ -247,5 +262,8 @@
         </p>
       </div>
     </footer>
+
+
+        <script src="../index.js"></script>
   </body>
 </html>
