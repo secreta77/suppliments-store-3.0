@@ -4,6 +4,7 @@
 @use '_socials';
 
 
+
 body{
 
     background-color: config.$background-color;
@@ -64,18 +65,21 @@ body{
 .innovator {
     display: flex;
     justify-content: flex-end;
+
 }
 
 .innovator-box {
     max-width: 64rem;
     max-height: 60rem;
     box-sizing: border-box;
-    margin: 6rem 0 6rem 8rem;
+    margin: 4rem 0 4rem 4rem;
+
     padding: 4rem;
     border: 2px solid config.$primary-color;
     display: flex;
     flex-direction: column;
     justify-content: start;
+
     
 
 
@@ -112,6 +116,8 @@ body{
     padding: 0;
     position: relative;
     z-index: 1;
+
+
 
     img {
         display: block;

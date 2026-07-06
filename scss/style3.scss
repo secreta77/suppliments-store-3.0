@@ -2,6 +2,9 @@
 @use 'style';
 @use '_pg1-footer';
 @use '_socials';
+@use '_pg1-products';
+@use '_pg2-sidebar';
+
 
 
 
@@ -10,3 +13,346 @@
     background-image: none;
 }
 
+
+
+
+
+
+
+
+
+
+
+.products {
+    margin-left: 4rem;
+    padding-right: 0.5rem;
+    box-sizing: border-box;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+
+    h1 {
+        color: config.$primary-color;
+        font-size: 6rem;
+        display: flex;
+        justify-content: center;
+        margin-bottom: 4rem;
+        margin-top: 4rem;
+    }
+
+    .products-container {
+        display: grid;
+        grid-template-columns: 40rem 40rem 40rem;
+        align-items: stretch;
+        gap: 3rem;
+            margin-bottom: 2rem;
+
+        .bca {
+            border: 1px solid config.$primary-color;
+        }
+
+        .cards3 {
+            margin: 0;
+            max-width: 40rem;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+   
+
+
+
+
+            .seller {
+                color: black;
+                font-size: 1.6rem;
+                background-color: config.$primary-color;
+                width: 10rem;
+                padding: 4px 12px;
+                margin-top: 0; 
+                align-self: flex-start;
+            }
+
+            .seller-hide {
+                opacity: 0;
+                width: 10rem;
+                padding: 4px 12px;
+                margin-top: 0;
+                align-self: flex-start;
+            }
+            
+
+
+
+
+                h3 {
+        font-family: config.$font-oswald;
+        font-weight: 600;
+        color: config.$primary-color;
+        font-size: 1.7rem;
+        text-align: center;
+        margin: 1.5rem 0 2.5rem;
+        text-decoration: none; 
+        position: relative;
+        display: inline-block; 
+        padding-bottom: 1rem;
+
+
+        &::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%); 
+            width: 4rem;
+            height: 2px;
+            background-color: config.$primary-color; 
+        }
+    }
+
+            .price {
+                display: block;
+                font-family: config.$font-avenir;
+                color: white;
+                font-size: 1.5rem;
+                text-align: center;
+            }
+
+            .bca-img {
+                max-width: 40rem;
+                max-height: 42rem;
+                display: flex;
+                margin: 0 auto;
+                padding: 0.1rem 0.1rem;
+                position: relative; 
+     
+
+
+
+
+
+   
+
+
+      
+            }
+
+
+            button {
+        margin: 4rem auto;
+        width: 100%;          
+        max-width: 30rem;     
+        padding: 1.5rem 0;   
+        border-radius: 2.2rem;
+        font-size: 1.6rem;   
+        @include config.button-hover;
+}
+        }
+    }
+}
+
+
+
+
+
+
+// responsive
+
+
+
+@media screen and (max-width:1660px) {
+
+    .products {
+    h1 {
+        font-size: 3.5rem;
+        margin-bottom: 3.5rem;
+        margin-top: 4rem;
+    }
+
+    .products-container {
+
+        .seller,
+        .seller-hide {
+            font-size: 1.5rem;
+        }
+
+        .bca-img {
+            max-width: 33rem;
+            max-height: 37rem;
+            margin: 0 auto;
+            padding: 0.1rem 0.1rem;
+
+            .main-img {
+                width: 100%;
+                height: 100%;
+            }
+        }
+
+        button {
+            margin: 3rem auto 0;
+            padding: 1.5rem 10rem;
+        }
+    }
+}
+}
+
+
+
+
+@media screen and (max-width:1400px) {
+
+    .products {
+    h1 {
+        font-size: 3.5rem;
+        margin-bottom: 3.5rem;
+        margin-top: 4rem;
+    }
+
+    .products-container {
+
+        .seller,
+        .seller-hide {
+            font-size: 1.5rem;
+        }
+
+        .bca-img {
+            max-width: 30rem;
+            max-height: 37rem;
+            margin: 0 auto;
+            padding: 0.1rem 0.1rem;
+
+            .main-img {
+                width: 100%;
+                height: 100%;
+            }
+        }
+
+        button {
+            margin: 3rem auto 0;
+            padding: 1.5rem 6rem;
+        }
+    }
+}
+}
+
+
+
+@media screen and (max-width:998px) {
+
+    .products {
+        margin-left: 0;
+        padding-right: 0;
+
+    h1 {
+        font-size: 3.5rem;
+        margin-bottom: 3.5rem;
+        margin-top: 4rem;
+    }
+
+    .products-container {
+        grid-template-columns: 1fr;
+        padding: 2rem 2rem;
+        max-width: 50rem;
+        margin: 0 auto;
+
+        .cards3 {
+            position: relative;
+        }
+
+        .seller,
+        .seller-hide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 10;
+            color: black;
+            font-size: 1.6rem;
+            background-color: config.$primary-color;
+            width: 10rem;
+            padding: 4px 12px;
+        }
+
+        .bca-img {
+            max-width: 47rem;
+            max-height: 50rem;
+            margin: 0 auto;
+            padding: 0.1rem 0.1rem;
+
+            .main-img {
+                width: 100%;
+                height: 100%;
+            }
+        }
+
+        button {
+            margin: 3rem auto 0;
+            padding: 1.7em 13rem;
+        }
+    }
+}
+}
+
+
+
+@media screen and (max-width: 768px) {
+
+    .products {
+
+    h1 {
+        font-size: 2.8rem;
+        margin-bottom: 3.5rem;
+        margin-top: 4rem;
+    }
+
+    .products-container {
+        padding: 2rem 2rem;
+        max-width: 40rem;
+
+        .seller,
+        .seller-hide {
+            font-size: 1.5rem;
+            width: 10rem;
+            padding: 4px 12px;
+        }
+
+        .bca-img {
+            max-width: 35rem;
+            max-height: 40rem;
+            margin: 0 auto;
+            padding: 0.1rem 0.1rem;
+
+            .main-img {
+                width: 100%;
+                height: 100%;
+            }
+        }
+
+        button {
+            margin: 3rem auto 0;
+            padding: 1.5rem 6rem;
+        }
+    }
+    }
+}
+
+
+
+@media screen and (max-width:400px) {
+
+.products {
+
+    h1 {
+        font-size: 2.3rem;
+        margin-bottom: 3.5rem;
+        margin-top: 4rem;
+    }
+
+    .products-container {
+        max-width: 30rem;
+    }
+}
+
+}

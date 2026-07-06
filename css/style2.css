@@ -1866,7 +1866,7 @@ body {
   max-width: 64rem;
   max-height: 60rem;
   box-sizing: border-box;
-  margin: 6rem 0 6rem 8rem;
+  margin: 4rem 0 4rem 4rem;
   padding: 4rem;
   border: 2px solid rgb(140, 218, 63);
   display: flex;
