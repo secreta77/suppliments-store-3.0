@@ -76,3 +76,50 @@ document.addEventListener('DOMContentLoaded', function () {
 
   startAutoplay();
 });
+
+// sort dropdown (shop page)
+document.addEventListener('DOMContentLoaded', function () {
+  const sortToggle = document.getElementById('sort-toggle');
+  const sortMenu = document.getElementById('sort-menu');
+  const sortLabel = document.getElementById('sort-label');
+
+  if (!sortToggle || !sortMenu) return;
+
+  function closeSortMenu() {
+    sortMenu.classList.remove('open');
+    sortToggle.classList.remove('open');
+    sortToggle.setAttribute('aria-expanded', 'false');
+  }
+
+  function toggleSortMenu() {
+    const isOpen = sortMenu.classList.toggle('open');
+    sortToggle.classList.toggle('open', isOpen);
+    sortToggle.setAttribute('aria-expanded', String(isOpen));
+  }
+
+  sortToggle.addEventListener('click', function (event) {
+    event.stopPropagation();
+    toggleSortMenu();
+  });
+
+  sortMenu.querySelectorAll('a').forEach(function (option) {
+    option.addEventListener('click', function () {
+      if (sortLabel) {
+        sortLabel.textContent = option.textContent;
+      }
+      sortMenu.querySelectorAll('a').forEach(function (a) {
+        a.classList.remove('active');
+      });
+      option.classList.add('active');
+    });
+  });
+
+  document.addEventListener('click', function (event) {
+    const clickedInside =
+      sortMenu.contains(event.target) || sortToggle.contains(event.target);
+
+    if (sortMenu.classList.contains('open') && !clickedInside) {
+      closeSortMenu();
+    }
+  });
+});

@@ -52,7 +52,7 @@
               <li><a href="../index.html">Home</a></li>
               <li><a href="./about.html">About</a></li>
               <li><a href="./shop.html" class="active">Shop</a></li>
-              <li><a href="#">Blog</a></li>
+              <li><a href="./blog.html">Blog</a></li>
               <li><a href="#">Contact</a></li>
             </ul>
           </nav>
@@ -83,7 +83,7 @@
     <!-- sidebar -->
     <aside class="shop-sidebar">
       <div class="sidebar-section">
-        <p><a href="../index.html">home</a>  <span>></span> all products</p>
+        <p><a href="../index.html">home</a> <span>></span> all products</p>
         <h3>Browse by</h3>
         <ul class="category-list">
           <li><a href="#">All Products</a></li>
@@ -146,6 +146,45 @@
       <div class="header">
         <h1>All Products</h1>
       </div>
+
+      <div class="products-toolbar">
+        <span class="products-count">15 products</span>
+
+        <div class="sort-dropdown">
+          <button
+            class="sort-toggle"
+            id="sort-toggle"
+            type="button"
+            aria-haspopup="listbox"
+            aria-expanded="false"
+          >
+            <span>Sort by: <strong id="sort-label">Recommended</strong></span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+
+          <ul class="sort-menu" id="sort-menu" role="listbox">
+            <li role="option" aria-selected="true">
+              <a href="?sort=recommended" class="active">Recommended</a>
+            </li>
+            <li role="option">
+              <a href="?sort=newest">Newest</a>
+            </li>
+            <li role="option">
+              <a href="?sort=price-asc">Price (low to high)</a>
+            </li>
+            <li role="option">
+              <a href="?sort=price-desc">Price (high to low)</a>
+            </li>
+            <li role="option">
+              <a href="?sort=name-asc">Name A-Z</a>
+            </li>
+            <li role="option">
+              <a href="?sort=name-desc">Name Z-A</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
       <div class="products-container">
         <div class="cards3 bca">
           <div class="seller">
@@ -165,7 +204,7 @@
               />
             </a>
           </div>
-          <div class="price-main">
+          <div class="main-price">
             <h3>BCAA Capsules Package Deal</h3>
             <span class="price">$45.00</span>
             <button>ADD TO CART</button>
@@ -190,9 +229,11 @@
               />
             </a>
           </div>
-          <h3>Protein Powder Vanilla</h3>
-          <span class="price">$50.00</span>
-          <button>ADD TO CART</button>
+          <div class="main-price">
+            <h3>BCAA Capsules Package Deal</h3>
+            <span class="price">$45.00</span>
+            <button>ADD TO CART</button>
+          </div>
         </div>
 
         <div class="cards3 bca">
@@ -213,9 +254,11 @@
               />
             </a>
           </div>
-          <h3>Protein Powder Strawberry</h3>
-          <span class="price">$50.00</span>
-          <button>ADD TO CART</button>
+          <div class="main-price">
+            <h3>BCAA Capsules Package Deal</h3>
+            <span class="price">$45.00</span>
+            <button>ADD TO CART</button>
+          </div>
         </div>
       </div>
 
@@ -238,9 +281,11 @@
               />
             </a>
           </div>
-          <h3>Protein Powder Chocolate</h3>
-          <span class="price">$50.00</span>
-          <button>ADD TO CART</button>
+          <div class="main-price">
+            <h3>BCAA Capsules Package Deal</h3>
+            <span class="price">$45.00</span>
+            <button>ADD TO CART</button>
+          </div>
         </div>
 
         <div class="cards3 bca">
@@ -261,9 +306,11 @@
               />
             </a>
           </div>
-          <h3>Protein Powder Peanut Butter</h3>
-          <span class="price">$50.00</span>
-          <button>ADD TO CART</button>
+          <div class="main-price">
+            <h3>BCAA Capsules Package Deal</h3>
+            <span class="price">$45.00</span>
+            <button>ADD TO CART</button>
+          </div>
         </div>
 
         <div class="cards3 bca">
@@ -284,9 +331,11 @@
               />
             </a>
           </div>
-          <h3>Protein Powder Cappuccino</h3>
-          <span class="price">$50.00</span>
-          <button>ADD TO CART</button>
+          <div class="main-price">
+            <h3>BCAA Capsules Package Deal</h3>
+            <span class="price">$45.00</span>
+            <button>ADD TO CART</button>
+          </div>
         </div>
       </div>
 
@@ -309,9 +358,11 @@
               />
             </a>
           </div>
-          <h3>Protein Powder Cookies & Cream</h3>
-          <span class="price">$50.00</span>
-          <button>ADD TO CART</button>
+          <div class="main-price">
+            <h3>BCAA Capsules Package Deal</h3>
+            <span class="price">$45.00</span>
+            <button>ADD TO CART</button>
+          </div>
         </div>
 
         <div class="cards3 bca">
@@ -332,9 +383,11 @@
               />
             </a>
           </div>
-          <h3>Pre Workout Raspberry</h3>
-          <span class="price">$25.00</span>
-          <button>ADD TO CART</button>
+          <div class="main-price">
+            <h3>BCAA Capsules Package Deal</h3>
+            <span class="price">$45.00</span>
+            <button>ADD TO CART</button>
+          </div>
         </div>
 
         <div class="cards3 bca">
@@ -355,9 +408,11 @@
               />
             </a>
           </div>
-          <h3>Pre Workout Watermelon</h3>
-          <span class="price">$25.00</span>
-          <button>ADD TO CART</button>
+          <div class="main-price">
+            <h3>BCAA Capsules Package Deal</h3>
+            <span class="price">$45.00</span>
+            <button>ADD TO CART</button>
+          </div>
         </div>
       </div>
 
@@ -380,9 +435,11 @@
               />
             </a>
           </div>
-          <h3>Pre Workout Fruit Punch</h3>
-          <span class="price">$25.00</span>
-          <button>ADD TO CART</button>
+          <div class="main-price">
+            <h3>BCAA Capsules Package Deal</h3>
+            <span class="price">$45.00</span>
+            <button>ADD TO CART</button>
+          </div>
         </div>
 
         <div class="cards3 bca">
@@ -403,9 +460,11 @@
               />
             </a>
           </div>
-          <h3>Pre Workout Cherry</h3>
-          <span class="price">$25.00</span>
-          <button>ADD TO CART</button>
+          <div class="main-price">
+            <h3>BCAA Capsules Package Deal</h3>
+            <span class="price">$45.00</span>
+            <button>ADD TO CART</button>
+          </div>
         </div>
 
         <div class="cards3 bca">
@@ -426,9 +485,11 @@
               />
             </a>
           </div>
-          <h3>Pre Workout Green Apple</h3>
-          <span class="price">$25.00</span>
-          <button>ADD TO CART</button>
+          <div class="main-price">
+            <h3>BCAA Capsules Package Deal</h3>
+            <span class="price">$45.00</span>
+            <button>ADD TO CART</button>
+          </div>
         </div>
       </div>
 
@@ -451,9 +512,11 @@
               />
             </a>
           </div>
-          <h3>Pre Workout Lemonade</h3>
-          <span class="price">$25.00</span>
-          <button>ADD TO CART</button>
+          <div class="main-price">
+            <h3>BCAA Capsules Package Deal</h3>
+            <span class="price">$45.00</span>
+            <button>ADD TO CART</button>
+          </div>
         </div>
 
         <div class="cards3 bca">
@@ -474,9 +537,11 @@
               />
             </a>
           </div>
-          <h3>BCAA Capsules 200</h3>
-          <span class="price">$35.00</span>
-          <button>ADD TO CART</button>
+          <div class="main-price">
+            <h3>BCAA Capsules Package Deal</h3>
+            <span class="price">$45.00</span>
+            <button>ADD TO CART</button>
+          </div>
         </div>
 
         <div class="cards3 bca">
@@ -497,9 +562,11 @@
               />
             </a>
           </div>
-          <h3>BCAA Capsules</h3>
-          <span class="price">$15.00</span>
-          <button>ADD TO CART</button>
+          <div class="main-price">
+            <h3>BCAA Capsules Package Deal</h3>
+            <span class="price">$45.00</span>
+            <button>ADD TO CART</button>
+          </div>
         </div>
       </div>
     </section>
@@ -562,5 +629,7 @@
         </p>
       </div>
     </footer>
+
+    <script src="../index.js"></script>
   </body>
 </html>
