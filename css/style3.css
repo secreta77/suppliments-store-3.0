@@ -1886,10 +1886,10 @@ body::before {
 }
 .shop-products .products-container {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  justify-items: center;
+  grid-template-columns: repeat(3, minmax(0, 40rem));
+  justify-content: center;
   align-items: stretch;
-  gap: 2rem;
+  gap: 2.5rem;
   margin-bottom: 2rem;
 }
 .shop-products .products-container .bca {
