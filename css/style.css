@@ -1,25 +1,29 @@
 @import url("https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Urbanist:wght@200..900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@200..900&display=swap");
+.products {
+  padding: 0 2rem;
+}
 .products h1 {
   color: rgb(140, 218, 63);
-  font-size: 4rem;
+  font-size: clamp(2.3rem, 4vw, 4rem);
   display: flex;
   justify-content: center;
-  margin-bottom: 4rem;
-  margin-top: 4rem;
+  margin: 4rem 0;
 }
 .products .products-container {
   display: flex;
   justify-content: center;
-  flex-direction: row;
+  gap: 3rem;
+  max-width: 150rem;
+  margin: 0 auto 4rem;
 }
 .products .products-container .bca {
   border: 1px solid rgb(140, 218, 63);
 }
 .products .products-container .cards3 {
-  margin: 4rem 4rem;
-  max-width: 46.4rem;
+  flex: 0 1 46rem;
+  min-width: 0;
   display: flex;
   flex-direction: column;
 }
@@ -29,51 +33,38 @@
   background-color: rgb(140, 218, 63);
   width: 10rem;
   padding: 4px 12px;
-  margin-top: 0;
   align-self: flex-start;
 }
 .products .products-container .cards3 .bca-img {
-  max-width: 43rem;
-  max-height: 42rem;
-  display: flex;
-  margin: 0 auto;
-  padding: 0.1rem 0.1rem;
-  position: relative;
-  overflow: hidden;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.5rem;
 }
 .products .products-container .cards3 .bca-img a {
-  display: block;
-  width: 100%;
-  height: 100%;
+  display: grid;
 }
-.products .products-container .cards3 .bca-img .main-img {
-  display: block;
+.products .products-container .cards3 .bca-img img {
+  grid-area: 1/1;
   width: 100%;
   height: 100%;
-  -o-object-fit: contain;
-     object-fit: contain;
+  object-fit: contain;
   transition: opacity 0.4s ease;
 }
 .products .products-container .cards3 .bca-img .bca-hover {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  -o-object-fit: contain;
-     object-fit: contain;
   opacity: 0;
-  transition: opacity 0.4s ease;
 }
-.products .products-container .cards3 .bca-img:hover img.main-img {
+.products .products-container .cards3 .bca-img:hover .main-img {
   opacity: 0;
 }
 .products .products-container .cards3 .bca-img:hover .bca-hover {
   opacity: 1;
 }
 .products .products-container .cards3 button {
-  margin: 4rem auto;
-  padding: 1.5rem 15rem;
+  margin: 3rem auto;
+  width: 80%;
+  max-width: 32rem;
+  padding: 1.5rem 0;
+  font-size: 1.6rem;
   border-radius: 2.2rem;
   transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
   border: 1px solid rgb(140, 218, 63);
@@ -91,153 +82,20 @@
   transform: scale(0.95);
 }
 
-@media screen and (max-width: 1660px) {
-  .products h1 {
-    font-size: 3.5rem;
-    margin-bottom: 3.5rem;
-    margin-top: 4rem;
-  }
-  .products .products-container .cards3 {
-    margin: 4rem 4rem;
-    max-width: 34rem;
-  }
-  .products .products-container .cards3 .seller {
-    font-size: 1.5rem;
-  }
-  .products .products-container .cards3 .bca-img {
-    max-width: 33rem;
-    max-height: 37rem;
-    margin: 0 auto;
-    padding: 0.1rem 0.1rem;
-  }
-  .products .products-container .cards3 .bca-img .main-img {
-    width: 100%;
-    height: 100%;
-  }
-  .products .products-container .cards3 button {
-    margin: 4rem auto;
-    padding: 1.5rem 10rem;
-  }
-}
-@media screen and (max-width: 1400px) {
-  .products h1 {
-    font-size: 3.5rem;
-    margin-bottom: 3.5rem;
-    margin-top: 4rem;
-  }
-  .products .products-container .cards3 {
-    margin: 3rem 1.8rem;
-    max-width: 25rem;
-  }
-  .products .products-container .cards3 .seller {
-    font-size: 1.5rem;
-  }
-  .products .products-container .cards3 .bca-img {
-    max-width: 30rem;
-    max-height: 37rem;
-    margin: 0 auto;
-    padding: 0.1rem 0.1rem;
-  }
-  .products .products-container .cards3 .bca-img .main-img {
-    width: 100%;
-    height: 100%;
-  }
-  .products .products-container .cards3 button {
-    margin: 4rem auto;
-    padding: 1.5rem 6rem;
-  }
-}
 @media screen and (max-width: 998px) {
-  .products h1 {
-    font-size: 3.5rem;
-    margin-bottom: 3.5rem;
-    margin-top: 4rem;
-  }
   .products .products-container {
-    display: flex;
-    flex-direction: column;
-    padding: 2rem 2rem;
+    flex-wrap: wrap;
   }
   .products .products-container .cards3 {
-    margin: 3rem 1.8rem;
-    max-width: 47rem;
-    margin: 0 auto;
-    margin-bottom: 2rem;
-    padding: 2rem 2rem;
-    position: relative;
-  }
-  .products .products-container .cards3 .seller {
-    position: absolute;
-    top: 0;
-    left: 0;
-    z-index: 10;
-    color: black;
-    font-size: 1.6rem;
-    background-color: rgb(140, 218, 63);
-    width: 10rem;
-    padding: 4px 12px;
-  }
-  .products .products-container .cards3 .bca-img {
-    max-width: 47rem;
-    max-height: 50rem;
-    margin: 0 auto;
-    padding: 0.1rem 0.1rem;
-  }
-  .products .products-container .cards3 .bca-img .main-img {
-    width: 100%;
-    height: 100%;
-  }
-  .products .products-container .cards3 button {
-    margin: 4rem auto;
-    padding: 1.7em 13rem;
+    flex: 1 1 30rem;
+    max-width: 42rem;
   }
 }
 @media screen and (max-width: 768px) {
-  .products h1 {
-    font-size: 2.8rem;
-    margin-bottom: 3.5rem;
-    margin-top: 4rem;
-  }
-  .products .products-container {
-    padding: 2rem 2rem;
-  }
   .products .products-container .cards3 {
+    flex: 1 1 100%;
     max-width: 40rem;
     margin: 0 auto;
-    margin-bottom: 2rem;
-    padding: 2rem 2rem;
-  }
-  .products .products-container .cards3 .seller {
-    font-size: 1.5rem;
-    width: 10rem;
-    padding: 4px 12px;
-    display: flex;
-    margin-top: 0;
-    align-self: flex-start;
-  }
-  .products .products-container .cards3 .bca-img {
-    max-width: 35rem;
-    max-height: 40rem;
-    margin: 0 auto;
-    padding: 0.1rem 0.1rem;
-  }
-  .products .products-container .cards3 .bca-img .main-img {
-    width: 100%;
-    height: 100%;
-  }
-  .products .products-container .cards3 button {
-    margin: 4rem auto;
-    padding: 1.5rem 6rem;
-  }
-}
-@media screen and (max-width: 400px) {
-  .products h1 {
-    font-size: 2.3rem;
-    margin-bottom: 3.5rem;
-    margin-top: 4rem;
-  }
-  .products .products-container .cards3 {
-    max-width: 27rem;
   }
 }
 .fixed-socials {
@@ -303,6 +161,7 @@
 }
 .learn-more {
   align-items: center;
+  overflow: hidden;
 }
 .learn-more .container33 {
   display: flex;
@@ -827,8 +686,7 @@
   inset: 0;
   width: 100%;
   height: 100%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   display: block;
 }
 .blog-card::after {
@@ -976,9 +834,6 @@ a {
   margin: 0 0 2.5rem;
   transition: border-color 0.3s ease;
 }
-.email-input::-moz-placeholder {
-  color: rgba(255, 255, 255, 0.5);
-}
 .email-input::placeholder {
   color: rgba(255, 255, 255, 0.5);
 }
@@ -1000,9 +855,7 @@ a {
   align-items: center;
   gap: 0.75rem;
   cursor: pointer;
-  -webkit-user-select: none;
-     -moz-user-select: none;
-          user-select: none;
+  user-select: none;
 }
 .checkbox-wrapper .checkbox-input {
   position: absolute;
@@ -1310,6 +1163,7 @@ header {
   text-decoration: none;
   flex-direction: column;
   margin: 2rem 4rem;
+  gap: 1rem;
 }
 .left-side span {
   font-family: "Oswald", sans-serif;
@@ -1503,8 +1357,7 @@ header {
   width: 53rem;
   height: 59.3rem;
   position: absolute;
-  -o-object-fit: contain;
-     object-fit: contain;
+  object-fit: contain;
 }
 .container2 .right-side2 .image .protein {
   animation: firstImageFade 9s infinite ease-in-out;
@@ -1607,8 +1460,7 @@ header {
   .container2 .right-side2 img {
     width: 100% !important;
     height: 100% !important;
-    -o-object-fit: contain;
-       object-fit: contain;
+    object-fit: contain;
   }
 }
 @media screen and (max-width: 998px) {
@@ -1756,8 +1608,6 @@ header {
     margin-top: 3rem;
     gap: 1rem;
     text-align: left;
-    width: -moz-max-content;
-    width: max-content;
     margin-bottom: 0rem;
   }
   .container2 .left-side2 p {
@@ -1794,8 +1644,7 @@ header {
   .container2 .right-side2 .image img {
     width: 100%;
     height: 100%;
-    -o-object-fit: contain;
-       object-fit: contain;
+    object-fit: contain;
   }
 }
 @media screen and (max-width: 450px) {
@@ -1808,4 +1657,6 @@ header {
   .container2 {
     grid-template-columns: 10rem 17rem;
   }
-}/*# sourceMappingURL=style.css.map */
+}
+
+/*# sourceMappingURL=style.css.map */

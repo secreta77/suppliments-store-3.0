@@ -7,10 +7,9 @@
 
 .shop-sidebar {
     width: 100%;
+    flex: 0 0 28rem;
     max-width: 28rem;
     color: white;
-    float: left;
-    margin-left: 2.5rem;
 }
 
 .sidebar-section {
@@ -193,9 +192,8 @@
 
 @media screen and (max-width: 998px) {
     .shop-sidebar {
+        flex: 1 1 100%;
         max-width: 100%;
-        float: none;
-        margin-left: 0;
     }
 }
 
