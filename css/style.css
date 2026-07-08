@@ -1318,6 +1318,7 @@ header {
   display: flex;
   justify-content: center;
   gap: 4rem;
+  margin-top: 2rem;
 }
 .container2 .left-side2 {
   gap: 2rem;
