@@ -1,0 +1,68 @@
+
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: rgba(14, 24, 41, 0.72);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.25);
+    transition: background-color 0.3s ease;
+}
+
+
+@media screen and (min-width: 999px) {
+    .hero-bg {
+        display: contents;
+    }
+}
+
+
+
+
+
+.container{
+    display: flex;
+    justify-content: space-between;
+
+
+
+}
+
+
+
+  .left-side {
+        display: flex;
+        text-decoration: none;
+        flex-direction: column;
+        margin: 2rem 4rem;
+        gap: 1rem;
+      
+
+
+        
+
+        
+
+
+        span {
+            font-family: config.$font-oswald;
+            font-size: 5.8rem;
+            font-weight: 400;
+            color: config.$primary-color;
+            
+        }
+
+        p {
+            font-family: config.$font-proxima;
+            font-size: 1.3rem;
+            font-weight: 100;
+            color: config.$primary-color;
+            display: flex;
+
+          
+            
+
+        }
+    }

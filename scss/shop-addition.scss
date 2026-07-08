@@ -1,0 +1,530 @@
+@use '_config';
+@use '_pg1-footer';
+@use '_socials';
+
+body::before {
+    content: none !important;
+    display: none !important;
+    background-image: none !important;
+}
+
+html, body {
+    background-color: #0e1829 !important;
+}
+
+
+// product detail
+
+.bca-addition {
+    max-width: 118rem;
+    margin: 4rem auto 0;
+    padding: 0 2rem;
+    font-family: config.$font-avenir;
+    color: white;
+
+    .addition-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 2rem;
+        margin-bottom: 3rem;
+        font-size: 1.5rem;
+
+        p {
+            line-height: 2.4rem;
+
+            a {
+                color: white;
+                text-decoration: none;
+
+                &:hover {
+                    text-decoration: underline;
+                }
+            }
+
+            span {
+                margin: 0 1rem;
+            }
+        }
+
+        .prev-next {
+            display: flex;
+            align-items: center;
+            gap: 1.2rem;
+            flex-shrink: 0;
+
+            a {
+                color: white;
+                text-decoration: none;
+
+                &:hover {
+                    color: config.$primary-color;
+                }
+            }
+
+            .prev {
+                opacity: 0.5;
+            }
+
+            i {
+                font-size: 1.1rem;
+            }
+        }
+    }
+
+    .addition-container {
+        display: flex;
+        align-items: flex-start;
+        gap: 4rem;
+
+        .bca-left {
+            flex: 1.3;
+            max-width: 64rem;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+
+            .bca-img {
+                border: 1px solid config.$primary-color;
+                padding: 2.5rem;
+
+                img {
+                    width: 100%;
+                    display: block;
+                    object-fit: contain;
+                }
+            }
+
+            .thumbnail-container {
+                display: flex;
+                gap: 1rem;
+
+                .thumb {
+                    width: 5.4rem;
+                    height: 5.4rem;
+                    object-fit: cover;
+                    border: 1px solid transparent;
+                    cursor: pointer;
+
+                    &.active {
+                        border-color: config.$primary-color;
+                    }
+                }
+            }
+
+            .mobile-dots {
+                display: none;
+            }
+
+             p {
+                font-size: 1.6rem;
+                line-height: 2.7rem;
+                margin-top: 1rem;
+                width: 50rem;
+            }
+        }
+
+        .bca-right {
+            flex: 1;
+            max-width: 46rem;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+
+            h1 {
+                font-family: config.$font-oswald;
+                font-weight: 600;
+                color: config.$primary-color;
+                font-size: 3.4rem;
+                line-height: 1.2;
+            }
+
+            .sku {
+                margin-top: 1.2rem;
+                font-size: 1.4rem;
+            }
+
+            .price {
+                margin-top: 3rem;
+                font-family: config.$font-oswald;
+                font-weight: 600;
+                font-size: 2rem;
+            }
+
+            .qty-label {
+                margin-top: 3rem;
+                font-size: 1.5rem;
+            }
+
+            .quantity-selector {
+                margin-top: 1rem;
+                display: flex;
+                align-items: center;
+                border: 1px solid gray;
+                align-self: flex-start;
+
+                .qty-btn {
+                    background: none;
+                    border: none;
+                    color: #fff;
+                    font-size: 1.8rem;
+                    padding: 0.8rem 1.4rem;
+                    cursor: pointer;
+                }
+
+                .qty-input {
+                    width: 3rem;
+                    text-align: center;
+                    background: transparent;
+                    border: none;
+                    color: white;
+                    font-family: config.$font-avenir;
+                    font-size: 1.6rem;
+
+                    &::-webkit-outer-spin-button,
+                    &::-webkit-inner-spin-button {
+                        -webkit-appearance: none;
+                        margin: 0;
+                    }
+
+                }
+            }
+
+            .bca-buttons {
+                margin-top: 3.5rem;
+                display: flex;
+                flex-direction: column;
+                gap: 1.5rem;
+
+                button {
+                    padding: 1.3rem 0;
+                    border-radius: 3rem;
+                    font-family: config.$font-avenir;
+                    font-size: 1.6rem;
+                    cursor: pointer;
+                }
+
+                .bca-btn1 {
+                    background: transparent;
+                    border: 1px solid config.$primary-color;
+                    color: config.$primary-color;
+                    transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
+
+
+
+                    &:hover{
+                        @include config.button-hover;
+    
+                        
+                        
+                    }
+                
+                }
+
+                .bca-btn2 {
+                    background-color: config.$primary-color;
+                    border: none;
+                    color:black;
+                    transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
+
+                &:hover{
+                    background: transparent;
+                    color: config.$primary-color;
+                    border: 1px solid config.$primary-color;
+
+                }
+
+                    &:active {
+                       transform: scale(0.95); 
+                       background-color: rgba(config.$primary-color, 0.2);
+                       transition: none;
+
+                     }
+                }
+            }
+
+            .info-block {
+                padding: 2.2rem 0;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+
+                &:first-of-type {
+                    margin-top: 3rem;
+                }
+
+                .info-row {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    font-size: 1.5rem;
+                    letter-spacing: 0.08em;
+
+                    i {
+                        font-size: 1.1rem;
+                    }
+                }
+
+                p {
+                    margin-top: 1.6rem;
+                    font-size: 1.5rem;
+                    line-height: 2.4rem;
+                }
+            }
+
+            .product-socials {
+                display: flex;
+                gap: 2rem;
+                margin-top: 2.5rem;
+
+                a {
+                    color: #fff;
+                    font-size: 1.8rem;
+
+                    &:hover {
+                        color: config.$primary-color;
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+@media screen and (max-width: 998px) {
+    .bca-addition {
+        .addition-container {
+            flex-direction: column;
+            gap: 3rem;
+
+            .bca-left,
+            .bca-right {
+                width: 100%;
+                max-width: none;
+            }
+
+            .bca-right h1 {
+                font-size: 3rem;
+            }
+
+            .bca-left{
+                p {
+        width: 100%;     
+        max-width: 60rem;  
+        
+
+
+    }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .bca-addition {
+        .addition-top {
+            margin-bottom: 2rem;
+
+            .prev-next {
+                display: none;
+            }
+        }
+
+        // ელემენტები ერთ სვეტად ლაგდება ორიგინალის თანმიმდევრობით
+        .addition-container {
+            gap: 0;
+            align-items: stretch;
+
+            .bca-left,
+            .bca-right {
+                display: contents;
+            }
+
+            .bca-left .bca-img {
+                order: 1;
+                border: none;
+                padding: 0;
+            }
+
+            .bca-left .thumbnail-container {
+                display: none;
+            }
+
+            .bca-left .mobile-dots {
+                order: 2;
+                display: flex;
+                justify-content: center;
+                gap: 1.2rem;
+                margin-top: 2rem;
+
+                .dot {
+                    width: 0.9rem;
+                    height: 0.9rem;
+                    border-radius: 50%;
+                    background-color: rgba(255, 255, 255, 0.35);
+
+                    &.active {
+                        background-color: #fff;
+                    }
+                }
+            }
+
+            .sku {
+                order: 3;
+                margin-top: 3rem;
+            }
+
+            .bca-right h1 {
+                order: 4;
+                margin-top: 1.2rem;
+                font-size: 2.8rem;
+            }
+
+            .price {
+                order: 5;
+                margin-top: 1.5rem;
+            }
+
+            .qty-label {
+                order: 6;
+                margin-top: 2.5rem;
+            }
+
+            .quantity-selector {
+                order: 7;
+            }
+
+            .bca-buttons {
+                order: 8;
+                margin-top: 2.5rem;
+            }
+
+            .bca-left > p {
+                order: 9;
+                margin-top: 2.5rem;
+            }
+
+            .info-block {
+                order: 10;
+            }
+
+            .product-socials {
+                order: 11;
+            }
+        }
+    }
+}
+
+
+// best sellers slider
+
+.best-sellers {
+    max-width: 160rem;
+    margin: 4rem auto;
+    padding: 0 2rem;
+
+
+    h2 {
+        color: config.$primary-color;
+        font-family: config.$font-oswald;
+        font-weight: 600;
+        font-size: 3.2rem;
+        margin-bottom: 3rem;
+    }
+
+    .bestseller-slider {
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+    }
+
+    .slider-arrow {
+        background: none;
+        border: none;
+        color: config.$primary-color;
+        font-size: 2.2rem;
+        padding: 1rem;
+        cursor: pointer;
+    }
+
+    .bestseller-track {
+        flex: 1;
+        min-width: 0;
+        display: flex;
+        gap: 2.5rem;
+        overflow-x: auto;
+        scroll-behavior: smooth;
+        scrollbar-width: none;
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+    }
+
+    .bs-card {
+        flex: 0 0 auto;
+        width: 30rem;
+        display: flex;
+        flex-direction: column;
+        border: 1px solid config.$primary-color;
+        padding-bottom: 2.5rem;
+        text-decoration: none;
+
+        .bs-badge {
+            align-self: flex-start;
+            color: black;
+            font-family: config.$font-avenir;
+            font-size: 1.5rem;
+            background-color: config.$primary-color;
+            padding: 0.4rem 1.2rem;
+
+            &.bs-badge-hide {
+                opacity: 0;
+            }
+        }
+
+        img {
+            width: 100%;
+            aspect-ratio: 1;
+            object-fit: contain;
+            padding: 0 1.5rem;
+            box-sizing: border-box;
+        }
+
+        h3 {
+            color: config.$primary-color;
+            font-family: config.$font-oswald;
+            font-weight: 600;
+            font-size: 1.9rem;
+            text-align: center;
+            margin: 2rem 1.5rem 1.2rem;
+        }
+
+        .bs-price {
+            color: #fff;
+            font-family: config.$font-avenir;
+            font-size: 1.6rem;
+            text-align: center;
+        }
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    .best-sellers {
+        margin: 5rem auto;
+
+        h2 {
+            font-size: 2.4rem;
+            margin-bottom: 2rem;
+        }
+
+        .slider-arrow {
+            font-size: 1.8rem;
+            padding: 0.5rem;
+        }
+
+        .bs-card {
+            width: 24rem;
+        }
+    }
+}

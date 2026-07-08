@@ -123,3 +123,54 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   });
 });
+
+// mobile filter & sort panel (shop page)
+document.addEventListener('DOMContentLoaded', function () {
+  const openButton = document.getElementById('filter-sort-toggle');
+  const panel = document.getElementById('filter-sort-panel');
+
+  if (!openButton || !panel) return;
+
+  const closeButton = document.getElementById('filter-sort-close');
+  const applyButton = document.getElementById('filter-sort-apply');
+  const clearButton = document.getElementById('filter-sort-clear');
+
+  function closePanel() {
+    panel.classList.remove('open');
+  }
+
+  openButton.addEventListener('click', function () {
+    panel.classList.add('open');
+  });
+
+  closeButton.addEventListener('click', closePanel);
+  applyButton.addEventListener('click', closePanel);
+
+  clearButton.addEventListener('click', function () {
+    panel.querySelectorAll('input[type="radio"]').forEach(function (radio, index) {
+      radio.checked = index === 0;
+    });
+  });
+});
+
+// best sellers slider (product page)
+document.addEventListener('DOMContentLoaded', function () {
+  const track = document.getElementById('bestseller-track');
+  const prevButton = document.getElementById('bestseller-prev');
+  const nextButton = document.getElementById('bestseller-next');
+
+  if (!track || !prevButton || !nextButton) return;
+
+  function scrollStep() {
+    const card = track.querySelector('.bs-card');
+    return card ? card.getBoundingClientRect().width + 25 : 325;
+  }
+
+  prevButton.addEventListener('click', function () {
+    track.scrollBy({ left: -scrollStep(), behavior: 'smooth' });
+  });
+
+  nextButton.addEventListener('click', function () {
+    track.scrollBy({ left: scrollStep(), behavior: 'smooth' });
+  });
+});

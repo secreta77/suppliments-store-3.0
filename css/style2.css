@@ -47,7 +47,8 @@
   grid-area: 1/1;
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  -o-object-fit: contain;
+     object-fit: contain;
   transition: opacity 0.4s ease;
 }
 .products .products-container .cards3 .bca-img .bca-hover {
@@ -66,7 +67,7 @@
   padding: 1.5rem 0;
   font-size: 1.6rem;
   border-radius: 2.2rem;
-  transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
   border: 1px solid rgb(140, 218, 63);
   color: rgb(140, 218, 63);
   border-radius: 3rem;
@@ -80,6 +81,7 @@
 }
 .products .products-container .cards3 button:active {
   transform: scale(0.95);
+  background-color: rgb(191.2227074236, 234.480349345, 148.519650655);
 }
 
 @media screen and (max-width: 998px) {
@@ -216,7 +218,7 @@
 .learn-more .left-side33 button {
   width: 24.4rem;
   height: 6.2rem;
-  transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
   border: 1px solid rgb(140, 218, 63);
   color: rgb(140, 218, 63);
   border-radius: 3rem;
@@ -230,6 +232,7 @@
 }
 .learn-more .left-side33 button:active {
   transform: scale(0.95);
+  background-color: rgb(191.2227074236, 234.480349345, 148.519650655);
 }
 .learn-more .left-side33 button {
   margin-top: 4rem;
@@ -287,7 +290,7 @@
   .learn-more .left-side33 button {
     width: 24.4rem;
     height: 6.2rem;
-    transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
+    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
     border: 1px solid rgb(140, 218, 63);
     color: rgb(140, 218, 63);
     border-radius: 3rem;
@@ -301,6 +304,7 @@
   }
   .learn-more .left-side33 button:active {
     transform: scale(0.95);
+    background-color: rgb(191.2227074236, 234.480349345, 148.519650655);
   }
   .learn-more .left-side33 button {
     margin-top: 4rem;
@@ -524,7 +528,7 @@
 .purpose .purpose-content .right-side6 .top button, .purpose .purpose-content .right-side6 .bottom button {
   padding: 1rem 4rem;
   font-size: 1.6rem;
-  transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
   border: 1px solid rgb(140, 218, 63);
   color: rgb(140, 218, 63);
   border-radius: 3rem;
@@ -538,6 +542,7 @@
 }
 .purpose .purpose-content .right-side6 .top button:active, .purpose .purpose-content .right-side6 .bottom button:active {
   transform: scale(0.95);
+  background-color: rgb(191.2227074236, 234.480349345, 148.519650655);
 }
 .purpose .purpose-content .right-side6 .top button, .purpose .purpose-content .right-side6 .bottom button {
   cursor: pointer;
@@ -696,7 +701,8 @@
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   display: block;
 }
 .blog-card::after {
@@ -740,7 +746,7 @@ a {
   display: block;
   max-width: 30rem;
   margin: 0 auto;
-  transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
   border: 1px solid rgb(140, 218, 63);
   color: rgb(140, 218, 63);
   border-radius: 3rem;
@@ -754,6 +760,7 @@ a {
 }
 .blog-more:active {
   transform: scale(0.95);
+  background-color: rgb(191.2227074236, 234.480349345, 148.519650655);
 }
 .blog-more {
   font-family: "Oswald", sans-serif;
@@ -844,6 +851,9 @@ a {
   margin: 0 0 2.5rem;
   transition: border-color 0.3s ease;
 }
+.email-input::-moz-placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
 .email-input::placeholder {
   color: rgba(255, 255, 255, 0.5);
 }
@@ -865,7 +875,9 @@ a {
   align-items: center;
   gap: 0.75rem;
   cursor: pointer;
-  user-select: none;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
 }
 .checkbox-wrapper .checkbox-input {
   position: absolute;
@@ -915,7 +927,7 @@ a {
 }
 
 .submit-btn {
-  transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
   border: 1px solid rgb(140, 218, 63);
   color: rgb(140, 218, 63);
   border-radius: 3rem;
@@ -929,6 +941,7 @@ a {
 }
 .submit-btn:active {
   transform: scale(0.95);
+  background-color: rgb(191.2227074236, 234.480349345, 148.519650655);
 }
 .submit-btn {
   flex-shrink: 0;
@@ -1333,7 +1346,7 @@ header {
   height: 6rem;
   font-size: 2rem;
   margin-top: 3rem;
-  transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
   border: 1px solid rgb(140, 218, 63);
   color: rgb(140, 218, 63);
   border-radius: 3rem;
@@ -1347,6 +1360,7 @@ header {
 }
 .container2 .left-side2 button:active {
   transform: scale(0.95);
+  background-color: rgb(191.2227074236, 234.480349345, 148.519650655);
 }
 .container2 .right-side2 {
   width: 53rem;
@@ -1367,7 +1381,8 @@ header {
   width: 53rem;
   height: 59.3rem;
   position: absolute;
-  object-fit: contain;
+  -o-object-fit: contain;
+     object-fit: contain;
 }
 .container2 .right-side2 .image .protein {
   animation: firstImageFade 9s infinite ease-in-out;
@@ -1470,7 +1485,8 @@ header {
   .container2 .right-side2 img {
     width: 100% !important;
     height: 100% !important;
-    object-fit: contain;
+    -o-object-fit: contain;
+       object-fit: contain;
   }
 }
 @media screen and (max-width: 998px) {
@@ -1657,7 +1673,8 @@ header {
   .container2 .right-side2 .image img {
     width: 100%;
     height: 100%;
-    object-fit: contain;
+    -o-object-fit: contain;
+       object-fit: contain;
   }
 }
 @media screen and (max-width: 450px) {
@@ -1779,7 +1796,8 @@ body {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 
 .testimonials {
@@ -1953,7 +1971,8 @@ body {
   .innovator-image img {
     height: auto;
     aspect-ratio: 4/3;
-    object-position: top;
+    -o-object-position: top;
+       object-position: top;
   }
   .testimonials {
     padding: 5rem 2rem 6rem;
@@ -2066,6 +2085,4 @@ body {
     width: 0.7rem;
     height: 0.7rem;
   }
-}
-
-/*# sourceMappingURL=style2.css.map */
+}/*# sourceMappingURL=style2.css.map */
