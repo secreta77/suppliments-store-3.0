@@ -909,7 +909,7 @@ header {
             
 
         .headers{
-            font-size: 2.9rem;
+            font-size: 2.3rem;
             line-height: 2.6rem;
             grid-column: 1 / 2;
             grid-row: 1;
@@ -917,13 +917,17 @@ header {
             gap: 1rem;
             text-align: left;
             margin-bottom: 0rem;
+
+            h1{
+                white-space: nowrap;
+            }
         }
 
         p{
                 margin-top: 1.5rem;
                 font-size: 1.7rem;
                 line-height: 2.7rem;
-                width: 14rem;
+                width: 100%;
                 grid-column: 1 / 2;
                 grid-row: 2;
                 margin-top: -4rem;
@@ -1027,21 +1031,25 @@ header {
 
 
 @media screen and (max-width:360px) {
-    
-
-
-
 
 // main section
 
-      .container2{
-
+    .container2{
         grid-template-columns: 10rem 17rem;
 
-                
-}
-    
+        .left-side2{
 
+            .headers{
+                font-size: 1.9rem;
+                line-height: 2.2rem;
+            }
 
+            p{
+                width: 100%;
+                font-size: 1.5rem;
+                line-height: 2.3rem;
+            }
+        }
+    }
 
 }
