@@ -161,16 +161,48 @@ document.addEventListener('DOMContentLoaded', function () {
 
   if (!track || !prevButton || !nextButton) return;
 
+  // უსასრულო ეფექტისთვის ბარათების ასლები ბოლოში ემატება:
+  // ბოლო პროდუქტის შემდეგ ისევ პირველი ჩანს და წრე არ წყდება
+  const originalCards = Array.from(track.children);
+
+  originalCards.forEach(function (card) {
+    const clone = card.cloneNode(true);
+    clone.setAttribute('aria-hidden', 'true');
+    track.appendChild(clone);
+  });
+
   function scrollStep() {
     const card = track.querySelector('.bs-card');
     return card ? card.getBoundingClientRect().width + 25 : 325;
   }
 
-  prevButton.addEventListener('click', function () {
-    track.scrollBy({ left: -scrollStep(), behavior: 'smooth' });
-  });
+  // ერთი სრული კომპლექტის სიგანე (5 ბარათი + შუალედები)
+  function setWidth() {
+    return (
+      track.children[originalCards.length].offsetLeft -
+      track.children[0].offsetLeft
+    );
+  }
 
   nextButton.addEventListener('click', function () {
+    // ასლების ზონაში რომ შევედით, უხილავად ვბრუნდებით საწყის კომპლექტზე
+    if (track.scrollLeft >= setWidth()) {
+      track.scrollTo({
+        left: track.scrollLeft - setWidth(),
+        behavior: 'instant',
+      });
+    }
     track.scrollBy({ left: scrollStep(), behavior: 'smooth' });
+  });
+
+  prevButton.addEventListener('click', function () {
+    // თავშია — უხილავად გადავდივართ ასლების კომპლექტზე და უკან ვსქროლავთ
+    if (track.scrollLeft < scrollStep()) {
+      track.scrollTo({
+        left: track.scrollLeft + setWidth(),
+        behavior: 'instant',
+      });
+    }
+    track.scrollBy({ left: -scrollStep(), behavior: 'smooth' });
   });
 });
