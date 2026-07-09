@@ -329,7 +329,7 @@ html, body {
             }
         }
 
-        // ელემენტები ერთ სვეტად ლაგდება ორიგინალის თანმიმდევრობით
+
         .addition-container {
             gap: 0;
             align-items: stretch;
@@ -360,7 +360,7 @@ html, body {
                     width: 0.9rem;
                     height: 0.9rem;
                     border-radius: 50%;
-                    background-color: rgba(255, 255, 255, 0.35);
+                    background-color: gray;
 
                     &.active {
                         background-color: #fff;
