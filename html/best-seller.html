@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/style3.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="left-side">
+          <span>CX</span> <br />
+          <p>CapacityX</p>
+        </div>
+
+        <div class="right-side">
+          <div class="top-half">
+            <button class="search-btn">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <a href="" class="login link">
+              <i class="fa-solid fa-circle-user"></i>Log In
+            </a>
+
+            <a href="#" class="cart-link">
+              <i class="fas fa-shopping-bag"></i>
+            </a>
+
+            <div class="button">
+              <button class="burger-menu" id="burger-button">
+                <i
+                  class="fa-solid fa-bars-staggered"
+                  style="color: rgb(140, 218, 63)"
+                ></i>
+              </button>
+              <!-- <button class="close-nav" id="close-button">&#10005;</button> -->
+            </div>
+          </div>
+
+          <nav class="main-nav">
+            <ul>
+              <li><a href="../index.html">Home</a></li>
+              <li><a href="./about.html">About</a></li>
+              <li><a href="./shop.html" class="active">Shop</a></li>
+              <li><a href="./blog.html">Blog</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- socials -->
+    <div class="fixed-socials">
+      <a href="https://www.facebook.com/wix" target="_blank"
+        ><i class="fa-brands fa-facebook-f"></i
+      ></a>
+      <a href="https://x.com/wix" target="_blank"
+        ><i class="fa-brands fa-x-twitter"></i
+      ></a>
+      <a href="https://www.instagram.com/wix/" target="_blank"
+        ><i class="fa-brands fa-instagram"></i
+      ></a>
+      <a href="https://www.youtube.com/user/Wix" target="_blank"
+        ><i class="fa-brands fa-youtube"></i
+      ></a>
+    </div>
+
+    <div class="fixed-chat">
+      <button><i class="fa-solid fa-comment-dots"></i></button>
+    </div>
+
+
+    <div class="shop-layout">
+    <aside class="shop-sidebar">
+      <div class="sidebar-section">
+        <p><a href="../index.html">home</a> <span>></span> Best Sellers</p>
+        <h3>Browse by</h3>
+        <ul class="category-list">
+          <li><a href="./shop.html" >All Products</a></li>
+          <li><a href="./best-seller.html" class="active" >Best Sellers</a></li>
+          <li><a href="./capsules.html">Capsules</a></li>
+          <li><a href="./pre-workouts.html">Pre Workout</a></li>
+          <li><a href="./protein.html">Protein Powder</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-section">
+        <h3>Filter by</h3>
+
+        <div class="filter-group">
+          <button class="filter-toggle" type="button">
+            <span>Price</span>
+            <i class="fa-solid fa-minus"></i>
+          </button>
+
+          <div class="filter-content">
+            <div class="price-range">
+              <div class="range-track"></div>
+              <input
+                type="range"
+                min="15"
+                max="50"
+                value="15"
+                class="range-input range-min"
+                aria-label="მინიმალური ფასი"
+              />
+              <input
+                type="range"
+                min="15"
+                max="50"
+                value="50"
+                class="range-input range-max"
+                aria-label="მაქსიმალური ფასი"
+              />
+            </div>
+
+            <div class="price-values">
+              <span>$15</span>
+              <span>$50</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <button class="filter-toggle collapsed" type="button">
+            <span>Servings</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- cards -->
+
+    <section class="shop-products">
+      <div class="header">
+        <h1>Best Sellers</h1>
+      </div>
+
+      <div class="products-toolbar">
+        <span class="products-count">3 products</span>
+
+        <button class="filter-sort-toggle" id="filter-sort-toggle" type="button">
+          Filter &amp; Sort
+        </button>
+
+        <div class="sort-dropdown">
+          <button
+            class="sort-toggle"
+            id="sort-toggle"
+            type="button"
+            aria-haspopup="listbox"
+            aria-expanded="false"
+          >
+            <span>Sort by: <strong id="sort-label">Recommended</strong></span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+
+          <ul class="sort-menu" id="sort-menu" role="listbox">
+            <li role="option" aria-selected="true">
+              <a href="?sort=recommended" class="active">Recommended</a>
+            </li>
+            <li role="option">
+              <a href="?sort=newest">Newest</a>
+            </li>
+            <li role="option">
+              <a href="?sort=price-asc">Price (low to high)</a>
+            </li>
+            <li role="option">
+              <a href="?sort=price-desc">Price (high to low)</a>
+            </li>
+            <li role="option">
+              <a href="?sort=name-asc">Name A-Z</a>
+            </li>
+            <li role="option">
+              <a href="?sort=name-desc">Name Z-A</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- mobile filter & sort panel -->
+      <div class="filter-sort-panel" id="filter-sort-panel">
+        <div class="panel-header">
+          <div class="panel-heading">
+            <h2>Filter &amp; Sort</h2>
+            <span>(15 products)</span>
+          </div>
+          <button class="panel-close" id="filter-sort-close" type="button">
+            &#10005;
+          </button>
+        </div>
+
+        <div class="panel-body">
+          <div class="panel-section">
+            <div class="panel-row">
+              <span>Sort by:</span>
+              <i class="fa-solid fa-minus"></i>
+            </div>
+            <ul class="panel-sort-list">
+              <li>
+                <label>
+                  <input type="radio" name="mobile-sort" checked />
+                  <span>Recommended</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="radio" name="mobile-sort" />
+                  <span>Newest</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="radio" name="mobile-sort" />
+                  <span>Price (low to high)</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="radio" name="mobile-sort" />
+                  <span>Price (high to low)</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="radio" name="mobile-sort" />
+                  <span>Name A-Z</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="radio" name="mobile-sort" />
+                  <span>Name Z-A</span>
+                </label>
+              </li>
+            </ul>
+          </div>
+
+          <div class="panel-section">
+            <div class="panel-row">
+              <span>Price ($15 - $50)</span>
+              <i class="fa-solid fa-plus"></i>
+            </div>
+          </div>
+
+          <div class="panel-section">
+            <div class="panel-row">
+              <span>Servings</span>
+              <i class="fa-solid fa-plus"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel-footer">
+          <button class="panel-clear" id="filter-sort-clear" type="button">
+            Clear Filters
+          </button>
+          <button class="panel-apply" id="filter-sort-apply" type="button">
+            Apply
+          </button>
+        </div>
+      </div>
+
+      <div class="products-container">
+        <div class="cards3 bca">
+          <div class="seller">
+            <span>Best Seller</span>
+          </div>
+          <div class="bca-img">
+            <a href="./bca-bestseller.html">
+              <img
+                src="https://static.wixstatic.com/media/913019_e041a68b0e62406184655aea26d07e1b~mv2_d_3227_3116_s_4_2.jpg/v1/fit/w_3227,h_3116,q_90/file.jpg/v1/fill/w_996,h_962,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/913019_e041a68b0e62406184655aea26d07e1b~mv2_d_3227_3116_s_4_2_jpg_v1_fit_w_3227%2Ch_3116%2Cq_90_file.jpg"
+                alt="BCAA Capsules Package Deal"
+                class="main-img"
+              />
+              <img
+                src="https://static.wixstatic.com/media/84770f_bcc141c7a5504b29ac42ca258984d7df~mv2.jpg/v1/fit/w_3227,h_3116,q_90/file.jpg/v1/fill/w_996,h_962,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/84770f_bcc141c7a5504b29ac42ca258984d7df_jpg_v1_fit_w_3227%2Ch_3116%2Cq_90_file.jpg"
+                alt="BCAA Capsules Package Deal hover"
+                class="bca-hover"
+              />
+            </a>
+          </div>
+          <div class="main-price">
+            <h3>BCAA Capsules Package Deal</h3>
+            <span class="price">$45.00</span>
+            <button>ADD TO CART</button>
+          </div>
+        </div>
+
+
+
+
+
+
+
+
+
+        <div class="cards3 bca">
+          <div class="seller">
+            <span>Best Seller</span>
+          </div>
+          <div class="bca-img">
+            <a href="./bca-bestseller.html">
+              <img
+                src="https://static.wixstatic.com/media/913019_6d1d377f525b4b568168926a657dd13b~mv2_d_3227_3116_s_4_2.jpg/v1/fit/w_3227,h_3116,q_90/file.jpg/v1/fill/w_996,h_962,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/913019_6d1d377f525b4b568168926a657dd13b~mv2_d_3227_3116_s_4_2_jpg_v1_fit_w_3227%2Ch_3116%2Cq_90_file.jpg"
+                alt="Protein Powder Cookies & Cream"
+                class="main-img"
+              />
+              <img
+                src="https://static.wixstatic.com/media/84770f_b5c983695ab84611976edbe9a851a18e~mv2.jpg/v1/fit/w_3227,h_3116,q_90/file.jpg/v1/fill/w_996,h_962,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/84770f_b5c983695ab84611976edbe9a851a18e_jpg_v1_fit_w_3227%2Ch_3116%2Cq_90_file.jpg"
+                alt="Protein Powder Cookies & Cream hover"
+                class="bca-hover"
+              />
+            </a>
+          </div>
+          <div class="main-price">
+            <h3>Protein Powder Cookies &amp; Cream</h3>
+            <span class="price">$50.00</span>
+            <button>ADD TO CART</button>
+          </div>
+        </div>
+
+
+
+
+        <div class="cards3 bca">
+          <div class="seller">
+            <span>Best Seller</span>
+          </div>
+          <div class="bca-img">
+            <a href="./bca-bestseller.html">
+              <img
+                src="https://static.wixstatic.com/media/913019_6771fc17856545648d6025c0f41569bb~mv2_d_3227_3116_s_4_2.jpg/v1/fit/w_3227,h_3116,q_90/file.jpg/v1/fill/w_996,h_962,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/913019_6771fc17856545648d6025c0f41569bb~mv2_d_3227_3116_s_4_2_jpg_v1_fit_w_3227%2Ch_3116%2Cq_90_file.jpg"
+                alt="Pre Workout Fruit Punch"
+                class="main-img"
+              />
+              <img
+                src="https://static.wixstatic.com/media/84770f_8565953692f9425aa13b115f7933976b~mv2.jpg/v1/fit/w_3227,h_3116,q_90/file.jpg/v1/fill/w_996,h_962,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/84770f_8565953692f9425aa13b115f7933976b_jpg_v1_fit_w_3227%2Ch_3116%2Cq_90_file.jpg"
+                alt="Pre Workout Fruit Punch hover"
+                class="bca-hover"
+              />
+            </a>
+          </div>
+          <div class="main-price">
+            <h3>Pre Workout Fruit Punch</h3>
+            <span class="price">$25.00</span>
+            <button>ADD TO CART</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <span>CX</span>
+          <p>CapacityX</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Menu</h3>
+          <ul>
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="./shop.html">Shop</a></li>
+            <li><a href="./blog.html">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Policies</h3>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Store Policy</a></li>
+            <li><a href="#">Shipping &amp; Returns</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <p>123-456-7890</p>
+          <p>500 Terry Francine Street</p>
+          <p>San Francisco, CA 94158</p>
+
+          <div class="footer-socials">
+            <a href="https://www.facebook.com/wix" target="_blank"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="https://x.com/wix" target="_blank"
+              ><i class="fa-brands fa-x-twitter"></i
+            ></a>
+            <a href="https://www.instagram.com/wix/" target="_blank"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="https://www.youtube.com/user/Wix" target="_blank"
+              ><i class="fa-brands fa-youtube"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          © 2035 BY CAPACITYX. Powered and secured by
+          <a href="https://www.wix.com" target="_blank">Wix</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="../index.js"></script>
+  </body>
+</html>

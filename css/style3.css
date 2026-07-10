@@ -1989,7 +1989,8 @@ body::before {
 .shop-products .products-container .cards3 button {
   margin: 2rem auto 0;
   width: 100%;
-  max-width: 35rem;
+  max-width: 37rem;
+  display: block;
   padding: 1.5rem 0;
   border-radius: 2.2rem;
   font-size: 1.6rem;
@@ -2011,6 +2012,8 @@ body::before {
 }
 
 .main-price {
+  width: 100%;
+  box-sizing: border-box;
   padding: 1.5rem 1rem;
   min-height: 5rem;
 }
