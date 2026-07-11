@@ -85,15 +85,36 @@
 
     <main>
       <section class="login-section">
-        <div class="input-box">
-            <input type="text" required>
+        <form action="">
+            <h1>Login</h1>
+          <div class="input-box">
+            <input type="text" required />
             <label for="">Username</label>
-        </div>
+            <i class="fa-solid fa-user"></i>
+          </div>
+
+          <div class="input-box">
+            <input type="text" required />
+            <label for="">Password</label>
+            <i class="fa-solid fa-lock"></i>
+          </div>
+
+          <div class="remember">
+            <label for=""><input type="checkbox" class="checkbox-box"/>Remember me</label>
+            <a href="#">Forgot password?</a>
+          </div>
+
+          <button>Login</button>
+
+          <div class="register-link">
+            <p>Don't have account? <a href="#">Register</a></p>
+          </div>
+        </form>
       </section>
     </main>
 
     <!-- footer -->
-    <!-- <footer class="footer">
+    <footer class="footer">
       <div class="footer-container">
         <div class="footer-brand">
           <span>CX</span>
@@ -106,8 +127,8 @@
             <li><a href="/index.html">Home</a></li>
             <li><a href="/about.html">About</a></li>
             <li><a href="./shop.html">Shop</a></li>
-            <li><a href="#">Blog</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="./blog.html">Blog</a></li>
+            <li><a href="./contact.html">Contact</a></li>
           </ul>
         </div>
 
@@ -149,6 +170,6 @@
           <a href="https://www.wix.com" target="_blank">Wix</a>
         </p>
       </div>
-    </footer> -->
+    </footer>
   </body>
 </html>

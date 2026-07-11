@@ -1735,46 +1735,132 @@ ul li a.active {
 body::before {
   content: "";
   background-image: none;
-  display: flex;
 }
 
-.login-section {
+main {
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 50vh;
+  min-height: calc(100vh - 9rem);
+  margin-top: -4rem;
+}
+
+.login-section {
+  width: 56rem;
+  color: rgb(140, 218, 63);
+  border-radius: 1.5rem;
+  padding: 4rem 4rem;
+  background: transparent;
+  border: 2px solid rgb(140, 218, 63);
+  backdrop-filter: blur(1.5rem);
+  box-shadow: 0 0 4rem rgb(140, 218, 63);
+}
+.login-section form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+.login-section h1 {
+  font-size: 4.8rem;
+  font-family: "Urbanist", sans-serif;
+  text-align: center;
 }
 .login-section .input-box {
   position: relative;
-  width: 25rem;
+  width: 100%;
   margin-top: 4rem;
 }
 .login-section .input-box input {
   width: 100%;
-  padding: 1.2rem;
+  padding: 1.6rem;
+  padding-right: 4rem;
   background-color: transparent;
   border: 2px solid rgb(140, 218, 63);
   outline: none;
   color: white;
-  font-size: 1.6rem;
-  border-radius: 0.8rem;
+  font-size: 2rem;
+  border-radius: 1rem;
 }
 .login-section .input-box label {
   position: absolute;
-  left: 1.2rem;
+  left: 1.6rem;
   top: 50%;
   transform: translateY(-50%);
   color: gray;
-  font-size: 1.6rem;
+  font-size: 2rem;
   pointer-events: none;
   transition: 0.2s ease;
   background-color: #0e1829;
-  padding: 0 0.5rem;
+  padding: 0 0.6rem;
 }
 .login-section .input-box input:focus ~ label,
 .login-section .input-box input:valid ~ label {
   top: 0;
   transform: translateY(-50%);
-  font-size: 1.2rem;
+  font-size: 1.4rem;
   color: rgb(140, 218, 63);
+}
+.login-section .input-box i {
+  position: absolute;
+  top: 50%;
+  right: 2rem;
+  transform: translateY(-50%);
+  font-size: 2.4rem;
+}
+.login-section .remember {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-size: 1.6rem;
+  margin-top: 3rem;
+}
+.login-section .remember label {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+.login-section .remember a {
+  color: #fff;
+  text-decoration: none;
+}
+.login-section .remember a:hover {
+  text-decoration: underline;
+}
+.login-section button {
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+  border: 1px solid rgb(140, 218, 63);
+  color: rgb(140, 218, 63);
+  border-radius: 3rem;
+  background: transparent;
+  cursor: pointer;
+  border: 2px solid rgb(140, 218, 63);
+}
+.login-section button:hover {
+  background-color: rgb(140, 218, 63);
+  color: black;
+}
+.login-section button:active {
+  transform: scale(0.95);
+  background-color: rgb(191.2227074236, 234.480349345, 148.519650655);
+}
+.login-section button {
+  margin-top: 4rem;
+  width: 100%;
+  height: 5.6rem;
+  font-size: 2rem;
+  cursor: pointer;
+}
+.login-section .register-link {
+  font-size: 1.6rem;
+  margin-top: 3rem;
+  text-align: center;
+}
+.login-section .register-link a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.login-section .register-link a:hover {
+  text-decoration: underline;
 }/*# sourceMappingURL=login.css.map */
