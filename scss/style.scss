@@ -270,10 +270,38 @@ header {
 
 
 
+
 .main-nav {
     display: flex;
     justify-content: flex-end;
     margin-top: 2rem;
+    animation: anime 0.5s ease forwards;
+
+    li{
+        position: relative;        
+        text-decoration: none;
+        transition: color 0.3s ease;
+
+    &::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -0.5rem;          
+            width: 0;                
+            height: 2px;
+            background-color: config.$primary-color;
+            transition: width 0.3s ease;  
+        }
+
+        &:hover {
+            color: config.$primary-color; 
+
+            &::after {
+                width: 100%;             
+            }
+        }
+    }
+    }
 
     ul {
         display: flex;
@@ -305,7 +333,7 @@ header {
             }
         }
     }
-}
+
     
 
 

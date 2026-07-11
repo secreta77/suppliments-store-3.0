@@ -1,6 +1,16 @@
 @import url("https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Urbanist:wght@200..900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@200..900&display=swap");
+@keyframes anime {
+  from {
+    opacity: 0;
+    transform: translate(-50% -40px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
 .footer {
   position: relative;
   background-color: #0b172b;
