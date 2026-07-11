@@ -139,7 +139,7 @@ body{
     background-color: #0b172b;
     border-top: 1px solid config.$primary-color;
     text-align: center;
-    padding: 6rem 2.5rem 7rem;
+    padding: 4rem 2.5rem 4rem;
     margin-top: 4rem;
 
     h2 {
@@ -274,7 +274,7 @@ body{
 
 @media screen and (max-width: 998px) {
     .about-intro {
-        padding: 9rem 2rem 5rem;
+        padding: 4rem 2rem 5rem;
     }
 
     .about-intro-container {
@@ -333,7 +333,7 @@ body{
     }
 
     .testimonials {
-        padding: 5rem 2rem 6rem;
+        padding: 5rem 2rem 4rem;
 
         h2 {
             font-size: 2rem;
@@ -357,7 +357,7 @@ body{
 
 @media screen and (max-width: 768px) {
     .about-intro {
-        padding: 8rem 1.5rem 4rem;
+        padding: 4rem 1.5rem 4rem;
     }
 
     .about-intro-container {
@@ -406,7 +406,7 @@ body{
 
 @media screen and (max-width: 450px) {
     .about-intro {
-        padding: 7rem 1.25rem 4rem;
+        padding: 4rem 1.25rem 4rem;
     }
 
     .about-intro-box {

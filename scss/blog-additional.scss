@@ -41,7 +41,7 @@
     flex-direction: column;
     gap: 2.4rem;
     border: 1px solid config.$primary-color;
-    padding: 4rem clamp(1.6rem, 8vw, 10rem) 3rem;
+    padding: 4rem clamp(1.6rem, 8vw, 4rem) 3rem;
 
     .post-meta {
         display: flex;
@@ -229,8 +229,8 @@
 
 .comments-box {
     border: 1px solid config.$primary-color;
-    padding: 4rem clamp(1.6rem, 8vw, 10rem);
-    margin-bottom: 6rem;
+    padding: 4rem clamp(1.6rem, 8vw, 4rem);
+    margin-bottom: 4rem;
 
     h2 {
         font-family: config.$font-oswald;

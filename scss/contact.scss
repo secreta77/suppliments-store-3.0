@@ -12,4 +12,163 @@ body::before {
 }
 
 
+main {
+    .contact-section {
+        display: grid;
+        grid-template-columns: minmax(24rem, 38rem) minmax(26rem, 56rem);
+        justify-content: center;
+        gap: 4rem;
+        padding: 4rem 2rem 4rem;
+        font-family: config.$font-avenir;
 
+        .contact-left {
+            h1 {
+                font-family: config.$font-oswald;
+                font-weight: 600;
+                color: config.$primary-color;
+                font-size: clamp(3.1rem, 4vw, 6.7rem);
+                line-height: 1.1em;
+                border: 2px solid config.$primary-color;
+                padding: 3rem 3rem 4rem;
+            }
+        }
+
+        .contact-right {
+            display: flex;
+            flex-direction: column;
+            gap: 3.5rem;
+
+            .contact-intro {
+                color: #fff;
+                font-size: 1.6rem;
+                line-height: 1.7;
+            }
+
+            .form-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+                gap: 4rem 3rem;
+            }
+
+            .form-section {
+                display: flex;
+                flex-direction: column;
+                gap: 2.4rem;
+
+                label {
+                    color: config.$primary-color;
+                    font-size: 1.6rem;
+                }
+
+                input,
+                textarea {
+                    width: 100%;
+                    background: transparent;
+                    border: none;
+                    border-bottom: 1px solid config.$primary-color;
+                    color: #fff;
+                    font-family: config.$font-avenir;
+                    font-size: 1.6rem;
+                    padding: 0.6rem 0;
+
+                    &:focus {
+                        outline: none;
+                        border-bottom-width: 2px;
+                    }
+                }
+            }
+
+            .phone-input {
+                display: flex;
+                align-items: center;
+                gap: 1rem;
+                border-bottom: 1px solid config.$primary-color;
+
+                i {
+                    color: config.$primary-color;
+                    font-size: 1.4rem;
+                }
+
+                input {
+                    flex: 1;
+                    border-bottom: none;
+                }
+            }
+
+            .form-message {
+                grid-column: 1 / -1;
+
+                textarea {
+                    min-height: 12rem;
+                    resize: none;
+
+                    &::placeholder {
+                        color: config.$primary-color;
+                        font-size: 1.8rem;
+                    }
+                }
+            }
+
+            .submit-btn {
+                margin-top: 4rem;
+                width: 100%;
+                max-width: 21rem;
+                padding: 1.4rem 0;
+                font-family: config.$font-avenir;
+                font-size: 1.6rem;
+                @include config.button-hover;
+            }
+
+            .wholesale {
+                display: flex;
+                flex-direction: column;
+                gap: 1.5rem;
+
+                h2 {
+                    font-family: config.$font-oswald;
+                    font-weight: 600;
+                    color: config.$primary-color;
+                    font-size: 3rem;
+                }
+
+                p {
+                    color: #fff;
+                    font-size: 1.6rem;
+                    line-height: 1.7;
+                }
+            }
+        }
+    }
+}
+
+// responsive
+
+@media screen and (max-width: 850px) {
+    main {
+        .contact-section {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 3rem;
+            padding: 4rem 2rem 4rem;
+
+            .contact-left h1 {
+                padding: 3rem 3rem 4rem;
+            }
+
+            .contact-right .submit-btn {
+                max-width: none;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 400px) {
+    main {
+        .contact-section {
+            padding: 3rem 1.4rem 5rem;
+
+            .contact-left h1 {
+                padding: 2rem 2rem 4rem;
+            }
+        }
+    }
+}

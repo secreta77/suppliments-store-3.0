@@ -428,7 +428,7 @@
   }
   .learn-more .left-side33 button {
     align-self: flex-start;
-    padding: 1rem 6rem;
+    padding: 1rem 4rem;
     font-size: 1.5rem;
     text-align: center;
     width: 24.4rem;
@@ -465,7 +465,7 @@
   }
 }
 .purpose {
-  margin: 6rem auto;
+  margin: 4rem auto;
   display: flex;
   flex-direction: column;
   width: 100%;
@@ -667,7 +667,7 @@
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  padding: 6rem 2.5rem;
+  padding: 4rem 2.5rem;
   text-align: center;
 }
 .blog h1 {
@@ -806,7 +806,7 @@ a {
   position: relative;
   overflow: hidden;
   background-repeat: no-repeat;
-  padding: 9rem 2.5rem 8rem;
+  padding: 4rem 2.5rem 4rem;
 }
 
 .newsletter-heading {
@@ -958,7 +958,7 @@ a {
 
 @media screen and (max-width: 998px) {
   .newsletter {
-    padding: 6rem 2rem;
+    padding: 4rem 2rem;
   }
   .newsletter-heading {
     margin-bottom: 5rem;
@@ -1123,6 +1123,7 @@ a {
 }
 html, body {
   max-width: 100%;
+  scroll-behavior: smooth;
 }
 
 html {
@@ -1701,4 +1702,152 @@ header {
 body::before {
   content: "";
   background-image: none;
+}
+
+main .contact-section {
+  display: grid;
+  grid-template-columns: minmax(24rem, 38rem) minmax(26rem, 56rem);
+  justify-content: center;
+  gap: 4rem;
+  padding: 4rem 2rem 4rem;
+  font-family: "Urbanist", sans-serif;
+}
+main .contact-section .contact-left h1 {
+  font-family: "Oswald", sans-serif;
+  font-weight: 600;
+  color: rgb(140, 218, 63);
+  font-size: clamp(3.1rem, 4vw, 6.7rem);
+  line-height: 1.1em;
+  border: 2px solid rgb(140, 218, 63);
+  padding: 3rem 3rem 4rem;
+}
+main .contact-section .contact-right {
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+}
+main .contact-section .contact-right .contact-intro {
+  color: #fff;
+  font-size: 1.6rem;
+  line-height: 1.7;
+}
+main .contact-section .contact-right .form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+  gap: 4rem 3rem;
+}
+main .contact-section .contact-right .form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+}
+main .contact-section .contact-right .form-section label {
+  color: rgb(140, 218, 63);
+  font-size: 1.6rem;
+}
+main .contact-section .contact-right .form-section input,
+main .contact-section .contact-right .form-section textarea {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgb(140, 218, 63);
+  color: #fff;
+  font-family: "Urbanist", sans-serif;
+  font-size: 1.6rem;
+  padding: 0.6rem 0;
+}
+main .contact-section .contact-right .form-section input:focus,
+main .contact-section .contact-right .form-section textarea:focus {
+  outline: none;
+  border-bottom-width: 2px;
+}
+main .contact-section .contact-right .phone-input {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1px solid rgb(140, 218, 63);
+}
+main .contact-section .contact-right .phone-input i {
+  color: rgb(140, 218, 63);
+  font-size: 1.4rem;
+}
+main .contact-section .contact-right .phone-input input {
+  flex: 1;
+  border-bottom: none;
+}
+main .contact-section .contact-right .form-message {
+  grid-column: 1/-1;
+}
+main .contact-section .contact-right .form-message textarea {
+  min-height: 12rem;
+  resize: none;
+}
+main .contact-section .contact-right .form-message textarea::-moz-placeholder {
+  color: rgb(140, 218, 63);
+  font-size: 1.8rem;
+}
+main .contact-section .contact-right .form-message textarea::placeholder {
+  color: rgb(140, 218, 63);
+  font-size: 1.8rem;
+}
+main .contact-section .contact-right .submit-btn {
+  margin-top: 4rem;
+  width: 100%;
+  max-width: 21rem;
+  padding: 1.4rem 0;
+  font-family: "Urbanist", sans-serif;
+  font-size: 1.6rem;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+  border: 1px solid rgb(140, 218, 63);
+  color: rgb(140, 218, 63);
+  border-radius: 3rem;
+  background: transparent;
+  cursor: pointer;
+  border: 2px solid rgb(140, 218, 63);
+}
+main .contact-section .contact-right .submit-btn:hover {
+  background-color: rgb(140, 218, 63);
+  color: black;
+}
+main .contact-section .contact-right .submit-btn:active {
+  transform: scale(0.95);
+  background-color: rgb(191.2227074236, 234.480349345, 148.519650655);
+}
+main .contact-section .contact-right .wholesale {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+main .contact-section .contact-right .wholesale h2 {
+  font-family: "Oswald", sans-serif;
+  font-weight: 600;
+  color: rgb(140, 218, 63);
+  font-size: 3rem;
+}
+main .contact-section .contact-right .wholesale p {
+  color: #fff;
+  font-size: 1.6rem;
+  line-height: 1.7;
+}
+
+@media screen and (max-width: 850px) {
+  main .contact-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3rem;
+    padding: 4rem 2rem 4rem;
+  }
+  main .contact-section .contact-left h1 {
+    padding: 3rem 3rem 4rem;
+  }
+  main .contact-section .contact-right .submit-btn {
+    max-width: none;
+  }
+}
+@media screen and (max-width: 400px) {
+  main .contact-section {
+    padding: 3rem 1.4rem 5rem;
+  }
+  main .contact-section .contact-left h1 {
+    padding: 2rem 2rem 4rem;
+  }
 }/*# sourceMappingURL=contact.css.map */
