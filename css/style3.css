@@ -2211,6 +2211,44 @@ body::before {
     accent-color: rgb(140, 218, 63);
     cursor: pointer;
   }
+  .filter-sort-panel .panel-browse .panel-breadcrumb {
+    font-size: 1.4rem;
+    margin-bottom: 2rem;
+  }
+  .filter-sort-panel .panel-browse .panel-breadcrumb a {
+    color: #fff;
+    text-decoration: none;
+  }
+  .filter-sort-panel .panel-browse .panel-breadcrumb span {
+    margin: 0 0.6rem;
+  }
+  .filter-sort-panel .panel-browse h3 {
+    font-size: 1.9rem;
+    margin-bottom: 2rem;
+  }
+  .filter-sort-panel .panel-browse .panel-category-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+  }
+  .filter-sort-panel .panel-browse .panel-category-list a {
+    color: #fff;
+    font-size: 1.6rem;
+    text-decoration: none;
+  }
+  .filter-sort-panel .panel-browse .panel-category-list a.active {
+    text-decoration: underline;
+    text-underline-offset: 0.8rem;
+  }
+  .filter-sort-panel .panel-socials {
+    display: flex;
+    align-items: center;
+    gap: 2.6rem;
+  }
+  .filter-sort-panel .panel-socials a {
+    color: #fff;
+    font-size: 1.8rem;
+  }
   .filter-sort-panel .panel-footer {
     display: flex;
     gap: 2rem;

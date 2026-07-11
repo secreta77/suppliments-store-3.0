@@ -1,0 +1,250 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Urbanist:wght@200..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@200..900&display=swap");
+.blog-post {
+  max-width: 104rem;
+  margin: 0 auto;
+  padding: 0 2rem;
+  font-family: "Urbanist", sans-serif;
+  color: #fff;
+}
+
+.blog-tabs {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  padding: 2.5rem 0;
+  font-size: 1.6rem;
+}
+.blog-tabs a {
+  color: #fff;
+  text-decoration: none;
+}
+.blog-tabs a:hover {
+  color: rgb(140, 218, 63);
+}
+.blog-tabs .tabs-search {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+.post-article {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  border: 1px solid rgb(140, 218, 63);
+  padding: 4rem clamp(1.6rem, 8vw, 10rem) 3rem;
+}
+.post-article .post-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 1.4rem;
+}
+.post-article .post-meta .avatar {
+  width: 3.6rem;
+  height: 3.6rem;
+  border-radius: 50%;
+  background-color: #9aa3ad;
+  color: #dfe3e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+}
+.post-article .post-meta .dot {
+  opacity: 0.7;
+}
+.post-article .post-meta .post-dots {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+.post-article h1 {
+  font-family: "Oswald", sans-serif;
+  font-weight: 600;
+  color: rgb(140, 218, 63);
+  font-size: clamp(2.4rem, 4vw, 4rem);
+}
+.post-article .post-subtitle {
+  font-weight: 700;
+}
+.post-article p {
+  font-size: 1.6rem;
+  line-height: 1.8;
+}
+.post-article blockquote {
+  border-left: 2px solid rgb(140, 218, 63);
+  padding-left: 2rem;
+  font-style: italic;
+  font-size: clamp(1.7rem, 2.5vw, 2.1rem);
+  line-height: 1.6;
+}
+.post-article h2 {
+  font-family: "Oswald", sans-serif;
+  font-weight: 600;
+  font-size: 2.4rem;
+}
+.post-article .post-img img {
+  width: 100%;
+  display: block;
+}
+.post-article .hashtag {
+  color: rgb(140, 218, 63);
+  text-decoration: none;
+}
+.post-article .post-share {
+  display: flex;
+  gap: 2.6rem;
+  padding-top: 2.4rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+.post-article .post-share a {
+  color: #fff;
+  font-size: 1.6rem;
+}
+.post-article .post-share a:hover {
+  color: rgb(140, 218, 63);
+}
+.post-article .post-stats {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding-top: 2.4rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 1.4rem;
+}
+.post-article .post-stats .like {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: #e2264d;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+.recent-posts {
+  margin: 5rem 0;
+}
+.recent-posts .recent-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2.5rem;
+}
+.recent-posts .recent-head h2 {
+  font-size: 1.8rem;
+  font-weight: 400;
+}
+.recent-posts .recent-head a {
+  color: #fff;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+.recent-posts .recent-head a:hover {
+  color: rgb(140, 218, 63);
+}
+.recent-posts .recent-grid {
+  display: flex;
+  gap: 2.5rem;
+}
+.recent-posts .recent-grid .recent-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgb(140, 218, 63);
+  text-decoration: none;
+  color: #fff;
+}
+.recent-posts .recent-grid .recent-card img {
+  width: 100%;
+  aspect-ratio: 16/10;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+}
+.recent-posts .recent-grid .recent-card h3 {
+  font-family: "Oswald", sans-serif;
+  font-weight: 600;
+  color: rgb(140, 218, 63);
+  font-size: 1.8rem;
+  line-height: 1.4;
+  padding: 2rem 2rem 1.6rem;
+}
+.recent-posts .recent-grid .recent-card .card-stats {
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
+  font-size: 1.3rem;
+  margin: auto 2rem 0;
+  padding: 1.6rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+.recent-posts .recent-grid .recent-card .card-stats .like {
+  margin-left: auto;
+  color: #e2264d;
+  font-size: 1.5rem;
+}
+
+.comments-box {
+  border: 1px solid rgb(140, 218, 63);
+  padding: 4rem clamp(1.6rem, 8vw, 10rem);
+  margin-bottom: 6rem;
+}
+.comments-box h2 {
+  font-family: "Oswald", sans-serif;
+  font-weight: 600;
+  font-size: 2rem;
+  padding-bottom: 1.8rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  margin-bottom: 3rem;
+}
+.comments-box input {
+  width: 100%;
+  box-sizing: border-box;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 1.8rem 1.6rem;
+  color: #fff;
+  font-family: "Urbanist", sans-serif;
+  font-size: 1.5rem;
+}
+.comments-box input::-moz-placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+.comments-box input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+.comments-box input:focus {
+  outline: none;
+  border-color: rgb(140, 218, 63);
+}
+
+@media screen and (max-width: 768px) {
+  .recent-posts .recent-grid {
+    flex-direction: column;
+  }
+}
+@media screen and (max-width: 400px) {
+  .blog-post {
+    padding: 0 1.2rem;
+  }
+  .post-article {
+    padding: 2.4rem 1.4rem;
+    gap: 2rem;
+  }
+  .blog-tabs {
+    gap: 2rem;
+  }
+  .comments-box {
+    padding: 2.4rem 1.4rem;
+  }
+}/*# sourceMappingURL=blog-additional.css.map */

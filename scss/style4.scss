@@ -1,7 +1,4 @@
 
-
-
-
 @use '_config';
 @use 'style';
 @use '_pg1-footer';
@@ -29,6 +26,14 @@
         display: flex;
         justify-content: center;
         margin-bottom: 4rem;
+    }
+
+    .container-blog-link {
+        display: block;
+        width: 100%;
+        max-width: 98rem;
+        color: inherit;
+        text-decoration: none;
     }
 
     .container-blog {
@@ -88,6 +93,10 @@
                     width: 100%;
                     margin: 0;
                     line-height: 1.6;
+
+                &:hover{
+                    color: config.$primary-color;
+                }
                 }
             }
         }

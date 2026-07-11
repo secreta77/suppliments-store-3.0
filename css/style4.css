@@ -1896,6 +1896,13 @@ body::before {
   justify-content: center;
   margin-bottom: 4rem;
 }
+.main-section .container-blog-link {
+  display: block;
+  width: 100%;
+  max-width: 98rem;
+  color: inherit;
+  text-decoration: none;
+}
 .main-section .container-blog {
   display: flex;
   border: 2px solid rgb(140, 218, 63);
@@ -1946,6 +1953,9 @@ body::before {
   width: 100%;
   margin: 0;
   line-height: 1.6;
+}
+.main-section .container-blog .right-side .bottom p:hover {
+  color: rgb(140, 218, 63);
 }
 
 @media screen and (max-width: 998px) {
