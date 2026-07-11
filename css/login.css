@@ -1300,15 +1300,37 @@ header {
   margin-top: 2rem;
   animation: anime 0.5s ease forwards;
 }
-.main-nav ul {
+.main-nav li {
+  position: relative;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.main-nav li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -0.5rem;
+  width: 0;
+  height: 2px;
+  background-color: rgb(140, 218, 63);
+  transition: width 0.3s ease;
+}
+.main-nav li:hover {
+  color: rgb(140, 218, 63);
+}
+.main-nav li:hover::after {
+  width: 100%;
+}
+
+ul {
   display: flex;
   gap: 3.5rem;
   list-style: none;
 }
-.main-nav ul li {
+ul li {
   display: inline-block;
 }
-.main-nav ul li a {
+ul li a {
   font-family: "Urbanist", sans-serif;
   font-size: 1.6rem;
   color: white;
@@ -1318,10 +1340,10 @@ header {
   padding: 0.5rem 0;
   transition: color 0.3s ease;
 }
-.main-nav ul li a:hover {
+ul li a:hover {
   color: rgb(140, 218, 63);
 }
-.main-nav ul li a.active {
+ul li a.active {
   color: rgb(140, 218, 63);
   font-weight: bold;
 }
@@ -1709,4 +1731,50 @@ header {
     font-size: 1.5rem;
     line-height: 2.3rem;
   }
+}
+body::before {
+  content: "";
+  background-image: none;
+  display: flex;
+}
+
+.login-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+}
+.login-section .input-box {
+  position: relative;
+  width: 25rem;
+  margin-top: 4rem;
+}
+.login-section .input-box input {
+  width: 100%;
+  padding: 1.2rem;
+  background-color: transparent;
+  border: 2px solid rgb(140, 218, 63);
+  outline: none;
+  color: white;
+  font-size: 1.6rem;
+  border-radius: 0.8rem;
+}
+.login-section .input-box label {
+  position: absolute;
+  left: 1.2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: gray;
+  font-size: 1.6rem;
+  pointer-events: none;
+  transition: 0.2s ease;
+  background-color: #0e1829;
+  padding: 0 0.5rem;
+}
+.login-section .input-box input:focus ~ label,
+.login-section .input-box input:valid ~ label {
+  top: 0;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+  color: rgb(140, 218, 63);
 }/*# sourceMappingURL=login.css.map */

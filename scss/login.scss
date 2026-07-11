@@ -3,4 +3,55 @@
 @use '_pg1-footer';
 @use '_socials';
 
+body::before {
+    content: "";
+    background-image: none;
+    display: flex;
+
+}
+
+.login-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh; 
+
+    .input-box {
+        position: relative;
+        width: 25rem;
+        margin-top: 4rem;
+
+        input {
+            width: 100%;
+            padding: 1.2rem;
+            background-color: transparent;
+            border: 2px solid config.$primary-color;
+            outline: none;
+            color: white;
+            font-size: 1.6rem;
+            border-radius: 0.8rem;
+        }
+
+        label {
+            position: absolute;
+            left: 1.2rem;
+            top: 50%;        
+            transform: translateY(-50%);
+            color: gray;
+            font-size: 1.6rem;
+            pointer-events: none;
+            transition: 0.2s ease; 
+            background-color: #0e1829; 
+            padding: 0 0.5rem;        
+        }
+
+        input:focus ~ label,
+        input:valid ~ label {
+            top: 0;                 
+            transform: translateY(-50%);
+            font-size: 1.2rem;        
+            color: config.$primary-color; 
+        }
+    }
+}
 
