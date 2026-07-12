@@ -753,6 +753,7 @@ header {
     box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
     transition: max-height 0.45s ease, opacity 0.3s ease;
     margin-top: 1rem;
+    animation: none;
 
     &.active {
         max-height: 40rem;
