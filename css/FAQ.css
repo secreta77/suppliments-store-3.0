@@ -1725,7 +1725,7 @@ ul li a.active {
 }
 .faq-section {
   background-color: #0b172b;
-  color: #ffffff;
+  color: #fff;
   padding: 5rem 2rem;
   font-family: "Urbanist", sans-serif;
 }
@@ -1793,9 +1793,8 @@ ul li a.active {
   display: flex;
   align-items: center;
 }
-.faq-header .faq-search .search-icon svg {
-  width: 1.8rem;
-  height: 1.8rem;
+.faq-header .faq-search .search-icon i {
+  font-size: 1.8rem;
 }
 
 .custom-accordion {
@@ -1804,7 +1803,7 @@ ul li a.active {
   gap: 2.6rem;
 }
 .custom-accordion .accordion-item {
-  border: 1px solid rgba(140, 218, 63, 0.6);
+  border: 1px solid rgb(140, 218, 63);
   transition: border-color 0.3s ease;
 }
 .custom-accordion .accordion-item .accordion-trigger {
@@ -1814,23 +1813,23 @@ ul li a.active {
   padding: 2.4rem 2.6rem;
   cursor: pointer;
   font-family: "Montserrat", sans-serif;
-  font-size: 1.8rem;
+  font-size: clamp(1.5rem, 5vw, 1.8rem);
   user-select: none;
+  list-style: none;
+}
+.custom-accordion .accordion-item .accordion-trigger::-webkit-details-marker {
+  display: none;
 }
 .custom-accordion .accordion-item .accordion-trigger .accordion-arrow {
   width: 1.1rem;
   height: 1.1rem;
-  border-right: 2px solid #ffffff;
-  border-bottom: 2px solid #ffffff;
+  border-right: 2px solid #fff;
+  border-bottom: 2px solid #fff;
   transform: rotate(45deg);
   transition: transform 0.3s ease;
 }
 .custom-accordion .accordion-item .accordion-content {
-  max-height: 0;
-  padding: 0 2.6rem;
-  opacity: 0;
-  visibility: hidden;
-  transition: all 0.3s ease;
+  padding: 0 2.6rem 2.4rem;
 }
 .custom-accordion .accordion-item .accordion-content p {
   color: rgb(140, 218, 63);
@@ -1838,17 +1837,11 @@ ul li a.active {
   font-size: 1.7rem;
   line-height: 1.6;
 }
-.custom-accordion .accordion-item.open {
-  border-color: rgb(140, 218, 63);
-}
-.custom-accordion .accordion-item.open .accordion-trigger .accordion-arrow {
+.custom-accordion .accordion-item[open] .accordion-trigger .accordion-arrow {
   transform: rotate(-135deg);
 }
-.custom-accordion .accordion-item.open .accordion-content {
-  max-height: 40rem;
-  padding-bottom: 2.4rem;
-  opacity: 1;
-  visibility: visible;
+.custom-accordion .accordion-item[open] .accordion-content {
+  animation: accordion-open 0.35s ease;
 }
 .custom-accordion .accordion-socials {
   display: flex;
@@ -1861,12 +1854,22 @@ ul li a.active {
   display: flex;
   align-items: center;
 }
-.custom-accordion .accordion-socials a svg {
-  width: 1.8rem;
-  height: 1.8rem;
+.custom-accordion .accordion-socials a i {
+  font-size: 1.8rem;
 }
 .custom-accordion .accordion-socials a:hover {
   color: #ffffff;
+}
+
+@keyframes accordion-open {
+  from {
+    opacity: 0;
+    transform: translateY(-1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /*# sourceMappingURL=FAQ.css.map */

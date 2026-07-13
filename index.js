@@ -153,21 +153,6 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 });
 
-// FAQ accordion
-document.addEventListener('DOMContentLoaded', function () {
-  const accordionItems = document.querySelectorAll('.custom-accordion .accordion-item');
-
-  if (!accordionItems.length) return;
-
-  accordionItems.forEach(function (item) {
-    const trigger = item.querySelector('.accordion-trigger');
-
-    trigger.addEventListener('click', function () {
-      item.classList.toggle('open');
-    });
-  });
-});
-
 // best sellers slider (product page)
 document.addEventListener('DOMContentLoaded', function () {
   const track = document.getElementById('bestseller-track');

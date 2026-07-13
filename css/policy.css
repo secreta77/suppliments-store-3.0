@@ -1732,4 +1732,43 @@ ul li a.active {
     font-size: 1.5rem;
     line-height: 2.3rem;
   }
+}
+body::before {
+  content: "";
+  background-image: none;
+}
+
+.policy-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+  padding: 2rem 2rem;
+}
+.policy-container h1 {
+  color: rgb(140, 218, 63);
+  font-size: clamp(3.1rem, 5vw, 6.7rem);
+}
+.policy-container .policies {
+  width: 100%;
+  max-width: 68rem;
+  margin-bottom: 4rem;
+}
+.policy-container .policies h2 {
+  color: rgb(140, 218, 63);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  border-bottom: 1px solid rgb(140, 218, 63);
+  font-family: "Oswald", sans-serif;
+  font-weight: 400;
+  padding-bottom: 1rem;
+}
+.policy-container .policies p {
+  color: #c0b7b7;
+  margin-top: 3rem;
+  max-width: 68rem;
+  font-weight: 400;
+  font-family: "Urbanist", sans-serif;
+  width: 100%;
+  font-size: clamp(1.4rem, 5vw, 1.6rem);
 }/*# sourceMappingURL=policy.css.map */
