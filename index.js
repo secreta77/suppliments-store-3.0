@@ -153,6 +153,19 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 });
 
+// add to cart animation
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.add-to-cart').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (btn.classList.contains('added')) return;
+      btn.classList.add('added');
+      setTimeout(function () {
+        btn.classList.remove('added');
+      }, 1650);
+    });
+  });
+});
+
 // best sellers slider (product page)
 document.addEventListener('DOMContentLoaded', function () {
   const track = document.getElementById('bestseller-track');

@@ -1085,3 +1085,8 @@ header {
     }
 
 }
+
+// add to cart ღილაკის ანიმაცია (mixin _config.scss-შია)
+.add-to-cart {
+    @include config.add-to-cart-anim;
+}

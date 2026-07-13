@@ -11,6 +11,65 @@
     transform: translateY(0);
   }
 }
+@keyframes cart-run {
+  0% {
+    left: calc(50% - 8.6rem);
+  }
+  35% {
+    left: calc(50% - 1.1rem);
+  }
+  65% {
+    left: calc(50% - 1.1rem);
+  }
+  100% {
+    left: calc(100% + 4rem);
+  }
+}
+@keyframes ball-drop {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(1.4rem) scale(0.9);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(1.6rem) scale(0.4);
+  }
+}
+@keyframes cart-shake {
+  0% {
+    transform: translateY(-50%) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-50%) rotate(-8deg);
+  }
+  50% {
+    transform: translateY(-50%) rotate(8deg);
+  }
+  75% {
+    transform: translateY(-50%) rotate(-5deg);
+  }
+  100% {
+    transform: translateY(-50%) rotate(0deg);
+  }
+}
+@keyframes lbl-hide {
+  0% {
+    opacity: 1;
+  }
+  6% {
+    opacity: 0;
+  }
+  94% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
 .products {
   padding: 0 2rem;
 }
@@ -1733,6 +1792,40 @@ ul li a.active {
     line-height: 2.3rem;
   }
 }
+.add-to-cart {
+  position: relative;
+  overflow: hidden;
+}
+.add-to-cart .cart {
+  position: absolute;
+  left: calc(50% - 8.6rem);
+  top: 50%;
+  transform: translateY(-50%);
+}
+.add-to-cart .cart i {
+  font-size: 1.8rem;
+}
+.add-to-cart .ball {
+  position: absolute;
+  left: calc(50% - 0.5rem);
+  top: 0.4rem;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background: #fff;
+  opacity: 0;
+  pointer-events: none;
+}
+.add-to-cart.added .cart {
+  animation: cart-run 1.6s ease-in-out, cart-shake 0.2s ease-in-out 0.85s;
+}
+.add-to-cart.added .ball {
+  animation: ball-drop 0.35s ease-in 0.5s;
+}
+.add-to-cart.added .lbl {
+  animation: lbl-hide 1.6s linear;
+}
+
 body {
   background-color: #0b172b;
 }

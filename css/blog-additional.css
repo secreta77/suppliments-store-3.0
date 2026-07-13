@@ -11,6 +11,65 @@
     transform: translateY(0);
   }
 }
+@keyframes cart-run {
+  0% {
+    left: calc(50% - 8.6rem);
+  }
+  35% {
+    left: calc(50% - 1.1rem);
+  }
+  65% {
+    left: calc(50% - 1.1rem);
+  }
+  100% {
+    left: calc(100% + 4rem);
+  }
+}
+@keyframes ball-drop {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(1.4rem) scale(0.9);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(1.6rem) scale(0.4);
+  }
+}
+@keyframes cart-shake {
+  0% {
+    transform: translateY(-50%) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-50%) rotate(-8deg);
+  }
+  50% {
+    transform: translateY(-50%) rotate(8deg);
+  }
+  75% {
+    transform: translateY(-50%) rotate(-5deg);
+  }
+  100% {
+    transform: translateY(-50%) rotate(0deg);
+  }
+}
+@keyframes lbl-hide {
+  0% {
+    opacity: 1;
+  }
+  6% {
+    opacity: 0;
+  }
+  94% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
 .blog-post {
   max-width: 104rem;
   margin: 0 auto;
