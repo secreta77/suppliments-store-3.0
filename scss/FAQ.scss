@@ -1,0 +1,173 @@
+@use '_config';
+@use 'style';
+@use '_pg1-footer';
+@use '_socials';
+
+.faq-section {
+  background-color: config.$background-color;
+  color: #ffffff;
+  padding: 5rem 2rem;
+  font-family: config.$font-avenir;
+
+  .faq-container {
+    max-width: 96rem;
+    margin: 0 auto;
+  }
+}
+
+.faq-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 4rem;
+  flex-wrap: wrap;
+  gap: 2rem;
+
+  .faq-title {
+    font-family: config.$font-oswald;
+    font-size: clamp(4rem, 5vw, 6.4rem);
+    color: config.$primary-color;
+    line-height: 1.15;
+    margin-bottom: 4.5rem;
+    font-weight: 600;
+  }
+
+  .faq-tabs {
+    display: flex;
+    gap: 4rem;
+
+    .tab-btn {
+      background: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      color: #ffffff;
+      cursor: pointer;
+      font-family: config.$font-avenir;
+      font-size: 1.6rem;
+      padding-bottom: 1.2rem;
+      transition: color 0.3s, border-color 0.3s;
+
+      &.active,
+      &:hover {
+        color: config.$primary-color;
+        border-bottom-color: config.$primary-color;
+      }
+    }
+  }
+
+  .faq-search {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+    padding-bottom: 0.8rem;
+    width: 30rem;
+
+    input {
+      background: none;
+      border: none;
+      color: #ffffff;
+      width: 100%;
+      outline: none;
+      font-family: config.$font-avenir;
+      font-size: 1.6rem;
+
+      &::placeholder {
+        color: rgba(255, 255, 255, 0.6);
+      }
+    }
+
+    .search-icon {
+      color: rgba(255, 255, 255, 0.8);
+      display: flex;
+      align-items: center;
+
+      svg {
+        width: 1.8rem;
+        height: 1.8rem;
+      }
+    }
+  }
+}
+
+.custom-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 2.6rem;
+
+  .accordion-item {
+    border: 1px solid rgba(140, 218, 63, 0.6);
+    transition: border-color 0.3s ease;
+
+    .accordion-trigger {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 2.4rem 2.6rem;
+      cursor: pointer;
+      font-family: config.$font-proxima;
+      font-size: 1.8rem;
+      user-select: none;
+
+      .accordion-arrow {
+        width: 1.1rem;
+        height: 1.1rem;
+        border-right: 2px solid #ffffff;
+        border-bottom: 2px solid #ffffff;
+        transform: rotate(45deg);
+        transition: transform 0.3s ease;
+      }
+    }
+
+    .accordion-content {
+      max-height: 0;
+      padding: 0 2.6rem;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s ease;
+
+      p {
+        color: config.$primary-color;
+        font-family: config.$font-avenir;
+        font-size: 1.7rem;
+        line-height: 1.6;
+      }
+    }
+
+    &.open {
+      border-color: config.$primary-color;
+
+      .accordion-trigger .accordion-arrow {
+        transform: rotate(-135deg);
+      }
+
+      .accordion-content {
+        max-height: 40rem;
+        padding-bottom: 2.4rem;
+        opacity: 1;
+        visibility: visible;
+      }
+    }
+  }
+
+  .accordion-socials {
+    display: flex;
+    gap: 1.8rem;
+    margin-top: 2rem;
+
+    a {
+      color: config.$primary-color;
+      transition: color 0.2s;
+      display: flex;
+      align-items: center;
+
+      svg {
+        width: 1.8rem;
+        height: 1.8rem;
+      }
+
+      &:hover {
+        color: #ffffff;
+      }
+    }
+  }
+}
