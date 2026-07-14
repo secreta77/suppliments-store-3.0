@@ -1888,6 +1888,14 @@ main .contact-section .contact-right .form-section textarea:focus {
   outline: none;
   border-bottom-width: 2px;
 }
+main .contact-section .contact-right .form-section input::-webkit-outer-spin-button,
+main .contact-section .contact-right .form-section input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+main .contact-section .contact-right .form-section input[type=number] {
+  -moz-appearance: textfield;
+}
 main .contact-section .contact-right .phone-input {
   display: flex;
   align-items: center;

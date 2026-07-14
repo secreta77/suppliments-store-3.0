@@ -76,6 +76,18 @@ main {
                         border-bottom-width: 2px;
                     }
                 }
+
+                //  დამჭირდა ზედმეტი ისრების გასაქრობად.
+                input::-webkit-outer-spin-button,
+                input::-webkit-inner-spin-button {
+                -webkit-appearance: none;
+                margin: 0;
+                }
+
+
+                input[type=number] {
+                -moz-appearance: textfield;
+                }
             }
 
             .phone-input {

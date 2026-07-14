@@ -1841,7 +1841,7 @@ body::before {
 }
 .policy-container h1 {
   color: rgb(140, 218, 63);
-  font-size: clamp(3.1rem, 5vw, 6.7rem);
+  font-size: clamp(2.7rem, 5vw, 6.7rem);
 }
 .policy-container .policies {
   width: 100%;
