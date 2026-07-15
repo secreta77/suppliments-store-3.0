@@ -1,0 +1,146 @@
+@use '_config';
+@use 'style';
+@use '_pg1-footer';
+@use '_socials';
+
+
+body::before {
+    content: "";
+    background-image: none;
+}
+
+
+
+.booking {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr));
+    gap: clamp(2.4rem, 3vw, 4rem);
+
+
+    max-width: 140rem;
+    margin: 4rem auto;
+    padding: clamp(1.6rem, 3vw, 2.4rem);
+
+    h2, h3 {
+        color: #fff;
+        font-family: config.$font-oswald;
+
+
+        font-size: clamp(1.8rem, 1.5vw, 2.6rem);
+        text-transform: uppercase;
+        border-bottom: 1px solid #2a3852;
+        padding-bottom: 1.2rem;
+        margin-bottom: 2rem;
+    }
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+
+    p { color: #fff; font-size: clamp(1.6rem, 1.2vw, 2.2rem); }
+
+    .cal-arrow {
+        background: none;
+        border: none;
+        color: config.$primary-color;
+        font-size: clamp(1.6rem, 1.2vw, 2rem);
+        cursor: pointer;
+    }
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(2.8rem, 1fr));
+    gap: clamp(0.4rem, 0.5vw, 0.8rem);
+    text-align: center;
+
+    span {
+        color: #fff;
+        font-size: clamp(1.4rem, 1vw, 1.8rem);
+        padding: clamp(1rem, 1vw, 1.6rem) 0;
+        border-radius: 0.8rem;
+    }
+
+    .day-name  { 
+        color: #768398; 
+        font-size: clamp(1.2rem, 0.8vw, 1.5rem); 
+    }
+
+
+    .muted     {
+         color: #4d5c74;
+         }
+
+    .available {
+        color: config.$primary-color;
+        cursor: pointer;
+    }
+
+    .selected {
+        background: config.$primary-color;
+        color: config.$background-color;
+        font-weight: bold;
+    }
+}
+
+.booking-availability {
+    p { color: #fff; font-size: clamp(1.5rem, 1vw, 1.8rem); margin-bottom: 2rem; }
+}
+
+.check-btn {
+    width: 100%;
+    padding: clamp(1.1rem, 1.2vw, 1.5rem) 2rem;
+    border: 2px solid config.$primary-color;
+    border-radius: 5rem;
+    background: transparent;
+    color: config.$primary-color;
+    font-size: clamp(1.3rem, 1vw, 1.6rem);
+    @include config.button-hover
+
+
+}
+
+.booking-details {
+    .service-name { 
+        color: #fff; 
+        font-size: clamp(1.5rem, 1vw, 1.8rem);
+         margin-bottom: 0.8rem; 
+        }
+
+    .more-details {
+        display: block;
+        color: config.$primary-color;
+        font-size: clamp(1.3rem, 1vw, 1.6rem);
+        margin-bottom: 2.4rem;
+        text-decoration: none;
+    }
+
+    .next-btn {
+        width: 100%;
+        padding: clamp(1.1rem, 1.2vw, 1.5rem) 2rem;
+        border: none;
+        border-radius: 5rem;
+        background: #3a4657;
+        color: #9aa7b8;
+        font-size: clamp(1.3rem, 1vw, 1.6rem);
+        cursor: not-allowed;
+    }
+}
+
+@media (max-width: 480px) {
+    .booking {
+        margin: 2rem auto;
+    }
+
+    .calendar-grid span {
+        padding: 1rem 0;
+    }
+
+    .check-btn,
+    .booking-details .next-btn {
+        max-width: 32rem;
+    }
+}
