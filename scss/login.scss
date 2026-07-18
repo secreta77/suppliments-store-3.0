@@ -17,10 +17,11 @@ main {
 }
 
 .login-section {
-    width: 56rem;
+    max-width: 56rem;
+    width: 100%;
     color: config.$primary-color;
     border-radius: 1.5rem;
-    padding: 4rem 4rem;
+    padding: 2rem 2rem;
     background: transparent;
     border: 2px solid config.$primary-color;
     backdrop-filter: blur(1.5rem);
@@ -34,7 +35,7 @@ main {
     }
 
     h1 {
-        font-size: 4.8rem;
+        font-size: clamp(3rem ,2vw, 4.8rem);
         font-family: config.$font-avenir;
         text-align: center;
     }
