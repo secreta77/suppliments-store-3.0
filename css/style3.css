@@ -70,6 +70,16 @@
     opacity: 1;
   }
 }
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(50px) scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
 .products {
   padding: 0 2rem;
 }
@@ -96,6 +106,20 @@
   display: flex;
   flex-direction: column;
 }
+@supports (animation-timeline: view()) {
+  .products .products-container .cards3 {
+    animation: fade-up linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+  }
+}
+.products .products-container .cards3 {
+  box-shadow: 0 0 1.8rem rgba(140, 218, 63, 0.18), 0 0.8rem 2.4rem rgba(0, 0, 0, 0.45);
+  transition: box-shadow 0.3s ease;
+}
+.products .products-container .cards3:hover {
+  box-shadow: 0 0 3.2rem rgba(140, 218, 63, 0.45), 0 1rem 3rem rgba(0, 0, 0, 0.5);
+}
 .products .products-container .cards3 .seller {
   color: black;
   font-size: 1.6rem;
@@ -116,8 +140,7 @@
   grid-area: 1/1;
   width: 100%;
   height: 100%;
-  -o-object-fit: contain;
-     object-fit: contain;
+  object-fit: contain;
   transition: opacity 0.4s ease;
 }
 .products .products-container .cards3 .bca-img .bca-hover {
@@ -770,8 +793,7 @@
   inset: 0;
   width: 100%;
   height: 100%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   display: block;
 }
 .blog-card::after {
@@ -920,9 +942,6 @@ a {
   margin: 0 0 2.5rem;
   transition: border-color 0.3s ease;
 }
-.email-input::-moz-placeholder {
-  color: rgba(255, 255, 255, 0.5);
-}
 .email-input::placeholder {
   color: rgba(255, 255, 255, 0.5);
 }
@@ -944,9 +963,7 @@ a {
   align-items: center;
   gap: 0.75rem;
   cursor: pointer;
-  -webkit-user-select: none;
-     -moz-user-select: none;
-          user-select: none;
+  user-select: none;
 }
 .checkbox-wrapper .checkbox-input {
   position: absolute;
@@ -1511,8 +1528,7 @@ ul li a.active {
   width: 53rem;
   height: 59.3rem;
   position: absolute;
-  -o-object-fit: contain;
-     object-fit: contain;
+  object-fit: contain;
 }
 .container2 .right-side2 .image .protein {
   animation: firstImageFade 9s infinite ease-in-out;
@@ -1615,8 +1631,7 @@ ul li a.active {
   .container2 .right-side2 img {
     width: 100% !important;
     height: 100% !important;
-    -o-object-fit: contain;
-       object-fit: contain;
+    object-fit: contain;
   }
 }
 @media screen and (max-width: 998px) {
@@ -1813,8 +1828,7 @@ ul li a.active {
   .container2 .right-side2 .image img {
     width: 100%;
     height: 100%;
-    -o-object-fit: contain;
-       object-fit: contain;
+    object-fit: contain;
   }
 }
 @media screen and (max-width: 450px) {
@@ -1991,8 +2005,7 @@ ul li a.active {
   margin: 0;
   background: transparent;
   -webkit-appearance: none;
-  -moz-appearance: none;
-       appearance: none;
+  appearance: none;
   pointer-events: none;
 }
 .range-input::-webkit-slider-thumb {
@@ -2095,6 +2108,20 @@ body::before {
   justify-content: space-between;
   align-items: center;
 }
+@supports (animation-timeline: view()) {
+  .shop-products .products-container .cards3 {
+    animation: fade-up linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+  }
+}
+.shop-products .products-container .cards3 {
+  box-shadow: 0 0 1.8rem rgba(140, 218, 63, 0.18), 0 0.8rem 2.4rem rgba(0, 0, 0, 0.45);
+  transition: box-shadow 0.3s ease;
+}
+.shop-products .products-container .cards3:hover {
+  box-shadow: 0 0 3.2rem rgba(140, 218, 63, 0.45), 0 1rem 3rem rgba(0, 0, 0, 0.5);
+}
 .shop-products .products-container .cards3 .seller,
 .shop-products .products-container .cards3 .seller-hide {
   color: black;
@@ -2146,8 +2173,7 @@ body::before {
   grid-area: 1/1;
   width: 100%;
   height: 100%;
-  -o-object-fit: contain;
-     object-fit: contain;
+  object-fit: contain;
   transition: opacity 0.4s ease;
 }
 .shop-products .products-container .cards3 .bca-img .bca-hover {
@@ -2454,4 +2480,6 @@ body::before {
   .shop-products .products-container .cards3 {
     max-width: 32rem;
   }
-}/*# sourceMappingURL=style3.css.map */
+}
+
+/*# sourceMappingURL=style3.css.map */

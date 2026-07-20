@@ -70,6 +70,16 @@
     opacity: 1;
   }
 }
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(50px) scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
 .products {
   padding: 0 2rem;
 }
@@ -96,6 +106,13 @@
   display: flex;
   flex-direction: column;
 }
+@supports (animation-timeline: view()) {
+  .products .products-container .cards3 {
+    animation: fade-up linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+  }
+}
 .products .products-container .cards3 .seller {
   color: black;
   font-size: 1.6rem;
@@ -116,7 +133,8 @@
   grid-area: 1/1;
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  -o-object-fit: contain;
+     object-fit: contain;
   transition: opacity 0.4s ease;
 }
 .products .products-container .cards3 .bca-img .bca-hover {
@@ -769,7 +787,8 @@
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   display: block;
 }
 .blog-card::after {
@@ -918,6 +937,9 @@ a {
   margin: 0 0 2.5rem;
   transition: border-color 0.3s ease;
 }
+.email-input::-moz-placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
 .email-input::placeholder {
   color: rgba(255, 255, 255, 0.5);
 }
@@ -939,7 +961,9 @@ a {
   align-items: center;
   gap: 0.75rem;
   cursor: pointer;
-  user-select: none;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
 }
 .checkbox-wrapper .checkbox-input {
   position: absolute;
@@ -1504,7 +1528,8 @@ ul li a.active {
   width: 53rem;
   height: 59.3rem;
   position: absolute;
-  object-fit: contain;
+  -o-object-fit: contain;
+     object-fit: contain;
 }
 .container2 .right-side2 .image .protein {
   animation: firstImageFade 9s infinite ease-in-out;
@@ -1607,7 +1632,8 @@ ul li a.active {
   .container2 .right-side2 img {
     width: 100% !important;
     height: 100% !important;
-    object-fit: contain;
+    -o-object-fit: contain;
+       object-fit: contain;
   }
 }
 @media screen and (max-width: 998px) {
@@ -1804,7 +1830,8 @@ ul li a.active {
   .container2 .right-side2 .image img {
     width: 100%;
     height: 100%;
-    object-fit: contain;
+    -o-object-fit: contain;
+       object-fit: contain;
   }
 }
 @media screen and (max-width: 450px) {
@@ -1959,7 +1986,8 @@ body {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 
 .testimonials {
@@ -2133,7 +2161,8 @@ body {
   .innovator-image img {
     height: auto;
     aspect-ratio: 4/3;
-    object-position: top;
+    -o-object-position: top;
+       object-position: top;
   }
   .testimonials {
     padding: 5rem 2rem 4rem;
@@ -2246,6 +2275,4 @@ body {
     width: 0.7rem;
     height: 0.7rem;
   }
-}
-
-/*# sourceMappingURL=style2.css.map */
+}/*# sourceMappingURL=style2.css.map */

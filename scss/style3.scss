@@ -53,6 +53,8 @@ body::before {
             flex-direction: column;
             justify-content: space-between;
             align-items: center;
+            @include config.scroll-fade-up;
+            @include config.card-glow;
 
             .seller,
             .seller-hide {

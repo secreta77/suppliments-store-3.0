@@ -1,0 +1,91 @@
+@use './config' as config;
+
+
+.cart-toggle {
+    display: none;
+}
+
+
+label.cart-link {
+    cursor: pointer;
+}
+
+
+.cart-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.35s ease;
+}
+
+
+.cart-panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 100;
+    height: 100dvh;
+    width: min(40rem, 88vw);
+    display: flex;
+    flex-direction: column;
+    background: config.$background-color;
+    border-left: 1px solid rgba(140, 218, 63, 0.4);
+    padding: 2.4rem;
+    transform: translateX(100%);
+    transition: transform 0.35s ease;
+
+    .cart-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid config.$primary-color;
+        padding-bottom: 1.6rem;
+
+        h3 {
+            font-family: config.$font-oswald;
+            font-size: 2.2rem;
+            font-weight: 500;
+            color: #fff;
+
+            span {
+                font-family: config.$font-proxima;
+                font-size: 1.4rem;
+                font-weight: 400;
+                color: rgba(255, 255, 255, 0.6);
+                margin-left: 0.6rem;
+            }
+        }
+
+        .cart-close {
+            color: config.$primary-color;
+            font-size: 2rem;
+            cursor: pointer;
+
+            &:hover {
+                color: #fff;
+            }
+        }
+    }
+
+    .cart-empty {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: config.$font-proxima;
+        font-size: 1.6rem;
+        color: rgba(255, 255, 255, 0.75);
+    }
+}
+
+// ჩართული checkbox = გახსნილი კალათა
+.cart-toggle:checked ~ .cart-overlay {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.cart-toggle:checked ~ .cart-panel {
+    transform: translateX(0);
+}

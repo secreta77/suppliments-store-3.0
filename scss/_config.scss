@@ -129,3 +129,36 @@ $background-color:#0b172b;
     94%  { opacity: 0; }
     100% { opacity: 1; }
 }
+
+
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(50px) scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@mixin scroll-fade-up {
+    @supports (animation-timeline: view()) {
+        animation: fade-up linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 30%;
+    }
+}
+
+@mixin card-glow {
+    box-shadow:
+        0 0 1.8rem rgba($primary-color, 0.18),
+        0 0.8rem 2.4rem rgba(0, 0, 0, 0.45);
+    transition: box-shadow 0.3s ease;
+
+    &:hover {
+        box-shadow:
+            0 0 3.2rem rgba($primary-color, 0.45),
+            0 1rem 3rem rgba(0, 0, 0, 0.5);
+    }
+}

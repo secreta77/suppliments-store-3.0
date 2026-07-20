@@ -27,6 +27,8 @@
             min-width: 0;
             display: flex;
             flex-direction: column;
+            @include config.scroll-fade-up;
+            @include config.card-glow;
 
             .seller {
                 color: black;
