@@ -122,7 +122,6 @@
 @media screen and (max-width: 998px) {
     .purpose {
         padding: 0 2rem;
-        max-width: 60%;
 
         .header6{
             h1{
@@ -130,57 +129,23 @@
             }
         }
 
-
         .purpose-content {
-            flex-direction: column;
+            .right-side6 {
+                padding: 2rem 1.5rem;
 
+                .top, .bottom {
+                    h2 {
+                        font-size: clamp(1.5rem, 2.6vw, 2.4rem);
+                        margin-bottom: 1.2rem;
+                    }
 
-
-        .left-side6{
-            border: none;
-        }
-
-
-        .right-side6 {
-            aspect-ratio: auto; 
-            padding: 2rem 2rem;
-            gap: 2rem;
-            border: none;
-            
-
-
-            .top, .bottom {
-
-
-                h2 {
-
-                    font-size: 2rem;
-                    margin-bottom: 1.5rem;
-                }
-
-                button {
-                    padding: 0.8rem 4rem;
-                    font-size: 1.5rem;
-
+                    button {
+                        padding: 0.8rem 3rem;
+                        font-size: 1.4rem;
+                    }
                 }
             }
         }
-        }
-
-
-    }
-}
-
-
-
-@media screen and (max-width: 768px) {
-    .purpose {
-        padding: 0 2rem;
-        max-width: 40rem;
-
-
-
-
     }
 }
 
@@ -190,7 +155,7 @@
 
 
 
-@media screen and (max-width: 450px) {
+@media screen and (max-width: 550px) {
     .purpose {
         padding: 0;
         margin: 4rem 0;

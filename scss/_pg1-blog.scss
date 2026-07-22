@@ -97,7 +97,7 @@ a{
 .blog-more {
     display: block;
     max-width: 30rem;
-    margin: 0 auto;
+    margin: 0 auto 4rem;
     @include config.button-hover;
     font-family: config.$font-oswald;
     font-weight: 100;
@@ -170,7 +170,7 @@ a{
 
 .newsletter-heading {
     text-align: center;
-    margin: 0 0 4rem;
+    margin: 4rem 0 4rem;
 
 
     h2 {
@@ -340,7 +340,7 @@ a{
         margin-bottom: 3.5rem;
 
         h2 {
-            font-size: 1.5rem;
+            font-size: 1.4rem;
         }
     }
 
