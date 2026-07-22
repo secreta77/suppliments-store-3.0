@@ -984,93 +984,95 @@ header {
 
 @media screen and (max-width:550px) {
 
+    body::before{
+        display: none;
+    }
 
+    .wrapper{
+        min-height: auto;
+        padding-bottom: 2rem;
+        background-image: url('../images/background-suppliments.avif');
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: top center;
+    }
 
-      .container2{
-        padding: 2rem 2rem;
+    .products{
+        background-color: #0e1829;
+        padding-top: 2.5rem;
+    }
+
+    .container2{
+        padding: 2rem;
         display: grid;
         grid-template-columns: 12rem 20rem;
+        grid-template-rows: auto auto 1fr;
         justify-content: center;
-        // align-items: center;
         gap: 1rem;
         margin: 0 auto;
         width: 100%;
         max-width: 36rem;
-            .left-side2{
-                display: contents;
-            
 
-        .headers{
-            font-size: 2.3rem;
-            line-height: 2.6rem;
-            grid-column: 1 / 2;
-            grid-row: 1;
-            margin-top: 3rem;
-            gap: 1rem;
-            text-align: left;
-            margin-bottom: 0rem;
+        .left-side2{
+            display: contents;
 
-            h1{
-                white-space: nowrap;
+            .headers{
+                font-size: 2.3rem;
+                line-height: 2.6rem;
+                gap: 0;
+                margin-top: 1rem;
+                grid-column: 1 / 2;
+                grid-row: 1;
+                align-self: start;
+
+                h1{
+                    white-space: nowrap;
+                }
             }
-        }
 
-        p{
-                margin-top: 1.5rem;
-                font-size: 1.7rem;
-                line-height: 2.7rem;
+            p{
+                font-size: 1.6rem;
+                line-height: 2.2rem;
                 width: 100%;
+                margin-top: 0.5rem;
                 grid-column: 1 / 2;
                 grid-row: 2;
-                margin-top: -4rem;
-
+                align-self: start;
             }
 
-            
-        button{
-                margin-top: 0rem;
-                cursor: pointer;
+            > a{
                 grid-column: 1 / 3;
                 grid-row: 3;
-                margin-top: 0rem;
+                align-self: end;
+                margin-top: 1.5rem;
+            }
+
+            button{
+                cursor: pointer;
                 width: 100%;
                 height: 5rem;
                 font-size: 1.6rem;
-                justify-self: center;
-  
-
-
             }
+        }
 
+        .right-side2{
+            width: 20rem;
+            height: 35rem;
+            grid-column: 2 / 3;
+            grid-row: 1 / 4;
+            align-self: center;
 
-
-
-    }
-
-
-    .right-side2{
-        width: 20rem ;
-        height: 35rem;
-        grid-column: 2 / 3;
-        grid-row: 1 / 3;
-        margin-top: 3rem;
-        
-
-        .image {
+            .image {
                 width: 100%;
                 height: 100%;
-                
+
                 img {
                     width: 100%;
                     height: 100%;
                     object-fit: contain;
                 }
             }
-
-
- 
-
-    }
+        }
     }
 
 
