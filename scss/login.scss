@@ -26,6 +26,8 @@ main {
     border: 2px solid config.$primary-color;
     backdrop-filter: blur(1.5rem);
     box-shadow: 0 0 4rem config.$primary-color;
+    margin: clamp(1rem, 5vw, 2rem);
+
 
     form {
         display: flex;

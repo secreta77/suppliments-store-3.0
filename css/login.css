@@ -1918,6 +1918,7 @@ main {
   border: 2px solid rgb(140, 218, 63);
   backdrop-filter: blur(1.5rem);
   box-shadow: 0 0 4rem rgb(140, 218, 63);
+  margin: clamp(1rem, 5vw, 2rem);
 }
 .login-section form {
   display: flex;
