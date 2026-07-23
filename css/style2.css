@@ -2148,10 +2148,10 @@ body {
     width: 100%;
   }
   .innovator-box {
-    width: 100%;
+    width: auto;
     max-width: 100%;
     box-sizing: border-box;
-    margin: 2.5rem 1.25rem 0;
+    margin: 2.5rem 1.5rem 0 1.5rem;
     padding: 2.5rem;
   }
   .innovator-box h2 {
@@ -2163,7 +2163,7 @@ body {
   }
   .innovator-image {
     max-width: 100%;
-    margin: 3rem 0 0;
+    margin: 3rem 1.25rem 0;
     padding: 0;
   }
   .innovator-image img {
@@ -2210,10 +2210,10 @@ body {
     font-size: 1.1rem;
   }
   .innovator-box {
-    width: 100%;
+    width: auto;
     max-width: 100%;
     box-sizing: border-box;
-    margin: 2rem 1.5rem 0;
+    margin: 2rem 1.25rem 0 1.25rem;
     padding: 2rem 1.75rem;
   }
   .innovator-box h2 {
@@ -2246,9 +2246,9 @@ body {
   }
   .innovator-box {
     width: auto;
-    max-width: 31rem;
-    margin: 0 auto;
-    padding: 2rem 2rem;
+    max-width: 100%;
+    margin: 0 1rem;
+    padding: 2rem 1.5rem;
   }
   .innovator-box h2 {
     font-size: 2rem;
@@ -2256,7 +2256,7 @@ body {
     margin-bottom: 1.75rem;
   }
   .innovator-box p {
-    font-size: 1.4rem;
+    font-size: 1.1rem;
   }
   .innovator-image {
     margin-top: 2.5rem;
