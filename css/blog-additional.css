@@ -130,7 +130,7 @@
   height: 3.6rem;
   border-radius: 50%;
   background-color: #9aa3ad;
-  color: #dfe3e8;
+  color: white;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -203,11 +203,43 @@
 }
 .post-article .post-stats .like {
   margin-left: auto;
-  background: none;
-  border: none;
-  color: #e2264d;
   font-size: 1.8rem;
+}
+
+@keyframes heart-pop {
+  0% {
+    transform: scale(1);
+  }
+  30% {
+    transform: scale(0.6);
+  }
+  55% {
+    transform: scale(1.4) rotate(-8deg);
+  }
+  75% {
+    transform: scale(1.15) rotate(6deg);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.like {
   cursor: pointer;
+}
+.like .like-toggle {
+  display: none;
+}
+.like i {
+  display: inline-block;
+  color: rgba(226, 38, 77, 0.35);
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+.like:hover i {
+  transform: scale(1.15);
+}
+.like .like-toggle:checked ~ i {
+  color: red;
+  animation: heart-pop 0.5s ease;
 }
 
 .recent-posts {
@@ -240,17 +272,22 @@
   display: flex;
   flex-direction: column;
   border: 1px solid rgb(140, 218, 63);
-  text-decoration: none;
   color: #fff;
 }
-.recent-posts .recent-grid .recent-card img {
+.recent-posts .recent-grid .recent-card .card-media {
+  text-decoration: none;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+.recent-posts .recent-grid .recent-card .card-media img {
   width: 100%;
   aspect-ratio: 16/10;
   -o-object-fit: cover;
      object-fit: cover;
   display: block;
 }
-.recent-posts .recent-grid .recent-card h3 {
+.recent-posts .recent-grid .recent-card .card-media h3 {
   font-family: "Oswald", sans-serif;
   font-weight: 600;
   color: rgb(140, 218, 63);
@@ -269,7 +306,6 @@
 }
 .recent-posts .recent-grid .recent-card .card-stats .like {
   margin-left: auto;
-  color: #e2264d;
   font-size: 1.5rem;
 }
 

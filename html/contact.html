@@ -7,6 +7,7 @@
     <meta property="og:image" content="https://www.capacityx.com/images/og-cover.jpg" />
     <link rel="icon" href="../images/Screenshot 2026-07-11 at 20.53.13.png" />
     <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/cart.css" />
     <link rel="stylesheet" href="../css/contact.css" />
     <link
       rel="stylesheet"
@@ -18,6 +19,51 @@
     <title>Contact Us</title>
   </head>
   <body>
+    <input type="checkbox" id="cart-toggle" class="cart-toggle" />
+    <label for="cart-toggle" class="cart-overlay"></label>
+    <aside class="cart-panel">
+      <div class="cart-head">
+        <h3>Cart <span>(3 items)</span></h3>
+        <label for="cart-toggle" class="cart-close">
+          <i class="fa-solid fa-xmark"></i>
+        </label>
+      </div>
+      <div class="cart-items">
+        <div class="cart-item">
+          <img
+            src="https://static.wixstatic.com/media/913019_e041a68b0e62406184655aea26d07e1b~mv2_d_3227_3116_s_4_2.jpg/v1/fit/w_3227,h_3116,q_90/file.jpg/v1/fill/w_996,h_962,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/913019_e041a68b0e62406184655aea26d07e1b~mv2_d_3227_3116_s_4_2_jpg_v1_fit_w_3227%2Ch_3116%2Cq_90_file.jpg"
+            alt="bcaa-capsules"
+          />
+          <div class="cart-item-info">
+            <h4>BCAA Capsules Package Deal</h4>
+            <span class="cart-item-qty">Qty: 1</span>
+          </div>
+          <span class="cart-item-price">$45.00</span>
+        </div>
+        <div class="cart-item">
+          <img
+            src="https://static.wixstatic.com/media/913019_6d1d377f525b4b568168926a657dd13b~mv2_d_3227_3116_s_4_2.jpg/v1/fit/w_3227,h_3116,q_90/file.jpg/v1/fill/w_996,h_962,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/913019_6d1d377f525b4b568168926a657dd13b~mv2_d_3227_3116_s_4_2_jpg_v1_fit_w_3227%2Ch_3116%2Cq_90_file.jpg"
+            alt="protein-powder"
+          />
+          <div class="cart-item-info">
+            <h4>Protein Powder Vanilla</h4>
+            <span class="cart-item-qty">Qty: 1</span>
+          </div>
+          <span class="cart-item-price">$50.00</span>
+        </div>
+        <div class="cart-item">
+          <img
+            src="https://static.wixstatic.com/media/913019_6771fc17856545648d6025c0f41569bb~mv2_d_3227_3116_s_4_2.jpg/v1/fit/w_3227,h_3116,q_90/file.jpg/v1/fill/w_996,h_962,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/913019_6771fc17856545648d6025c0f41569bb~mv2_d_3227_3116_s_4_2_jpg_v1_fit_w_3227%2Ch_3116%2Cq_90_file.jpg"
+            alt="pre-workout"
+          />
+          <div class="cart-item-info">
+            <h4>Pre Workout Raspberry</h4>
+            <span class="cart-item-qty">Qty: 1</span>
+          </div>
+          <span class="cart-item-price">$25.00</span>
+        </div>
+      </div>
+    </aside>
     <header>
       <div class="container">
         <div class="left-side">
@@ -34,9 +80,9 @@
             <a href="./login.html" class="login link">
               <i class="fa-solid fa-circle-user"></i>Log In
             </a>
-            <a href="#" class="cart-link">
+            <label for="cart-toggle" class="cart-link">
               <i class="fas fa-shopping-bag"></i>
-            </a>
+            </label>
 
             <div class="button">
               <button class="burger-menu" id="burger-button">

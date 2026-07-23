@@ -10,6 +10,7 @@
     />
     <link rel="icon" href="../images/Screenshot 2026-07-11 at 20.53.13.png" />
     <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/cart.css" />
     <link rel="stylesheet" href="../css/style4.css" />
     <link rel="stylesheet" href="../css/blog-additional.css" />
     <link
@@ -23,6 +24,51 @@
     <title>CapacityX Blog</title>
   </head>
   <body>
+    <input type="checkbox" id="cart-toggle" class="cart-toggle" />
+    <label for="cart-toggle" class="cart-overlay"></label>
+    <aside class="cart-panel">
+      <div class="cart-head">
+        <h3>Cart <span>(3 items)</span></h3>
+        <label for="cart-toggle" class="cart-close">
+          <i class="fa-solid fa-xmark"></i>
+        </label>
+      </div>
+      <div class="cart-items">
+        <div class="cart-item">
+          <img
+            src="https://static.wixstatic.com/media/913019_e041a68b0e62406184655aea26d07e1b~mv2_d_3227_3116_s_4_2.jpg/v1/fit/w_3227,h_3116,q_90/file.jpg/v1/fill/w_996,h_962,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/913019_e041a68b0e62406184655aea26d07e1b~mv2_d_3227_3116_s_4_2_jpg_v1_fit_w_3227%2Ch_3116%2Cq_90_file.jpg"
+            alt="bcaa-capsules"
+          />
+          <div class="cart-item-info">
+            <h4>BCAA Capsules Package Deal</h4>
+            <span class="cart-item-qty">Qty: 1</span>
+          </div>
+          <span class="cart-item-price">$45.00</span>
+        </div>
+        <div class="cart-item">
+          <img
+            src="https://static.wixstatic.com/media/913019_6d1d377f525b4b568168926a657dd13b~mv2_d_3227_3116_s_4_2.jpg/v1/fit/w_3227,h_3116,q_90/file.jpg/v1/fill/w_996,h_962,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/913019_6d1d377f525b4b568168926a657dd13b~mv2_d_3227_3116_s_4_2_jpg_v1_fit_w_3227%2Ch_3116%2Cq_90_file.jpg"
+            alt="protein-powder"
+          />
+          <div class="cart-item-info">
+            <h4>Protein Powder Vanilla</h4>
+            <span class="cart-item-qty">Qty: 1</span>
+          </div>
+          <span class="cart-item-price">$50.00</span>
+        </div>
+        <div class="cart-item">
+          <img
+            src="https://static.wixstatic.com/media/913019_6771fc17856545648d6025c0f41569bb~mv2_d_3227_3116_s_4_2.jpg/v1/fit/w_3227,h_3116,q_90/file.jpg/v1/fill/w_996,h_962,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/913019_6771fc17856545648d6025c0f41569bb~mv2_d_3227_3116_s_4_2_jpg_v1_fit_w_3227%2Ch_3116%2Cq_90_file.jpg"
+            alt="pre-workout"
+          />
+          <div class="cart-item-info">
+            <h4>Pre Workout Raspberry</h4>
+            <span class="cart-item-qty">Qty: 1</span>
+          </div>
+          <span class="cart-item-price">$25.00</span>
+        </div>
+      </div>
+    </aside>
     <header>
       <div class="container">
         <div class="left-side">
@@ -40,9 +86,9 @@
               <i class="fa-solid fa-circle-user"></i>Log In
             </a>
 
-            <a href="#" class="cart-link">
+            <label for="cart-toggle" class="cart-link">
               <i class="fas fa-shopping-bag"></i>
-            </a>
+            </label>
 
             <div class="button">
               <button class="burger-menu" id="burger-button">
@@ -62,16 +108,22 @@
               <li><a href="./shop.html">Shop</a></li>
               <li><a href="./blog.html" class="active">Blog</a></li>
               <li class="dropdown">
-                <a href="./contact.html">Contact <i class="fa-solid fa-chevron-down"></i></a>
+                <a href="./contact.html"
+                  >Contact <i class="fa-solid fa-chevron-down"></i
+                ></a>
                 <ul class="dropdown-menu">
                   <li><a href="./contact.html">Contact Us</a></li>
                   <li><a href="./calendar.html">Book a Consultation</a></li>
                   <li><a href="./index2.html">Performance</a></li>
                 </ul>
               </li>
-              <li class="mobile-only"><a href="./calendar.html">Book a Consultation</a></li>
+              <li class="mobile-only">
+                <a href="./calendar.html">Book a Consultation</a>
+              </li>
               <li class="mobile-only"><a href="./login.html">Log In</a></li>
-              <li class="mobile-only"><a href="./index2.html">Performance</a></li>
+              <li class="mobile-only">
+                <a href="./index2.html">Performance</a>
+              </li>
             </ul>
           </nav>
         </div>
@@ -181,11 +233,15 @@
         <div class="post-stats">
           <span>0 views</span>
           <span>0 comments</span>
-          <button class="like" type="button">
-            <i class="fa-regular fa-heart"></i>
-          </button>
+          <label class="like">
+            <input type="checkbox" class="like-toggle" />
+            <i class="fa-solid fa-heart"></i>
+          </label>
         </div>
       </article>
+
+
+
 
       <!-- recent posts -->
       <section class="recent-posts">
@@ -195,44 +251,62 @@
         </div>
 
         <div class="recent-grid">
-          <a href="#" class="recent-card">
-            <img
-              src="https://static.wixstatic.com/media/913019_4594168cc48c4d0798c183b1cddfdc8c~mv2.jpg/v1/fill/w_1820,h_1368,fp_0.50_0.50,q_90,enc_avif,quality_auto/913019_4594168cc48c4d0798c183b1cddfdc8c~mv2.jpg"
-              alt="How to Push Past Your Peak Performance"
-            />
-            <h3>How to Push Past Your Peak Performance</h3>
+          <!-- POST 1 -->
+          <div class="recent-card">
+            <a href="./blog-additional.html" class="card-media">
+              <img
+                src="https://static.wixstatic.com/media/913019_4594168cc48c4d0798c183b1cddfdc8c~mv2.jpg/v1/fill/w_1820,h_1368,fp_0.50_0.50,q_90,enc_avif,quality_auto/913019_4594168cc48c4d0798c183b1cddfdc8c~mv2.jpg"
+                alt="How to Push Past Your Peak Performance"
+              />
+              <h3>How to Push Past Your Peak Performance</h3>
+            </a>
             <div class="card-stats">
               <span><i class="fa-regular fa-eye"></i> 0</span>
               <span><i class="fa-regular fa-comment"></i> 0</span>
-              <span class="like"><i class="fa-regular fa-heart"></i></span>
+              <label class="like">
+                <input type="checkbox" class="like-toggle" />
+                <i class="fa-solid fa-heart"></i>
+              </label>
             </div>
-          </a>
+          </div>
 
-          <a href="#" class="recent-card">
-            <img
-              src="https://static.wixstatic.com/media/913019_a5b00dad6d1149198ff51b13473c71c9~mv2.jpg/v1/fill/w_1820,h_1368,fp_0.50_0.50,q_90,enc_avif,quality_auto/913019_a5b00dad6d1149198ff51b13473c71c9~mv2.jpg"
-              alt="The Best Time to Drink Your Protein and Why"
-            />
-            <h3>The Best Time to Drink Your Protein and Why</h3>
+          <!-- POST 2 -->
+          <div class="recent-card">
+            <a href="./blog-additional.html" class="card-media">
+              <img
+                src="https://static.wixstatic.com/media/913019_a5b00dad6d1149198ff51b13473c71c9~mv2.jpg/v1/fill/w_1820,h_1368,fp_0.50_0.50,q_90,enc_avif,quality_auto/913019_a5b00dad6d1149198ff51b13473c71c9~mv2.jpg"
+                alt="The Best Time to Drink Your Protein and Why"
+              />
+              <h3>The Best Time to Drink Your Protein and Why</h3>
+            </a>
             <div class="card-stats">
               <span><i class="fa-regular fa-eye"></i> 0</span>
               <span><i class="fa-regular fa-comment"></i> 0</span>
-              <span class="like"><i class="fa-regular fa-heart"></i></span>
+              <label class="like">
+                <input type="checkbox" class="like-toggle" />
+                <i class="fa-solid fa-heart"></i>
+              </label>
             </div>
-          </a>
+          </div>
 
-          <a href="#" class="recent-card">
-            <img
-              src="https://static.wixstatic.com/media/913019_b46d3c1df0204d11a1ef113dd8022ecb~mv2.jpg/v1/fill/w_1820,h_1368,fp_0.50_0.50,q_90,enc_avif,quality_auto/913019_b46d3c1df0204d11a1ef113dd8022ecb~mv2.jpg"
-              alt="What is Pre-Workout and How Does It Work?"
-            />
-            <h3>What is Pre-Workout and How Does It Work?</h3>
+          <!-- POST 3 -->
+          <div class="recent-card">
+            <a href="./blog-additional.html" class="card-media">
+              <img
+                src="https://static.wixstatic.com/media/913019_b46d3c1df0204d11a1ef113dd8022ecb~mv2.jpg/v1/fill/w_1820,h_1368,fp_0.50_0.50,q_90,enc_avif,quality_auto/913019_b46d3c1df0204d11a1ef113dd8022ecb~mv2.jpg"
+                alt="What is Pre-Workout and How Does It Work?"
+              />
+              <h3>What is Pre-Workout and How Does It Work?</h3>
+            </a>
             <div class="card-stats">
               <span><i class="fa-regular fa-eye"></i> 0</span>
               <span><i class="fa-regular fa-comment"></i> 0</span>
-              <span class="like"><i class="fa-regular fa-heart"></i></span>
+              <label class="like">
+                <input type="checkbox" class="like-toggle" />
+                <i class="fa-solid fa-heart"></i>
+              </label>
             </div>
-          </a>
+          </div>
         </div>
       </section>
 

@@ -113,6 +113,13 @@
     animation-range: entry 0% cover 30%;
   }
 }
+.products .products-container .cards3 {
+  box-shadow: 0 0 1.8rem rgba(140, 218, 63, 0.18), 0 0.8rem 2.4rem rgba(0, 0, 0, 0.45);
+  transition: box-shadow 0.3s ease;
+}
+.products .products-container .cards3:hover {
+  box-shadow: 0 0 3.2rem rgba(140, 218, 63, 0.45), 0 1rem 3rem rgba(0, 0, 0, 0.5);
+}
 .products .products-container .cards3 .seller {
   color: black;
   font-size: 1.6rem;
@@ -659,39 +666,23 @@
 @media screen and (max-width: 998px) {
   .purpose {
     padding: 0 2rem;
-    max-width: 60%;
   }
   .purpose .header6 h1 {
     font-size: 3.4rem;
   }
-  .purpose .purpose-content {
-    flex-direction: column;
-  }
-  .purpose .purpose-content .left-side6 {
-    border: none;
-  }
   .purpose .purpose-content .right-side6 {
-    aspect-ratio: auto;
-    padding: 2rem 2rem;
-    gap: 2rem;
-    border: none;
+    padding: 2rem 1.5rem;
   }
   .purpose .purpose-content .right-side6 .top h2, .purpose .purpose-content .right-side6 .bottom h2 {
-    font-size: 2rem;
-    margin-bottom: 1.5rem;
+    font-size: clamp(1.5rem, 2.6vw, 2.4rem);
+    margin-bottom: 1.2rem;
   }
   .purpose .purpose-content .right-side6 .top button, .purpose .purpose-content .right-side6 .bottom button {
-    padding: 0.8rem 4rem;
-    font-size: 1.5rem;
+    padding: 0.8rem 3rem;
+    font-size: 1.4rem;
   }
 }
-@media screen and (max-width: 768px) {
-  .purpose {
-    padding: 0 2rem;
-    max-width: 40rem;
-  }
-}
-@media screen and (max-width: 450px) {
+@media screen and (max-width: 550px) {
   .purpose {
     padding: 0;
     margin: 4rem 0;
@@ -831,7 +822,7 @@ a {
 .blog-more {
   display: block;
   max-width: 30rem;
-  margin: 0 auto;
+  margin: 0 auto 4rem;
   transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
   border: 1px solid rgb(140, 218, 63);
   color: rgb(140, 218, 63);
@@ -897,7 +888,7 @@ a {
 
 .newsletter-heading {
   text-align: center;
-  margin: 0 0 4rem;
+  margin: 4rem 0 4rem;
 }
 .newsletter-heading h2 {
   font-family: "Oswald", sans-serif;
@@ -1064,7 +1055,7 @@ a {
     margin-bottom: 3.5rem;
   }
   .newsletter-heading h2 {
-    font-size: 1.5rem;
+    font-size: 1.4rem;
   }
   .email-input {
     margin-bottom: 2rem;
@@ -1770,10 +1761,26 @@ ul li a.active {
   }
 }
 @media screen and (max-width: 550px) {
+  body::before {
+    display: none;
+  }
+  .wrapper {
+    min-height: auto;
+    padding-bottom: 2rem;
+    background-image: url("../images/background-suppliments.avif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top center;
+  }
+  .products {
+    background-color: #0e1829;
+    padding-top: 2.5rem;
+  }
   .container2 {
-    padding: 2rem 2rem;
+    padding: 2rem;
     display: grid;
     grid-template-columns: 12rem 20rem;
+    grid-template-rows: auto auto 1fr;
     justify-content: center;
     gap: 1rem;
     margin: 0 auto;
@@ -1786,42 +1793,42 @@ ul li a.active {
   .container2 .left-side2 .headers {
     font-size: 2.3rem;
     line-height: 2.6rem;
+    gap: 0;
+    margin-top: 1rem;
     grid-column: 1/2;
     grid-row: 1;
-    margin-top: 3rem;
-    gap: 1rem;
-    text-align: left;
-    margin-bottom: 0rem;
+    align-self: start;
   }
   .container2 .left-side2 .headers h1 {
     white-space: nowrap;
   }
   .container2 .left-side2 p {
-    margin-top: 1.5rem;
-    font-size: 1.7rem;
-    line-height: 2.7rem;
+    font-size: 1.6rem;
+    line-height: 2.2rem;
     width: 100%;
+    margin-top: 0.5rem;
     grid-column: 1/2;
     grid-row: 2;
-    margin-top: -4rem;
+    align-self: start;
   }
-  .container2 .left-side2 button {
-    margin-top: 0rem;
-    cursor: pointer;
+  .container2 .left-side2 > a {
     grid-column: 1/3;
     grid-row: 3;
-    margin-top: 0rem;
+    align-self: end;
+    margin-top: 1.5rem;
+  }
+  .container2 .left-side2 button {
+    cursor: pointer;
     width: 100%;
     height: 5rem;
     font-size: 1.6rem;
-    justify-self: center;
   }
   .container2 .right-side2 {
     width: 20rem;
     height: 35rem;
     grid-column: 2/3;
-    grid-row: 1/3;
-    margin-top: 3rem;
+    grid-row: 1/4;
+    align-self: center;
   }
   .container2 .right-side2 .image {
     width: 100%;
@@ -1978,6 +1985,7 @@ body {
   box-sizing: border-box;
   max-width: 50rem;
   margin-right: 4rem;
+  margin-left: -3rem;
   padding: 0;
   position: relative;
   z-index: 1;
