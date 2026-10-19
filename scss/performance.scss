@@ -73,7 +73,7 @@ body {
     .track {
         display: inline-flex;
         white-space: nowrap;
-        animation: moving-add 25s linear infinite;
+        animation: moving-add 55s linear infinite;
 
         span {
             font-family: config.$font-proxima;
@@ -84,6 +84,9 @@ body {
         }
     }
 }
+
+
+
 
 @keyframes moving-add {
     to {

@@ -144,7 +144,7 @@ body {
 .moving-add .track {
   display: inline-flex;
   white-space: nowrap;
-  animation: moving-add 25s linear infinite;
+  animation: moving-add 55s linear infinite;
 }
 .moving-add .track span {
   font-family: "Montserrat", sans-serif;
